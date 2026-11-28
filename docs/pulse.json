@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T07:54:27.699290+00:00",
+  "generated_at": "2026-11-28T20:09:21.942735+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 27,
+      "hackernews": 29,
       "youtube": 106
     },
     "llm_provider": null
@@ -51,7 +51,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
+      "pillar": "explainer",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -71,23 +71,23 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=EowoOJuK0Qs",
-          "signal": "Me treating ChatGPT like my employee 😂💀 You too?"
+          "url": "https://www.youtube.com/watch?v=QOFjUQnvatw",
+          "signal": "I BANNED ChatGPT From Saying ONE WORD… It Used EMOJIS to Cheat 😭💀"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LPAIVZtjq9k",
-          "signal": "Meu ChatGPT Fez o Melhor Desenho #shorts"
+          "url": "https://www.youtube.com/watch?v=3Ym_IwwsG84",
+          "signal": "I Let ChatGPT dots Run My Computers and Daily Automations"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=cxFUBZuRH38",
-          "signal": "ChatGPT Threatened Levy Into Resigning 😭"
+          "url": "https://www.youtube.com/watch?v=hOe0maWOhp8",
+          "signal": "ChatGPT for Beginners - 2026 Edition"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=gQGrs5bezuA",
-          "signal": "Cómo hacer enojar a ChatGPT en 7.36 segundos 😡"
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
         }
       ],
       "content_ideas": []
@@ -120,33 +120,6 @@
       "content_ideas": []
     },
     {
-      "name": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Se",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://techstackups.com/articles/google-workspace-ai-agents-mcp/",
-          "signal": "Google Will Make AI Agents Use Its MCP Servers. The Gmail One Can't Send Email"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "US Air Force's cloud computing platform hacked",
       "category": "use_case",
       "momentum": "rising",
@@ -169,33 +142,6 @@
           "platform": "hackernews",
           "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
           "signal": "US Air Force's cloud computing platform hacked"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Tracking Diseases Cured by AI",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://diseasescuredbyai.com/",
-          "signal": "Tracking Diseases Cured by AI"
         }
       ],
       "content_ideas": []
@@ -255,6 +201,33 @@
       "content_ideas": []
     },
     {
+      "name": "Woman evicted after landlord's AI assistant told her she could delay r",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 9,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
+          "signal": "Woman evicted after landlord's AI assistant told her she could delay rent"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Kimi for Science: More scientific ideas, made possible",
       "category": "use_case",
       "momentum": "rising",
@@ -282,8 +255,8 @@
       "content_ideas": []
     },
     {
-      "name": "Woman evicted after landlord's AI assistant told her she could delay r",
-      "category": "use_case",
+      "name": "Flux",
+      "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
         "hackernews"
@@ -294,16 +267,16 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 7,
+      "video_worthy": 8,
       "monetization": {
-        "affiliate_likely": false,
+        "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-          "signal": "Woman evicted after landlord's AI assistant told her she could delay rent"
+          "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+          "signal": "Donald Knuth suspends error bounties due to an influx of AI-generated reports"
         }
       ],
       "content_ideas": []
@@ -336,7 +309,35 @@
       "content_ideas": []
     },
     {
-      "name": "Ask HN: How do you find meaning of life at 41?",
+      "name": "If AI takes every job who will buy things?",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "linkedin_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "practical_earning",
+      "best_format": "long_form",
+      "video_worthy": 5,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
+          "signal": "If AI takes every job who will buy things?"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Physics Breakthrough Simulator",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -346,9 +347,9 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "explainer",
+      "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 5,
+      "video_worthy": 4,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -356,14 +357,41 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50657957",
-          "signal": "Ask HN: How do you find meaning of life at 41?"
+          "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+          "signal": "Physics Breakthrough Simulator"
         }
       ],
       "content_ideas": []
     }
   ],
   "rising_tools": [
+    {
+      "name": "Flux",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 8,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://cs.stanford.edu/~knuth/moratorium.html",
+          "signal": "Donald Knuth suspends error bounties due to an influx of AI-generated reports"
+        }
+      ],
+      "content_ideas": []
+    },
     {
       "name": "Chatgpt",
       "category": "tool_launch",
@@ -375,7 +403,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
+      "pillar": "explainer",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -395,23 +423,23 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=EowoOJuK0Qs",
-          "signal": "Me treating ChatGPT like my employee 😂💀 You too?"
+          "url": "https://www.youtube.com/watch?v=QOFjUQnvatw",
+          "signal": "I BANNED ChatGPT From Saying ONE WORD… It Used EMOJIS to Cheat 😭💀"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LPAIVZtjq9k",
-          "signal": "Meu ChatGPT Fez o Melhor Desenho #shorts"
+          "url": "https://www.youtube.com/watch?v=3Ym_IwwsG84",
+          "signal": "I Let ChatGPT dots Run My Computers and Daily Automations"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=cxFUBZuRH38",
-          "signal": "ChatGPT Threatened Levy Into Resigning 😭"
+          "url": "https://www.youtube.com/watch?v=hOe0maWOhp8",
+          "signal": "ChatGPT for Beginners - 2026 Edition"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=gQGrs5bezuA",
-          "signal": "Cómo hacer enojar a ChatGPT en 7.36 segundos 😡"
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
         }
       ],
       "content_ideas": []
