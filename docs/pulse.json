@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T07:32:50.461413+00:00",
+  "generated_at": "2026-11-29T20:35:15.576295+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 26,
+      "hackernews": 21,
       "youtube": 106
     },
     "llm_provider": null
@@ -44,77 +44,23 @@
         },
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3Ym_IwwsG84",
+          "signal": "I Let ChatGPT dots Run My Computers and Daily Automations"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QOFjUQnvatw",
+          "signal": "I BANNED ChatGPT From Saying ONE WORD… It Used EMOJIS to Cheat 😭💀"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=EowoOJuK0Qs",
           "signal": "Me treating ChatGPT like my employee 😂💀 You too?"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LPAIVZtjq9k",
-          "signal": "Meu ChatGPT Fez o Melhor Desenho #shorts"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LhY-NtiVbnY",
-          "signal": "chat gpt knows better 💪💔.. Im dying #chess #clutchchess #gothamchess #chatgpt"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=cxFUBZuRH38",
-          "signal": "ChatGPT Threatened Levy Into Resigning 😭"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "US Air Force's cloud computing platform hacked",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.sky.com/story/us-air-forces-cloud-computing-platform-hacked-13617163",
-          "signal": "US Air Force's cloud computing platform hacked"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Show HN: bouncemarket – a live prediction market game for a bouncing b",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://bouncemarket.minhanhday.com/",
-          "signal": "Show HN: bouncemarket – a live prediction market game for a bouncing ball"
         }
       ],
       "content_ideas": []
@@ -147,33 +93,6 @@
       "content_ideas": []
     },
     {
-      "name": "I'm Scared of AI",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://thesoapbox.email/archive/3",
-          "signal": "I'm Scared of AI"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "Woman evicted after landlord's AI assistant told her she could delay r",
       "category": "use_case",
       "momentum": "rising",
@@ -196,60 +115,6 @@
           "platform": "hackernews",
           "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
           "signal": "Woman evicted after landlord's AI assistant told her she could delay rent"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Kimi for Science: More scientific ideas, made possible",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 8,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.kimi.ai/news/kimi-for-science-program",
-          "signal": "Kimi for Science: More scientific ideas, made possible"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "AI on brink of making online security useless, mathematicians fear",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 7,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.thetimes.com/uk/technology-uk/article/ai-making-online-security-useless-smr73d3n8",
-          "signal": "AI on brink of making online security useless, mathematicians fear"
         }
       ],
       "content_ideas": []
@@ -322,7 +187,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 5,
+      "video_worthy": 6,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -337,13 +202,39 @@
       "content_ideas": []
     },
     {
+      "name": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 4,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://pequalnp.com/pnp",
+          "signal": "Crowdsourcing AI Agents to Solve P Equals NP"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Claude",
       "category": "tool_launch",
-      "momentum": "rising",
+      "momentum": "hot",
       "platforms": [
         "facebook_inferred",
         "instagram_inferred",
-        "linkedin_inferred",
         "youtube"
       ],
       "what_it_is": "",
@@ -352,7 +243,7 @@
       "local_relevance": 4,
       "pillar": "practical_earning",
       "best_format": "long_form",
-      "video_worthy": 5,
+      "video_worthy": 4,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
@@ -365,79 +256,134 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=kxLjzcfGJoQ",
-          "signal": "🔥Make 2D Animation Videos FREE with CLAUDE AI✅FULL WORKFLOW🔥AI se Animation VIDEO Kaise Banaye FREE"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=xB4QZYOE2e4",
           "signal": "Stop Paying For Claude: Get Fable 5.2 FREE (It Made a Film, a Game and a Song)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=eCvwbN7soOM",
-          "signal": "The SIMPLEST Way To Make Money Online With Claude AI In 2027"
+          "url": "https://www.youtube.com/watch?v=67l7sdY_FKA",
+          "signal": "How to Use Claude Code for FREE? (10.1 Billion Tokens)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=thvBhKFX1YU",
-          "signal": "How to Make VIRAL YouTube Shorts with Claude (Full Automation)"
+          "url": "https://www.youtube.com/watch?v=eCvwbN7soOM",
+          "signal": "The SIMPLEST Way To Make Money Online With Claude AI In 2027"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "AI Isn't That Dangerous",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 4,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
+          "signal": "AI Isn't That Dangerous"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "SessionGraph: Visualize all your coding agent sessions in one interact",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 3,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://sessiongraph.ai/",
+          "signal": "SessionGraph: Visualize all your coding agent sessions in one interactive graph"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 3,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
+          "signal": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 4,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 3,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://koppar.ai/blog/lte-modem-bring-up/",
+          "signal": "The AI-designed USB-C LTE Modem is built, and it makes calls"
         }
       ],
       "content_ideas": []
     }
   ],
   "rising_tools": [
-    {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
-        "linkedin_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 4,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
-      "video_worthy": 5,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=C7cZ_wLDjIs",
-          "signal": "Claude Can Design ANYTHING in This FREE CAD Software!"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=kxLjzcfGJoQ",
-          "signal": "🔥Make 2D Animation Videos FREE with CLAUDE AI✅FULL WORKFLOW🔥AI se Animation VIDEO Kaise Banaye FREE"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=xB4QZYOE2e4",
-          "signal": "Stop Paying For Claude: Get Fable 5.2 FREE (It Made a Film, a Game and a Song)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=eCvwbN7soOM",
-          "signal": "The SIMPLEST Way To Make Money Online With Claude AI In 2027"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=thvBhKFX1YU",
-          "signal": "How to Make VIRAL YouTube Shorts with Claude (Full Automation)"
-        }
-      ],
-      "content_ideas": []
-    },
     {
       "name": "Chatgpt",
       "category": "tool_launch",
@@ -469,23 +415,67 @@
         },
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3Ym_IwwsG84",
+          "signal": "I Let ChatGPT dots Run My Computers and Daily Automations"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QOFjUQnvatw",
+          "signal": "I BANNED ChatGPT From Saying ONE WORD… It Used EMOJIS to Cheat 😭💀"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=EowoOJuK0Qs",
           "signal": "Me treating ChatGPT like my employee 😂💀 You too?"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "hot",
+      "platforms": [
+        "facebook_inferred",
+        "instagram_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 4,
+      "pillar": "practical_earning",
+      "best_format": "long_form",
+      "video_worthy": 4,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=C7cZ_wLDjIs",
+          "signal": "Claude Can Design ANYTHING in This FREE CAD Software!"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LPAIVZtjq9k",
-          "signal": "Meu ChatGPT Fez o Melhor Desenho #shorts"
+          "url": "https://www.youtube.com/watch?v=xB4QZYOE2e4",
+          "signal": "Stop Paying For Claude: Get Fable 5.2 FREE (It Made a Film, a Game and a Song)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LhY-NtiVbnY",
-          "signal": "chat gpt knows better 💪💔.. Im dying #chess #clutchchess #gothamchess #chatgpt"
+          "url": "https://www.youtube.com/watch?v=67l7sdY_FKA",
+          "signal": "How to Use Claude Code for FREE? (10.1 Billion Tokens)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=cxFUBZuRH38",
-          "signal": "ChatGPT Threatened Levy Into Resigning 😭"
+          "url": "https://www.youtube.com/watch?v=eCvwbN7soOM",
+          "signal": "The SIMPLEST Way To Make Money Online With Claude AI In 2027"
         }
       ],
       "content_ideas": []
