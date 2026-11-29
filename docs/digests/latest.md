@@ -1,4 +1,4 @@
-# 🗞️ AI THIS WEEK — 21 Nov 2026 to 28 Nov 2026
+# 🗞️ AI THIS WEEK — 22 Nov 2026 to 29 Nov 2026
 
 ## 🔥 Biggest Story of the Week
 **Tech outages are piling up, and AI is raising the stakes. Could this be the new normal?**
@@ -54,7 +54,7 @@ All coverage: https://www.kxii.com/2026/11/22/tech-outages-are-piling-up-ai-is-r
 - **Fight AI slop without punishing legitimate researchers** — https://www.nature.com/articles/d41586-026-03824-3
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2250
+- Total stories tracked: 2218
 - Most active topic: nvidia
 - Busiest category: AI General News
 
