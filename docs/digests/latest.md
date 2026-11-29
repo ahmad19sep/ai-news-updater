@@ -17,12 +17,12 @@ All coverage: https://www.kxii.com/2026/11/22/tech-outages-are-piling-up-ai-is-r
    https://www.nature.com/articles/d41586-026-03836-z
 5. **Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists** — science angle
    https://www.nature.com/articles/d41586-026-03875-6
-6. **Doctors, beware: AI threatens to weaken your relationships with patients** — 3 upvotes on Reddit/HN
-   https://www.aamc.org/news/doctors-beware-ai-threatens-weaken-your-relationships-patients
-7. **This ER Doctor Became a Hospital’s First Clinical AI Engineer - IEEE Spectrum** — science angle
+6. **This ER Doctor Became a Hospital’s First Clinical AI Engineer - IEEE Spectrum** — science angle
    https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CZ3FsVWtCOTlWNGFyZ2FFY2dkamhGUE1IaDZkRlJ5enBjTkRPOUh2dnNPS183ZjVtcVZvdy0ycDZwOGtJTFJ1ZWVqb0FKcThLYTRXRjVyX2hqVFlsc25TMXQzUkhSQk9f?oc=5
-8. **Doctors want AI - but safety has to come first - IT Brief UK** — science angle
+7. **Doctors want AI - but safety has to come first - IT Brief UK** — science angle
    https://news.google.com/rss/articles/CBMifEFVX3lxTE1sRzBEYUIwNWlkVHZSbXM1V1RnT2tIUjJMdmZteGJqZF9mRUxtWmlUVkNQSGlSblFfazZOYy1TVXBrOGhnOWxMTHczZmljY1k1MFhaZzBMQ19scGFVUEdFVDk3V0NjZDR6VlV4bVI5VWFQenZGbGxtN21uZ00?oc=5
+8. **Novartis rejects AI industry hopes to cure cancer in five to 10 years** — 2 upvotes on Reddit/HN
+   https://www.ft.com/content/1e5a9d70-221d-461d-ae03-dc235b1db340
 
 ## 📊 Top 10 Stories This Week (ranked)
 1. **Tech outages are piling up, and AI is raising the stakes. Could this be the new normal?** — kxii — Score 60
@@ -54,7 +54,7 @@ All coverage: https://www.kxii.com/2026/11/22/tech-outages-are-piling-up-ai-is-r
 - **Fight AI slop without punishing legitimate researchers** — https://www.nature.com/articles/d41586-026-03824-3
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2218
+- Total stories tracked: 2246
 - Most active topic: nvidia
 - Busiest category: AI General News
 
