@@ -7,22 +7,22 @@ Best source link: https://www.kxii.com/2026/11/22/tech-outages-are-piling-up-ai-
 All coverage: https://www.kxii.com/2026/11/22/tech-outages-are-piling-up-ai-is-raising-stakes-could-this-be-new-normal/ · https://www.12onyourside.com/2026/11/22/tech-outages-are-piling-up-ai-is-raising-stakes-could-this-be-new-normal/ · https://www.29news.com/2026/11/22/tech-outages-are-piling-up-ai-is-raising-stakes-could-this-be-new-normal/ · https://www.wfsb.com/2026/11/22/tech-outages-are-piling-up-ai-is-raising-stakes-could-this-be-new-normal/ · https://www.kctv5.com/2026/11/22/tech-outages-are-piling-up-ai-is-raising-stakes-could-this-be-new-normal/ · https://www.cleveland19.com/2026/11/22/tech-outages-are-piling-up-ai-is-raising-stakes-could-this-be-new-normal/
 
 ## 🤯 Most Interesting / Real-World AI Uses
-1. **China’s Tencent makes AI drug discovery breakthrough with Nature paper - South China Morning Post** — science angle
-   https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUJVQW80Vk1pX0tzaEdkTmxIUmZITDZweW5JUEgzdHg5d0R2czE2R1dOWDlGYXZPNTBfNnJJcnJTLVY1NjJJZ2VGeU5vVmhKLVBCMkFUODk4Y2F3ZmJWS25IcnJOZUNYcWF3eTgxdmQ3N0xacUlES2hOSDhqblRCaVNDWFBycXdsMFF6S3AxaU0wazVCQUdRZ0IzWHluT3FCdjJHbzg0TWQtSjJCZFNqV3cxbkxQcmM4MFHSAboBQVVfeXFMUFVsU2Z2V2xQbmhtZTllaFdra0QwV3dhdGxRX1ZTQS1uY1dCUHp4RVdqcjN5eElKY1JvSnFPVU1YclFhNWlqTG1WYjhtTWdiVlhZV2p2Y1VFYmVNWDFGbENwOGNxMHJkLVZ5SFp0NzJ3LXhfMEZQRnZrLXpwYklqMC1hWmJrTTREVnFWS05rZy1lQTZrcVB1UHNSSmstYXExS0M5aXVDUEQzQk9tOFhhTVpsMUNTdzlIMXhB?oc=5
-2. **GPT-6 Now Capable of De Novo Protein Design: Advanced AI-Powered Protein Engineering Breakthrough - eu.36kr.com** — science angle
+1. **GPT-6 Now Capable of De Novo Protein Design: Advanced AI-Powered Protein Engineering Breakthrough - eu.36kr.com** — science angle
    https://news.google.com/rss/articles/CBMiU0FVX3lxTE55NV9TNU5DTlkzb2MteERHNHR6TS1jTWJETWxILUxFT2E0cnpfV1JlTjJXNTlWWElfdU5uSGptMGZUSGtBcVBFUmRYdXZ5T2k2bGlv?oc=5
+2. **China’s Tencent makes AI drug discovery breakthrough with Nature paper - South China Morning Post** — science angle
+   https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUJVQW80Vk1pX0tzaEdkTmxIUmZITDZweW5JUEgzdHg5d0R2czE2R1dOWDlGYXZPNTBfNnJJcnJTLVY1NjJJZ2VGeU5vVmhKLVBCMkFUODk4Y2F3ZmJWS25IcnJOZUNYcWF3eTgxdmQ3N0xacUlES2hOSDhqblRCaVNDWFBycXdsMFF6S3AxaU0wazVCQUdRZ0IzWHluT3FCdjJHbzg0TWQtSjJCZFNqV3cxbkxQcmM4MFHSAboBQVVfeXFMUFVsU2Z2V2xQbmhtZTllaFdra0QwV3dhdGxRX1ZTQS1uY1dCUHp4RVdqcjN5eElKY1JvSnFPVU1YclFhNWlqTG1WYjhtTWdiVlhZV2p2Y1VFYmVNWDFGbENwOGNxMHJkLVZ5SFp0NzJ3LXhfMEZQRnZrLXpwYklqMC1hWmJrTTREVnFWS05rZy1lQTZrcVB1UHNSSmstYXExS0M5aXVDUEQzQk9tOFhhTVpsMUNTdzlIMXhB?oc=5
 3. **Fight AI slop without punishing legitimate researchers** — science angle
    https://www.nature.com/articles/d41586-026-03824-3
 4. **Watch out, AlphaFold: Claude and ChatGPT’s new biology skills wow scientists** — science angle
    https://www.nature.com/articles/d41586-026-03836-z
 5. **Has AI just cracked Internet encryption? Rumoured ‘bombshell’ stuns scientists** — science angle
    https://www.nature.com/articles/d41586-026-03875-6
-6. **This ER Doctor Became a Hospital’s First Clinical AI Engineer - IEEE Spectrum** — science angle
-   https://news.google.com/rss/articles/CBMiaEFVX3lxTE5CZ3FsVWtCOTlWNGFyZ2FFY2dkamhGUE1IaDZkRlJ5enBjTkRPOUh2dnNPS183ZjVtcVZvdy0ycDZwOGtJTFJ1ZWVqb0FKcThLYTRXRjVyX2hqVFlsc25TMXQzUkhSQk9f?oc=5
-7. **Doctors want AI - but safety has to come first - IT Brief UK** — science angle
-   https://news.google.com/rss/articles/CBMifEFVX3lxTE1sRzBEYUIwNWlkVHZSbXM1V1RnT2tIUjJMdmZteGJqZF9mRUxtWmlUVkNQSGlSblFfazZOYy1TVXBrOGhnOWxMTHczZmljY1k1MFhaZzBMQ19scGFVUEdFVDk3V0NjZDR6VlV4bVI5VWFQenZGbGxtN21uZ00?oc=5
-8. **Novartis rejects AI industry hopes to cure cancer in five to 10 years** — 2 upvotes on Reddit/HN
+6. **Novartis rejects AI industry hopes to cure cancer in five to 10 years** — 2 upvotes on Reddit/HN
    https://www.ft.com/content/1e5a9d70-221d-461d-ae03-dc235b1db340
+7. **Doctors, beware: AI threatens to weaken your relationships with patients** — 3 upvotes on Reddit/HN
+   https://www.aamc.org/news/doctors-beware-ai-threatens-weaken-your-relationships-patients
+8. **In online experiment, AI disagreement increased perceived laziness and uncertainty toward an LLM-simulated doctor - 2 Minute Medicine** — science angle
+   https://news.google.com/rss/articles/CBMi3gFBVV95cUxOa3NhTlE4N0pXT3lNcVVwUFdnYlpPQ0p0WF9QVkxRcHhmMEtUNnpndlc0aXNoa01WZ0RCZXNDbThkdFNLMHVQNEVUdHR4SXg1djVGMGxZLVFKMVZZMk9tWFM1QXJSWllUYll5Tm5IbmpienZ6TFdJdTNIWnA1NGxfRlBiLVdqeE5QbDkwTHlUVEFCTU84VXpZUG1PSzU0MU1sMHNJa0VCNlhCbklXM21YZFZkVm1KZW9LVHB2OS1PQUZseW1BUTBGTUtMV0RscDNPUnBSWUYxbG52LXdJUEE?oc=5
 
 ## 📊 Top 10 Stories This Week (ranked)
 1. **Tech outages are piling up, and AI is raising the stakes. Could this be the new normal?** — kxii — Score 60
@@ -49,12 +49,12 @@ All coverage: https://www.kxii.com/2026/11/22/tech-outages-are-piling-up-ai-is-r
 ## 🧪 AI in Science Highlights
 - **GPT-6 models demonstrate intrinsic protein-design capabilities** — https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
 - **‘If we can solve Riemann, what can’t we do?’: mathematicians shocked and excited by AI breakthroughs** — https://www.nature.com/articles/d41586-026-03835-0
-- **China’s Tencent makes AI drug discovery breakthrough with Nature paper - South China Morning Post** — https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUJVQW80Vk1pX0tzaEdkTmxIUmZITDZweW5JUEgzdHg5d0R2czE2R1dOWDlGYXZPNTBfNnJJcnJTLVY1NjJJZ2VGeU5vVmhKLVBCMkFUODk4Y2F3ZmJWS25IcnJOZUNYcWF3eTgxdmQ3N0xacUlES2hOSDhqblRCaVNDWFBycXdsMFF6S3AxaU0wazVCQUdRZ0IzWHluT3FCdjJHbzg0TWQtSjJCZFNqV3cxbkxQcmM4MFHSAboBQVVfeXFMUFVsU2Z2V2xQbmhtZTllaFdra0QwV3dhdGxRX1ZTQS1uY1dCUHp4RVdqcjN5eElKY1JvSnFPVU1YclFhNWlqTG1WYjhtTWdiVlhZV2p2Y1VFYmVNWDFGbENwOGNxMHJkLVZ5SFp0NzJ3LXhfMEZQRnZrLXpwYklqMC1hWmJrTTREVnFWS05rZy1lQTZrcVB1UHNSSmstYXExS0M5aXVDUEQzQk9tOFhhTVpsMUNTdzlIMXhB?oc=5
 - **GPT-6 Now Capable of De Novo Protein Design: Advanced AI-Powered Protein Engineering Breakthrough - eu.36kr.com** — https://news.google.com/rss/articles/CBMiU0FVX3lxTE55NV9TNU5DTlkzb2MteERHNHR6TS1jTWJETWxILUxFT2E0cnpfV1JlTjJXNTlWWElfdU5uSGptMGZUSGtBcVBFUmRYdXZ5T2k2bGlv?oc=5
+- **China’s Tencent makes AI drug discovery breakthrough with Nature paper - South China Morning Post** — https://news.google.com/rss/articles/CBMiugFBVV95cUxPYUJVQW80Vk1pX0tzaEdkTmxIUmZITDZweW5JUEgzdHg5d0R2czE2R1dOWDlGYXZPNTBfNnJJcnJTLVY1NjJJZ2VGeU5vVmhKLVBCMkFUODk4Y2F3ZmJWS25IcnJOZUNYcWF3eTgxdmQ3N0xacUlES2hOSDhqblRCaVNDWFBycXdsMFF6S3AxaU0wazVCQUdRZ0IzWHluT3FCdjJHbzg0TWQtSjJCZFNqV3cxbkxQcmM4MFHSAboBQVVfeXFMUFVsU2Z2V2xQbmhtZTllaFdra0QwV3dhdGxRX1ZTQS1uY1dCUHp4RVdqcjN5eElKY1JvSnFPVU1YclFhNWlqTG1WYjhtTWdiVlhZV2p2Y1VFYmVNWDFGbENwOGNxMHJkLVZ5SFp0NzJ3LXhfMEZQRnZrLXpwYklqMC1hWmJrTTREVnFWS05rZy1lQTZrcVB1UHNSSmstYXExS0M5aXVDUEQzQk9tOFhhTVpsMUNTdzlIMXhB?oc=5
 - **Fight AI slop without punishing legitimate researchers** — https://www.nature.com/articles/d41586-026-03824-3
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2246
+- Total stories tracked: 2236
 - Most active topic: nvidia
 - Busiest category: AI General News
 
