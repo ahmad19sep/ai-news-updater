@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T20:09:21.942735+00:00",
+  "generated_at": "2026-11-29T07:32:50.461413+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,39 +7,12 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 29,
+      "hackernews": 26,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
-    {
-      "name": "AI made self-hosting fun again",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://janlukas.blog/posts/ai-self-hosting",
-          "signal": "AI made self-hosting fun again"
-        }
-      ],
-      "content_ideas": []
-    },
     {
       "name": "Chatgpt",
       "category": "tool_launch",
@@ -51,7 +24,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "explainer",
+      "pillar": "discovery",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -71,50 +44,23 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=QOFjUQnvatw",
-          "signal": "I BANNED ChatGPT From Saying ONE WORD… It Used EMOJIS to Cheat 😭💀"
+          "url": "https://www.youtube.com/watch?v=EowoOJuK0Qs",
+          "signal": "Me treating ChatGPT like my employee 😂💀 You too?"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=3Ym_IwwsG84",
-          "signal": "I Let ChatGPT dots Run My Computers and Daily Automations"
+          "url": "https://www.youtube.com/watch?v=LPAIVZtjq9k",
+          "signal": "Meu ChatGPT Fez o Melhor Desenho #shorts"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hOe0maWOhp8",
-          "signal": "ChatGPT for Beginners - 2026 Edition"
+          "url": "https://www.youtube.com/watch?v=LhY-NtiVbnY",
+          "signal": "chat gpt knows better 💪💔.. Im dying #chess #clutchchess #gothamchess #chatgpt"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Group chat where your AI talks behind your back",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://construct22.com/",
-          "signal": "Group chat where your AI talks behind your back"
+          "url": "https://www.youtube.com/watch?v=cxFUBZuRH38",
+          "signal": "ChatGPT Threatened Levy Into Resigning 😭"
         }
       ],
       "content_ideas": []
@@ -169,6 +115,33 @@
           "platform": "hackernews",
           "url": "https://bouncemarket.minhanhday.com/",
           "signal": "Show HN: bouncemarket – a live prediction market game for a bouncing ball"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Show HN: I made a tiny live replica of SFO",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "explainer",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://tinysfo.com/",
+          "signal": "Show HN: I made a tiny live replica of SFO"
         }
       ],
       "content_ideas": []
@@ -255,33 +228,6 @@
       "content_ideas": []
     },
     {
-      "name": "Flux",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 8,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://cs.stanford.edu/~knuth/moratorium.html",
-          "signal": "Donald Knuth suspends error bounties due to an influx of AI-generated reports"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "AI on brink of making online security useless, mathematicians fear",
       "category": "use_case",
       "momentum": "rising",
@@ -309,6 +255,33 @@
       "content_ideas": []
     },
     {
+      "name": "Physics Breakthrough Simulator",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 6,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
+          "signal": "Physics Breakthrough Simulator"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "If AI takes every job who will buy things?",
       "category": "use_case",
       "momentum": "rising",
@@ -322,7 +295,7 @@
       "local_relevance": 0,
       "pillar": "practical_earning",
       "best_format": "long_form",
-      "video_worthy": 5,
+      "video_worthy": 6,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -337,7 +310,7 @@
       "content_ideas": []
     },
     {
-      "name": "Physics Breakthrough Simulator",
+      "name": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -349,7 +322,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 4,
+      "video_worthy": 5,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -357,8 +330,58 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-          "signal": "Physics Breakthrough Simulator"
+          "url": "https://github.com/RiccardoSottini/AffrescoUI",
+          "signal": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "instagram_inferred",
+        "linkedin_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 4,
+      "pillar": "practical_earning",
+      "best_format": "long_form",
+      "video_worthy": 5,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=C7cZ_wLDjIs",
+          "signal": "Claude Can Design ANYTHING in This FREE CAD Software!"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=kxLjzcfGJoQ",
+          "signal": "🔥Make 2D Animation Videos FREE with CLAUDE AI✅FULL WORKFLOW🔥AI se Animation VIDEO Kaise Banaye FREE"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=xB4QZYOE2e4",
+          "signal": "Stop Paying For Claude: Get Fable 5.2 FREE (It Made a Film, a Game and a Song)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=eCvwbN7soOM",
+          "signal": "The SIMPLEST Way To Make Money Online With Claude AI In 2027"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=thvBhKFX1YU",
+          "signal": "How to Make VIRAL YouTube Shorts with Claude (Full Automation)"
         }
       ],
       "content_ideas": []
@@ -366,28 +389,51 @@
   ],
   "rising_tools": [
     {
-      "name": "Flux",
+      "name": "Claude",
       "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
-        "hackernews"
+        "facebook_inferred",
+        "instagram_inferred",
+        "linkedin_inferred",
+        "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 8,
+      "local_relevance": 4,
+      "pillar": "practical_earning",
+      "best_format": "long_form",
+      "video_worthy": 5,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
-          "platform": "hackernews",
-          "url": "https://cs.stanford.edu/~knuth/moratorium.html",
-          "signal": "Donald Knuth suspends error bounties due to an influx of AI-generated reports"
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=C7cZ_wLDjIs",
+          "signal": "Claude Can Design ANYTHING in This FREE CAD Software!"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=kxLjzcfGJoQ",
+          "signal": "🔥Make 2D Animation Videos FREE with CLAUDE AI✅FULL WORKFLOW🔥AI se Animation VIDEO Kaise Banaye FREE"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=xB4QZYOE2e4",
+          "signal": "Stop Paying For Claude: Get Fable 5.2 FREE (It Made a Film, a Game and a Song)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=eCvwbN7soOM",
+          "signal": "The SIMPLEST Way To Make Money Online With Claude AI In 2027"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=thvBhKFX1YU",
+          "signal": "How to Make VIRAL YouTube Shorts with Claude (Full Automation)"
         }
       ],
       "content_ideas": []
@@ -403,7 +449,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "explainer",
+      "pillar": "discovery",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -423,28 +469,28 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=QOFjUQnvatw",
-          "signal": "I BANNED ChatGPT From Saying ONE WORD… It Used EMOJIS to Cheat 😭💀"
+          "url": "https://www.youtube.com/watch?v=EowoOJuK0Qs",
+          "signal": "Me treating ChatGPT like my employee 😂💀 You too?"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=3Ym_IwwsG84",
-          "signal": "I Let ChatGPT dots Run My Computers and Daily Automations"
+          "url": "https://www.youtube.com/watch?v=LPAIVZtjq9k",
+          "signal": "Meu ChatGPT Fez o Melhor Desenho #shorts"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hOe0maWOhp8",
-          "signal": "ChatGPT for Beginners - 2026 Edition"
+          "url": "https://www.youtube.com/watch?v=LhY-NtiVbnY",
+          "signal": "chat gpt knows better 💪💔.. Im dying #chess #clutchchess #gothamchess #chatgpt"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+          "url": "https://www.youtube.com/watch?v=cxFUBZuRH38",
+          "signal": "ChatGPT Threatened Levy Into Resigning 😭"
         }
       ],
       "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "AI made self-hosting fun again — strongest signal this cycle"
+  "tool_of_week_candidate": "Chatgpt — strongest signal this cycle"
 }
