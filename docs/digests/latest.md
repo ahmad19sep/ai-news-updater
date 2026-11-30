@@ -1,4 +1,4 @@
-# 🗞️ AI THIS WEEK — 22 Nov 2026 to 29 Nov 2026
+# 🗞️ AI THIS WEEK — 23 Nov 2026 to 30 Nov 2026
 
 ## 🔥 Biggest Story of the Week
 **Tech outages are piling up, and AI is raising the stakes. Could this be the new normal?**
@@ -21,30 +21,30 @@ All coverage: https://www.kxii.com/2026/11/22/tech-outages-are-piling-up-ai-is-r
    https://www.ft.com/content/1e5a9d70-221d-461d-ae03-dc235b1db340
 7. **Doctors, beware: AI threatens to weaken your relationships with patients** — 3 upvotes on Reddit/HN
    https://www.aamc.org/news/doctors-beware-ai-threatens-weaken-your-relationships-patients
-8. **In online experiment, AI disagreement increased perceived laziness and uncertainty toward an LLM-simulated doctor - 2 Minute Medicine** — science angle
-   https://news.google.com/rss/articles/CBMi3gFBVV95cUxOa3NhTlE4N0pXT3lNcVVwUFdnYlpPQ0p0WF9QVkxRcHhmMEtUNnpndlc0aXNoa01WZ0RCZXNDbThkdFNLMHVQNEVUdHR4SXg1djVGMGxZLVFKMVZZMk9tWFM1QXJSWllUYll5Tm5IbmpienZ6TFdJdTNIWnA1NGxfRlBiLVdqeE5QbDkwTHlUVEFCTU84VXpZUG1PSzU0MU1sMHNJa0VCNlhCbklXM21YZFZkVm1KZW9LVHB2OS1PQUZseW1BUTBGTUtMV0RscDNPUnBSWUYxbG52LXdJUEE?oc=5
+8. **What AI scribes mean for Cleveland patients - Signal Cleveland** — science angle
+   https://news.google.com/rss/articles/CBMifEFVX3lxTE1QbTB2MTk2bUNCOEl6VjlkTlR2VWdRUjVRTGU3M0stQ2o2Y3VCc08xQUpWdTJMNGVlQjZ0YkxibC1aODBVTlhwbzNBYlAya0Z6alNIZVhRVzRORDZXUkhBMXprU3Bic3BHUk9TZEVfSm5ZTnEtblRhM3UxY1k?oc=5
 
 ## 📊 Top 10 Stories This Week (ranked)
 1. **Tech outages are piling up, and AI is raising the stakes. Could this be the new normal?** — kxii — Score 60
    https://www.kxii.com/2026/11/22/tech-outages-are-piling-up-ai-is-raising-stakes-could-this-be-new-normal/
 2. **Cisco, OpenAI Launch Project to Safeguard Agentic AI - WSJ** — AI Agents — Score 52
    https://news.google.com/rss/articles/CBMijgFBVV95cUxQQWRzSVl5NXdtMlRvTWxOYmItRm53SkNyVGdNOVhPSkZGMV82cHJhdWNYeDRrLVlUaUxPTC1QX0IyX2d4UkNKTkF1NVd3d21tcUc5QWk4Wm1qUWl3QlVxOFBJV3lpaWxreUxWaEdpRXZpR29YcUpsa1dJYkVGMDh4a0llVUZJaDBYa3ZsbWNR?oc=5
-3. **OpenAI Chief Scientist Urges Industry Limits on AI Development - Bloomberg Government News** — AI in Coding — Score 47
-   https://news.google.com/rss/articles/CBMirAFBVV95cUxQTnU1MU1DVUI0TFJHMklHdjVPdEhJQ2M4Y1cxdUhXUkVEX3lxZXd6SWp4M0FoNkpnMHNHU1B2akJqWmUyTFRFOW1TRjRBaE1uVHNnZTZiZ245dlBBWXM0RGRLSGd2S0VxLUs3ZUhZUkpnNEMzcE8tS0R0dGY1MUQyMUFHZXR3cGFMMWNXMlMzSlEzeDF5bXA5VVhsbnBCbzlKTDd6UG42Ym1jQ1Bh?oc=5
-4. **Oregon-raised Nvidia CEO reinstated after China spy scandal** — portlandtribune — Score 43
+3. **Oregon-raised Nvidia CEO reinstated after China spy scandal** — portlandtribune — Score 43
    https://portlandtribune.com/2026/11/23/oregon-raised-nvidia-ceo-reinstated-after-china-spy-scandal/
-5. **ElevenLabs Targets $33 Billion Valuation in Early 2027 Funding Round - PYMNTS.com** — ElevenLabs News — Score 43
+4. **ElevenLabs Targets $33 Billion Valuation in Early 2027 Funding Round - PYMNTS.com** — ElevenLabs News — Score 43
    https://news.google.com/rss/articles/CBMivAFBVV95cUxPeWlJMzhYMlgzRlQ5S1lqZEMxLXpLVjRmRmxuRi1CaFZCX3k2X2F2aTN6cHhUOVFGSEZobU43VUdna0E4Mk1LUUE3Mzl6MWViY1pjQXd6aktfY01uTGpiVWF5UlV1VnlBX3hoMXQwLTV4UmNwN1pWOW1YcnJaMTd6dFhvdWF4MFF6NVdoakFFVXFrOHFMNzdlYXdFZUZvMXJmb2FzZHZrMFMzUVF1TGhjWl9XcmVSSmdNbUFvXw?oc=5
-6. **Brands turn to AI micro dramas to engage consumers in China** — pekingpress — Score 43
+5. **Brands turn to AI micro dramas to engage consumers in China** — pekingpress — Score 43
    http://www.pekingpress.com/news/279454283/brands-turn-to-ai-micro-dramas-to-engage-consumers-in-china
-7. **States sue Musk companies over flood of sexualized images made with AI chatbot Grok - Boston Herald** — xAI News — Score 40
+6. **States sue Musk companies over flood of sexualized images made with AI chatbot Grok - Boston Herald** — xAI News — Score 40
    https://news.google.com/rss/articles/CBMie0FVX3lxTE5tWnBsS0tGd0xxcjZkX3JRcHRzRVRuTEVxLWNpLXJieF85ZE5xYTZFMGlfN2M5UFJ1WG5BVmRsTlJtSmFrZWs0ajhqeGJvTWxIN3cwU3pGbXBBWUFrSXlzUWhYZ19Ld0tZaExGa3p0SU5uUWxZTW1vYmR5QQ?oc=5
-8. **GPT-6 models demonstrate intrinsic protein-design capabilities** — OpenAI Blog — Score 40
+7. **GPT-6 models demonstrate intrinsic protein-design capabilities** — OpenAI Blog — Score 40
    https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
-9. **Tracking Diseases Cured by AI** — Hacker News AI — Score 39.8
+8. **Tracking Diseases Cured by AI** — Hacker News AI — Score 39.8
    https://diseasescuredbyai.com/
-10. **‘If we can solve Riemann, what can’t we do?’: mathematicians shocked and excited by AI breakthroughs** — Nature — Score 37
+9. **‘If we can solve Riemann, what can’t we do?’: mathematicians shocked and excited by AI breakthroughs** — Nature — Score 37
    https://www.nature.com/articles/d41586-026-03835-0
+10. **Musk pledges two SpaceX shares for every US child in $18 billion AI charm offensive - Reuters** — Elon Musk AI News — Score 37
+   https://news.google.com/rss/articles/CBMirwFBVV95cUxPNklmekFZWmFURnFwVlBHa2FlTGZwYkxaSkNSRUxMV2lsanFDc2hkdGF1RGhHWlJoUTBicHFXY1B3dWxHa0xmdU5mYzFBbGpYN3Z5N2xTS2U1bVBJeVZQVHRucldkRVhsVlVfNldnTWpRclIzSjJQa0tMMnBFVGhDTS1HYzdwVlctaXowdDJtdVJaNkxLcXo2Tk9Odi1XZnI0c1JScHZycXhWRUNUZmQ4?oc=5
 
 ## 🧪 AI in Science Highlights
 - **GPT-6 models demonstrate intrinsic protein-design capabilities** — https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities
@@ -54,7 +54,7 @@ All coverage: https://www.kxii.com/2026/11/22/tech-outages-are-piling-up-ai-is-r
 - **Fight AI slop without punishing legitimate researchers** — https://www.nature.com/articles/d41586-026-03824-3
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2236
+- Total stories tracked: 2241
 - Most active topic: nvidia
 - Busiest category: AI General News
 
