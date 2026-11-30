@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T20:35:15.576295+00:00",
+  "generated_at": "2026-11-30T08:29:57.985993+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 21,
+      "hackernews": 17,
       "youtube": 106
     },
     "llm_provider": null
@@ -49,18 +49,18 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=QOFjUQnvatw",
           "signal": "I BANNED ChatGPT From Saying ONE WORD… It Used EMOJIS to Cheat 😭💀"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=EowoOJuK0Qs",
-          "signal": "Me treating ChatGPT like my employee 😂💀 You too?"
+          "url": "https://www.youtube.com/watch?v=83M5ww3xP_g",
+          "signal": "NEW ChatGPT Update is CRAZY! 🤯"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=XH0Gtc6yrUY",
+          "signal": "I Ignored ChatGPT Until It LOST ITS MIND 😭💀"
         }
       ],
       "content_ideas": []
@@ -93,7 +93,7 @@
       "content_ideas": []
     },
     {
-      "name": "Woman evicted after landlord's AI assistant told her she could delay r",
+      "name": "Four federal cases trace $974M in Nvidia chips and servers to China",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -113,8 +113,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai",
-          "signal": "Woman evicted after landlord's AI assistant told her she could delay rent"
+          "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
+          "signal": "Four federal cases trace $974M in Nvidia chips and servers to China"
         }
       ],
       "content_ideas": []
@@ -122,7 +122,7 @@
     {
       "name": "Physics Breakthrough Simulator",
       "category": "use_case",
-      "momentum": "rising",
+      "momentum": "hot",
       "platforms": [
         "hackernews"
       ],
@@ -202,33 +202,6 @@
       "content_ideas": []
     },
     {
-      "name": "Crowdsourcing AI Agents to Solve P Equals NP",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 4,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://pequalnp.com/pnp",
-          "signal": "Crowdsourcing AI Agents to Solve P Equals NP"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "Claude",
       "category": "tool_launch",
       "momentum": "hot",
@@ -243,7 +216,7 @@
       "local_relevance": 4,
       "pillar": "practical_earning",
       "best_format": "long_form",
-      "video_worthy": 4,
+      "video_worthy": 5,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
@@ -253,6 +226,11 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=C7cZ_wLDjIs",
           "signal": "Claude Can Design ANYTHING in This FREE CAD Software!"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=eCvwbN7soOM",
+          "signal": "The SIMPLEST Way To Make Money Online With Claude AI In 2027"
         },
         {
           "platform": "youtube",
@@ -266,8 +244,35 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=eCvwbN7soOM",
-          "signal": "The SIMPLEST Way To Make Money Online With Claude AI In 2027"
+          "url": "https://www.youtube.com/watch?v=j6AsGzC2pRk",
+          "signal": "How I Make VIRAL YouTube Shorts with Claude Code(Free Skill)"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 5,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://pequalnp.com/pnp",
+          "signal": "Crowdsourcing AI Agents to Solve P Equals NP"
         }
       ],
       "content_ideas": []
@@ -300,7 +305,7 @@
       "content_ideas": []
     },
     {
-      "name": "SessionGraph: Visualize all your coding agent sessions in one interact",
+      "name": "Tell HN: Don't use AI to write your comments or they'll get automatica",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -320,8 +325,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://sessiongraph.ai/",
-          "signal": "SessionGraph: Visualize all your coding agent sessions in one interactive graph"
+          "url": "https://news.ycombinator.com/item?id=50685061",
+          "signal": "Tell HN: Don't use AI to write your comments or they'll get automatically killed"
         }
       ],
       "content_ideas": []
@@ -420,18 +425,18 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=QOFjUQnvatw",
           "signal": "I BANNED ChatGPT From Saying ONE WORD… It Used EMOJIS to Cheat 😭💀"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=EowoOJuK0Qs",
-          "signal": "Me treating ChatGPT like my employee 😂💀 You too?"
+          "url": "https://www.youtube.com/watch?v=83M5ww3xP_g",
+          "signal": "NEW ChatGPT Update is CRAZY! 🤯"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=XH0Gtc6yrUY",
+          "signal": "I Ignored ChatGPT Until It LOST ITS MIND 😭💀"
         }
       ],
       "content_ideas": []
@@ -451,7 +456,7 @@
       "local_relevance": 4,
       "pillar": "practical_earning",
       "best_format": "long_form",
-      "video_worthy": 4,
+      "video_worthy": 5,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
@@ -461,6 +466,11 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=C7cZ_wLDjIs",
           "signal": "Claude Can Design ANYTHING in This FREE CAD Software!"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=eCvwbN7soOM",
+          "signal": "The SIMPLEST Way To Make Money Online With Claude AI In 2027"
         },
         {
           "platform": "youtube",
@@ -474,8 +484,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=eCvwbN7soOM",
-          "signal": "The SIMPLEST Way To Make Money Online With Claude AI In 2027"
+          "url": "https://www.youtube.com/watch?v=j6AsGzC2pRk",
+          "signal": "How I Make VIRAL YouTube Shorts with Claude Code(Free Skill)"
         }
       ],
       "content_ideas": []
