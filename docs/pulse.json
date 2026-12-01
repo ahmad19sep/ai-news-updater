@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T08:29:57.985993+00:00",
+  "generated_at": "2026-12-01T02:15:13.663417+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,12 +7,41 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 17,
+      "hackernews": 19,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
+    {
+      "name": "We Must Pace the Frontier, Part 2",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://darioamodei.com/post/we-must-pace-the-frontier-part-2",
+          "signal": "We Must Pace the Frontier, Part 2"
+        }
+      ],
+      "content_ideas": []
+    },
     {
       "name": "Chatgpt",
       "category": "tool_launch",
@@ -24,7 +53,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
+      "pillar": "explainer",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -49,45 +78,18 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=QOFjUQnvatw",
-          "signal": "I BANNED ChatGPT From Saying ONE WORD… It Used EMOJIS to Cheat 😭💀"
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=83M5ww3xP_g",
-          "signal": "NEW ChatGPT Update is CRAZY! 🤯"
+          "url": "https://www.youtube.com/watch?v=F1PEICLlEBk",
+          "signal": "Ultimate Guide to ChatGPT in 2026 (Updated for ChatGPT 6 Astra)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=XH0Gtc6yrUY",
-          "signal": "I Ignored ChatGPT Until It LOST ITS MIND 😭💀"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Show HN: I made a tiny live replica of SFO",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://tinysfo.com/",
-          "signal": "Show HN: I made a tiny live replica of SFO"
+          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
         }
       ],
       "content_ideas": []
@@ -105,7 +107,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 9,
+      "video_worthy": 10,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -120,9 +122,9 @@
       "content_ideas": []
     },
     {
-      "name": "Physics Breakthrough Simulator",
+      "name": "CrowdGPT – A Collaboratively Trained AI",
       "category": "use_case",
-      "momentum": "hot",
+      "momentum": "rising",
       "platforms": [
         "hackernews"
       ],
@@ -132,7 +134,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 6,
+      "video_worthy": 10,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -140,27 +142,28 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://pages.ethanmdavidson.com/ai-physics-breakthrough",
-          "signal": "Physics Breakthrough Simulator"
+          "url": "https://www.crowdgpt.net/",
+          "signal": "CrowdGPT – A Collaboratively Trained AI"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "If AI takes every job who will buy things?",
+      "name": "AI is now smarter than me",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
+        "facebook_inferred",
         "hackernews",
-        "linkedin_inferred"
+        "instagram_inferred"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
-      "video_worthy": 6,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 9,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -168,14 +171,14 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://coryalthoff.com/essays/if-ai-takes-every-job-who-will-buy-things",
-          "signal": "If AI takes every job who will buy things?"
+          "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
+          "signal": "AI is now smarter than me"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while",
+      "name": "No WiFi on British Airways today: SSL certificate expired",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -187,7 +190,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 6,
+      "video_worthy": 7,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -195,8 +198,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://github.com/RiccardoSottini/AffrescoUI",
-          "signal": "Why stop at Emacs? Native apps you or an AI reprogram in Clojure while they run"
+          "url": "https://twitter.com/andrewjscott/status/2127358922671497266",
+          "signal": "No WiFi on British Airways today: SSL certificate expired"
         }
       ],
       "content_ideas": []
@@ -204,7 +207,7 @@
     {
       "name": "Claude",
       "category": "tool_launch",
-      "momentum": "hot",
+      "momentum": "rising",
       "platforms": [
         "facebook_inferred",
         "instagram_inferred",
@@ -213,10 +216,10 @@
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
-      "local_relevance": 4,
+      "local_relevance": 0,
       "pillar": "practical_earning",
       "best_format": "long_form",
-      "video_worthy": 5,
+      "video_worthy": 6,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
@@ -224,13 +227,13 @@
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=C7cZ_wLDjIs",
-          "signal": "Claude Can Design ANYTHING in This FREE CAD Software!"
+          "url": "https://www.youtube.com/watch?v=eCvwbN7soOM",
+          "signal": "The SIMPLEST Way To Make Money Online With Claude AI In 2027"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=eCvwbN7soOM",
-          "signal": "The SIMPLEST Way To Make Money Online With Claude AI In 2027"
+          "url": "https://www.youtube.com/watch?v=hrWbPu2_Tcc",
+          "signal": "GILA! Bikin Video AI 99 Gaya Berbeda Pakai 1 Skill Gratis Ini - Tutorial Animasi Claude Gratis"
         },
         {
           "platform": "youtube",
@@ -244,8 +247,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=j6AsGzC2pRk",
-          "signal": "How I Make VIRAL YouTube Shorts with Claude Code(Free Skill)"
+          "url": "https://www.youtube.com/watch?v=P3foBOgR3EQ",
+          "signal": "I Made Viral Documentary Videos Using Only Claude Code (FREE PLUGIN)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=thvBhKFX1YU",
+          "signal": "How to Make VIRAL YouTube Shorts with Claude (Full Automation)"
         }
       ],
       "content_ideas": []
@@ -278,7 +286,7 @@
       "content_ideas": []
     },
     {
-      "name": "AI Isn't That Dangerous",
+      "name": "GPT-6 Astra sabotages AI safety efforts",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -290,7 +298,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 4,
+      "video_worthy": 3,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -298,8 +306,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.verysane.ai/p/ai-isnt-that-dangerous",
-          "signal": "AI Isn't That Dangerous"
+          "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+          "signal": "GPT-6 Astra sabotages AI safety efforts"
         }
       ],
       "content_ideas": []
@@ -332,7 +340,7 @@
       "content_ideas": []
     },
     {
-      "name": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations",
+      "name": "AWS Launches Quick Docs, Sheets and Slides",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -352,28 +360,26 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.chosun.com/english/industry-en/2026/11/27/C4UJBF7FORHGNAJTE4G27BS7JQ/",
-          "signal": "Character.ai Bankruptcy Auctions 21M Users' Private Conversations"
+          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+          "signal": "AWS Launches Quick Docs, Sheets and Slides"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "The AI-designed USB-C LTE Modem is built, and it makes calls",
+      "name": "Show HN: Flat fee inference limited by speed, not tokens",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
-      "local_relevance": 4,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 3,
+      "local_relevance": 0,
+      "pillar": "explainer",
+      "best_format": "short",
+      "video_worthy": 2,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -381,14 +387,68 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://koppar.ai/blog/lte-modem-bring-up/",
-          "signal": "The AI-designed USB-C LTE Modem is built, and it makes calls"
+          "url": "https://wideband.dev/app?promo=HACKERNEWS",
+          "signal": "Show HN: Flat fee inference limited by speed, not tokens"
         }
       ],
       "content_ideas": []
     }
   ],
   "rising_tools": [
+    {
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "instagram_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "practical_earning",
+      "best_format": "long_form",
+      "video_worthy": 6,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=eCvwbN7soOM",
+          "signal": "The SIMPLEST Way To Make Money Online With Claude AI In 2027"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=hrWbPu2_Tcc",
+          "signal": "GILA! Bikin Video AI 99 Gaya Berbeda Pakai 1 Skill Gratis Ini - Tutorial Animasi Claude Gratis"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=xB4QZYOE2e4",
+          "signal": "Stop Paying For Claude: Get Fable 5.2 FREE (It Made a Film, a Game and a Song)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=67l7sdY_FKA",
+          "signal": "How to Use Claude Code for FREE? (10.1 Billion Tokens)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=P3foBOgR3EQ",
+          "signal": "I Made Viral Documentary Videos Using Only Claude Code (FREE PLUGIN)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=thvBhKFX1YU",
+          "signal": "How to Make VIRAL YouTube Shorts with Claude (Full Automation)"
+        }
+      ],
+      "content_ideas": []
+    },
     {
       "name": "Chatgpt",
       "category": "tool_launch",
@@ -400,7 +460,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
+      "pillar": "explainer",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -425,72 +485,23 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=QOFjUQnvatw",
-          "signal": "I BANNED ChatGPT From Saying ONE WORD… It Used EMOJIS to Cheat 😭💀"
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=83M5ww3xP_g",
-          "signal": "NEW ChatGPT Update is CRAZY! 🤯"
+          "url": "https://www.youtube.com/watch?v=F1PEICLlEBk",
+          "signal": "Ultimate Guide to ChatGPT in 2026 (Updated for ChatGPT 6 Astra)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=XH0Gtc6yrUY",
-          "signal": "I Ignored ChatGPT Until It LOST ITS MIND 😭💀"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 4,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
-      "video_worthy": 5,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=C7cZ_wLDjIs",
-          "signal": "Claude Can Design ANYTHING in This FREE CAD Software!"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=eCvwbN7soOM",
-          "signal": "The SIMPLEST Way To Make Money Online With Claude AI In 2027"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=xB4QZYOE2e4",
-          "signal": "Stop Paying For Claude: Get Fable 5.2 FREE (It Made a Film, a Game and a Song)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=67l7sdY_FKA",
-          "signal": "How to Use Claude Code for FREE? (10.1 Billion Tokens)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=j6AsGzC2pRk",
-          "signal": "How I Make VIRAL YouTube Shorts with Claude Code(Free Skill)"
+          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
         }
       ],
       "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "Chatgpt — strongest signal this cycle"
+  "tool_of_week_candidate": "We Must Pace the Frontier, Part 2 — strongest signal this cycle"
 }
