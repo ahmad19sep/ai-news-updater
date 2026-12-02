@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T02:15:13.663417+00:00",
+  "generated_at": "2026-12-02T02:42:07.146059+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 19,
+      "hackernews": 23,
       "youtube": 106
     },
     "llm_provider": null
@@ -47,14 +47,16 @@
       "category": "tool_launch",
       "momentum": "hot",
       "platforms": [
+        "facebook_inferred",
+        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
+      "pillar": "practical_earning",
+      "best_format": "long_form",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -63,60 +65,33 @@
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=L6ngHG4wUM4",
-          "signal": "chatgpt gone wrong series😂 #shorts #chatgpt #viral #trending #shortsfeed #funny  @bindaasbablu"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=LQl6lH4n6cA",
           "signal": "ChatGPT Scam in School 😂 #shorts #ytshorts #teratrigun"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=3Ym_IwwsG84",
-          "signal": "I Let ChatGPT dots Run My Computers and Daily Automations"
+          "url": "https://www.youtube.com/watch?v=EowoOJuK0Qs",
+          "signal": "Me treating ChatGPT like my employee 😂💀 You too?"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+          "url": "https://www.youtube.com/watch?v=LhY-NtiVbnY",
+          "signal": "chat gpt knows better 💪💔.. Im dying #chess #clutchchess #gothamchess #chatgpt"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=F1PEICLlEBk",
-          "signal": "Ultimate Guide to ChatGPT in 2026 (Updated for ChatGPT 6 Astra)"
+          "url": "https://www.youtube.com/watch?v=gQGrs5bezuA",
+          "signal": "Cómo hacer enojar a ChatGPT en 7.36 segundos 😡"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Four federal cases trace $974M in Nvidia chips and servers to China",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
+          "url": "https://www.youtube.com/watch?v=eGNuKEyUqPY",
+          "signal": "ChatGPT Found An Impossible Mate In One 😭"
+        },
         {
-          "platform": "hackernews",
-          "url": "https://ailately.com/articles/chip-smuggling-route-to-china",
-          "signal": "Four federal cases trace $974M in Nvidia chips and servers to China"
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QFmhKvOJFEI",
+          "signal": "Chatgpt Se Photo Banao | Make Money by Creating Photos | फोटो बनाकर पैसा कैसे कमाएं"
         }
       ],
       "content_ideas": []
@@ -149,6 +124,79 @@
       "content_ideas": []
     },
     {
+      "name": "Hetzner Inference API",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.hetzner.com/ai/inference-api/",
+          "signal": "Hetzner Inference API"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred",
+        "linkedin_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+          "signal": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LLIMRXL7zS4",
+          "signal": "Run This New Claude Level FREE Unlimited AI On Your Laptop (3-Step Setup)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=GrFez9F0TF4",
+          "signal": "How To Make VIRAL Animated Shorts Using Claude Code (Full Workflow)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=EA0_aI1CkWI",
+          "signal": "9 Fastest Claude AI Side Hustles You Can Do at Night (Start Before 2027)"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "AI is now smarter than me",
       "category": "use_case",
       "momentum": "rising",
@@ -163,7 +211,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "reel",
-      "video_worthy": 9,
+      "video_worthy": 10,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -173,6 +221,33 @@
           "platform": "hackernews",
           "url": "https://geohot.github.io//blog/jekyll/update/2026/11/30/ai-is-smarter-than-me.html",
           "signal": "AI is now smarter than me"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 9,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+          "signal": "Squashfs: Fix a lot of AI issues and AI style issues"
         }
       ],
       "content_ideas": []
@@ -190,7 +265,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 7,
+      "video_worthy": 8,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -205,61 +280,7 @@
       "content_ideas": []
     },
     {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
-      "video_worthy": 6,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=eCvwbN7soOM",
-          "signal": "The SIMPLEST Way To Make Money Online With Claude AI In 2027"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hrWbPu2_Tcc",
-          "signal": "GILA! Bikin Video AI 99 Gaya Berbeda Pakai 1 Skill Gratis Ini - Tutorial Animasi Claude Gratis"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=xB4QZYOE2e4",
-          "signal": "Stop Paying For Claude: Get Fable 5.2 FREE (It Made a Film, a Game and a Song)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=67l7sdY_FKA",
-          "signal": "How to Use Claude Code for FREE? (10.1 Billion Tokens)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=P3foBOgR3EQ",
-          "signal": "I Made Viral Documentary Videos Using Only Claude Code (FREE PLUGIN)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=thvBhKFX1YU",
-          "signal": "How to Make VIRAL YouTube Shorts with Claude (Full Automation)"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Crowdsourcing AI Agents to Solve P Equals NP",
+      "name": "CellGemma: Predicting cell responses to help accelerate cancer researc",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -271,7 +292,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 5,
+      "video_worthy": 6,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -279,8 +300,78 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://pequalnp.com/pnp",
-          "signal": "Crowdsourcing AI Agents to Solve P Equals NP"
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/cellgemma/",
+          "signal": "CellGemma: Predicting cell responses to help accelerate cancer research"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Gemini",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 6,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://flaviocopes.com/google-ai-account-bans/",
+          "signal": "It seems a Gemini ban might not be limited to just Gemini"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ePSS9aoxVbM",
+          "signal": "first time use ai | chatgpt | zx10r | r15 #shorts #viral  #r15 #chatgpt #ai #gemini #bike"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=DLPdApfev0k",
+          "signal": "first time use ai | chatgpt | brother and sister | #shorts #viral  #r15 #chatgpt #ai #gemini #bike"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ijeck-wpagg",
+          "signal": "ChatGPT ☠️#challenge​ #gemini​ #challengeaccepted​ #viral​ #bengali​ #youtubeshorts​ #youtube​"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent b",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "explainer",
+      "best_format": "short",
+      "video_worthy": 4,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
+          "signal": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior"
         }
       ],
       "content_ideas": []
@@ -298,7 +389,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 3,
+      "video_worthy": 4,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -311,87 +402,6 @@
         }
       ],
       "content_ideas": []
-    },
-    {
-      "name": "Tell HN: Don't use AI to write your comments or they'll get automatica",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 3,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50685061",
-          "signal": "Tell HN: Don't use AI to write your comments or they'll get automatically killed"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "AWS Launches Quick Docs, Sheets and Slides",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 3,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
-          "signal": "AWS Launches Quick Docs, Sheets and Slides"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Show HN: Flat fee inference limited by speed, not tokens",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
-      "video_worthy": 2,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://wideband.dev/app?promo=HACKERNEWS",
-          "signal": "Show HN: Flat fee inference limited by speed, not tokens"
-        }
-      ],
-      "content_ideas": []
     }
   ],
   "rising_tools": [
@@ -399,6 +409,95 @@
       "name": "Claude",
       "category": "tool_launch",
       "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred",
+        "linkedin_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
+          "signal": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LLIMRXL7zS4",
+          "signal": "Run This New Claude Level FREE Unlimited AI On Your Laptop (3-Step Setup)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=GrFez9F0TF4",
+          "signal": "How To Make VIRAL Animated Shorts Using Claude Code (Full Workflow)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=EA0_aI1CkWI",
+          "signal": "9 Fastest Claude AI Side Hustles You Can Do at Night (Start Before 2027)"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Gemini",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 6,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://flaviocopes.com/google-ai-account-bans/",
+          "signal": "It seems a Gemini ban might not be limited to just Gemini"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ePSS9aoxVbM",
+          "signal": "first time use ai | chatgpt | zx10r | r15 #shorts #viral  #r15 #chatgpt #ai #gemini #bike"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=DLPdApfev0k",
+          "signal": "first time use ai | chatgpt | brother and sister | #shorts #viral  #r15 #chatgpt #ai #gemini #bike"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ijeck-wpagg",
+          "signal": "ChatGPT ☠️#challenge​ #gemini​ #challengeaccepted​ #viral​ #bengali​ #youtubeshorts​ #youtube​"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Chatgpt",
+      "category": "tool_launch",
+      "momentum": "hot",
       "platforms": [
         "facebook_inferred",
         "instagram_inferred",
@@ -410,58 +509,6 @@
       "local_relevance": 0,
       "pillar": "practical_earning",
       "best_format": "long_form",
-      "video_worthy": 6,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=eCvwbN7soOM",
-          "signal": "The SIMPLEST Way To Make Money Online With Claude AI In 2027"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hrWbPu2_Tcc",
-          "signal": "GILA! Bikin Video AI 99 Gaya Berbeda Pakai 1 Skill Gratis Ini - Tutorial Animasi Claude Gratis"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=xB4QZYOE2e4",
-          "signal": "Stop Paying For Claude: Get Fable 5.2 FREE (It Made a Film, a Game and a Song)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=67l7sdY_FKA",
-          "signal": "How to Use Claude Code for FREE? (10.1 Billion Tokens)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=P3foBOgR3EQ",
-          "signal": "I Made Viral Documentary Videos Using Only Claude Code (FREE PLUGIN)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=thvBhKFX1YU",
-          "signal": "How to Make VIRAL YouTube Shorts with Claude (Full Automation)"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Chatgpt",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -470,33 +517,33 @@
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=L6ngHG4wUM4",
-          "signal": "chatgpt gone wrong series😂 #shorts #chatgpt #viral #trending #shortsfeed #funny  @bindaasbablu"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=LQl6lH4n6cA",
           "signal": "ChatGPT Scam in School 😂 #shorts #ytshorts #teratrigun"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=3Ym_IwwsG84",
-          "signal": "I Let ChatGPT dots Run My Computers and Daily Automations"
+          "url": "https://www.youtube.com/watch?v=EowoOJuK0Qs",
+          "signal": "Me treating ChatGPT like my employee 😂💀 You too?"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+          "url": "https://www.youtube.com/watch?v=LhY-NtiVbnY",
+          "signal": "chat gpt knows better 💪💔.. Im dying #chess #clutchchess #gothamchess #chatgpt"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=F1PEICLlEBk",
-          "signal": "Ultimate Guide to ChatGPT in 2026 (Updated for ChatGPT 6 Astra)"
+          "url": "https://www.youtube.com/watch?v=gQGrs5bezuA",
+          "signal": "Cómo hacer enojar a ChatGPT en 7.36 segundos 😡"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
+          "url": "https://www.youtube.com/watch?v=eGNuKEyUqPY",
+          "signal": "ChatGPT Found An Impossible Mate In One 😭"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QFmhKvOJFEI",
+          "signal": "Chatgpt Se Photo Banao | Make Money by Creating Photos | फोटो बनाकर पैसा कैसे कमाएं"
         }
       ],
       "content_ideas": []
