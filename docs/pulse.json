@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T07:58:18.366130+00:00",
+  "generated_at": "2026-12-04T20:54:28.081556+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,174 +7,12 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 30,
+      "hackernews": 25,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
-    {
-      "name": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so f",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-          "signal": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Objections to \"AI\"",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://eugenrochko.com/robots",
-          "signal": "Objections to \"AI\""
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "The end of freelance web development",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 4,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://marcarea.com/weblog/2026/11/04/ai-and-me",
-          "signal": "The end of freelance web development"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Chatgpt",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LhY-NtiVbnY",
-          "signal": "chat gpt knows better 💪💔.. Im dying #chess #clutchchess #gothamchess #chatgpt"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=3Ym_IwwsG84",
-          "signal": "I Let ChatGPT dots Run My Computers and Daily Automations"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=nbbHT9T1vzI",
-          "signal": "ChatGPT Dots Now Included With Plus. What They Can Do"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Gaf_jCnA6mc",
-          "signal": "ChatGPT Tutorial: How to Use Chat GPT For Beginners"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=vMvkR8WEOpE",
-          "signal": "ChatGPT Just Changed A LOT AGAIN (Here’s What’s New)"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "A fictional, and simplified, account of an AI-enabled attack",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://ai-killchain.airwars.org",
-          "signal": "A fictional, and simplified, account of an AI-enabled attack"
-        }
-      ],
-      "content_ideas": []
-    },
     {
       "name": "Qwen",
       "category": "tool_launch",
@@ -237,7 +75,7 @@
       "content_ideas": []
     },
     {
-      "name": "The bitter lesson ate your AI factory",
+      "name": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so f",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -257,8 +95,141 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://zmievsa.org/posts/the-bitter-lesson-ate-your-ai-factory/",
-          "signal": "The bitter lesson ate your AI factory"
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "signal": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Chatgpt",
+      "category": "tool_launch",
+      "momentum": "hot",
+      "platforms": [
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "explainer",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LhY-NtiVbnY",
+          "signal": "chat gpt knows better 💪💔.. Im dying #chess #clutchchess #gothamchess #chatgpt"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3Ym_IwwsG84",
+          "signal": "I Let ChatGPT dots Run My Computers and Daily Automations"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=nbbHT9T1vzI",
+          "signal": "ChatGPT Dots Now Included With Plus. What They Can Do"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=GSJzMTa8XbY",
+          "signal": "AI News: Beautiful New ChatGPT App, Huge Grok Bot Update, and Anthropic Slows Down"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Gaf_jCnA6mc",
+          "signal": "ChatGPT Tutorial: How to Use Chat GPT For Beginners"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "A fictional, and simplified, account of an AI-enabled attack",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://ai-killchain.airwars.org",
+          "signal": "A fictional, and simplified, account of an AI-enabled attack"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://an.dywa.ng/ecc.html",
+          "signal": "Did AI rediscover a cryptographic attack NSA had known since 2015?"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+          "signal": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)"
         }
       ],
       "content_ideas": []
@@ -291,7 +262,7 @@
       "content_ideas": []
     },
     {
-      "name": "GameMaker adopts Godot's AI policy, hoping to establish consistency",
+      "name": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -311,8 +282,35 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://gamemaker.io/en/blog/gamemaker-ai-contributions",
-          "signal": "GameMaker adopts Godot's AI policy, hoping to establish consistency"
+          "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
+          "signal": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\""
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Intellectual Debt After Generative AI",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+          "signal": "Intellectual Debt After Generative AI"
         }
       ],
       "content_ideas": []
@@ -345,8 +343,8 @@
       "content_ideas": []
     },
     {
-      "name": "AI adoption is an org design problem",
-      "category": "use_case",
+      "name": "Flux",
+      "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
         "facebook_inferred",
@@ -356,19 +354,19 @@
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
-      "local_relevance": 4,
+      "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "reel",
-      "video_worthy": 8,
+      "video_worthy": 6,
       "monetization": {
-        "affiliate_likely": false,
+        "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
-          "signal": "AI adoption is an org design problem"
+          "url": "https://bfl.ai/blog/flux-3-1",
+          "signal": "Flux 3.1 Image"
         }
       ],
       "content_ideas": []
@@ -410,6 +408,35 @@
       "content_ideas": []
     },
     {
+      "name": "Flux",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 6,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://bfl.ai/blog/flux-3-1",
+          "signal": "Flux 3.1 Image"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Chatgpt",
       "category": "tool_launch",
       "momentum": "hot",
@@ -435,6 +462,11 @@
         },
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=3Ym_IwwsG84",
           "signal": "I Let ChatGPT dots Run My Computers and Daily Automations"
         },
@@ -445,23 +477,18 @@
         },
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=GSJzMTa8XbY",
+          "signal": "AI News: Beautiful New ChatGPT App, Huge Grok Bot Update, and Anthropic Slows Down"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=Gaf_jCnA6mc",
           "signal": "ChatGPT Tutorial: How to Use Chat GPT For Beginners"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=vMvkR8WEOpE",
-          "signal": "ChatGPT Just Changed A LOT AGAIN (Here’s What’s New)"
         }
       ],
       "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so f — strongest signal this cycle"
+  "tool_of_week_candidate": "Qwen — strongest signal this cycle"
 }
