@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T07:30:42.305078+00:00",
+  "generated_at": "2026-12-04T07:58:18.366130+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,12 +7,39 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 29,
+      "hackernews": 30,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
+    {
+      "name": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so f",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
+          "signal": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth"
+        }
+      ],
+      "content_ideas": []
+    },
     {
       "name": "Objections to \"AI\"",
       "category": "use_case",
@@ -36,60 +63,6 @@
           "platform": "hackernews",
           "url": "https://eugenrochko.com/robots",
           "signal": "Objections to \"AI\""
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Chatgpt",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=NRh9EBUN6lA",
-          "signal": "This AI Trading Tool Connects ChatGPT to Real Markets?! Liquid Review"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=EowoOJuK0Qs",
-          "signal": "Me treating ChatGPT like my employee 😂💀 You too?"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LhY-NtiVbnY",
-          "signal": "chat gpt knows better 💪💔.. Im dying #chess #clutchchess #gothamchess #chatgpt"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=gQGrs5bezuA",
-          "signal": "Cómo hacer enojar a ChatGPT en 7.36 segundos 😡"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=eGNuKEyUqPY",
-          "signal": "ChatGPT Found An Impossible Mate In One 😭"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=-ZFyby8Bc8Y",
-          "signal": "ChatGPT Has Become the Teacher’s Teacher! 😂🤖 The Student Has Outsmarted Everyone! #Shorts"
         }
       ],
       "content_ideas": []
@@ -124,14 +97,92 @@
       "content_ideas": []
     },
     {
-      "name": "Claude",
+      "name": "Chatgpt",
+      "category": "tool_launch",
+      "momentum": "hot",
+      "platforms": [
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "explainer",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LhY-NtiVbnY",
+          "signal": "chat gpt knows better 💪💔.. Im dying #chess #clutchchess #gothamchess #chatgpt"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3Ym_IwwsG84",
+          "signal": "I Let ChatGPT dots Run My Computers and Daily Automations"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=nbbHT9T1vzI",
+          "signal": "ChatGPT Dots Now Included With Plus. What They Can Do"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Gaf_jCnA6mc",
+          "signal": "ChatGPT Tutorial: How to Use Chat GPT For Beginners"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=vMvkR8WEOpE",
+          "signal": "ChatGPT Just Changed A LOT AGAIN (Here’s What’s New)"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "A fictional, and simplified, account of an AI-enabled attack",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://ai-killchain.airwars.org",
+          "signal": "A fictional, and simplified, account of an AI-enabled attack"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Qwen",
       "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
         "facebook_inferred",
         "hackernews",
-        "instagram_inferred",
-        "youtube"
+        "instagram_inferred"
       ],
       "what_it_is": "",
       "audience_angle": "",
@@ -147,29 +198,19 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-          "signal": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses"
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "signal": "Qwen4-35B-A3B"
         },
         {
           "platform": "hackernews",
-          "url": "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
-          "signal": "MSFT AI CEO: Anthropic's efforts to protect Claude's feelings 'dangerous'"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LLIMRXL7zS4",
-          "signal": "Run This New Claude Level FREE Unlimited AI On Your Laptop (3-Step Setup)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=GrFez9F0TF4",
-          "signal": "I Made Viral NEW AI Animation Videos Using Claude (FREE Skill)"
+          "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+          "signal": "Qwen4 35B A3B – Artificial Analysis"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so f",
+      "name": "I quit big tech to build with AI",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -189,64 +230,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-          "signal": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Hetzner Inference API",
-      "category": "use_case",
-      "momentum": "hot",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.hetzner.com/ai/inference-api/",
-          "signal": "Hetzner Inference API"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Code-driven AI illustrations are more useful than images from image mo",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
-          "signal": "Code-driven AI illustrations are more useful than images from image models"
+          "url": "https://drawsolve.com/blog/building-with-ai",
+          "signal": "I quit big tech to build with AI"
         }
       ],
       "content_ideas": []
@@ -279,60 +264,7 @@
       "content_ideas": []
     },
     {
-      "name": "Gemini",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-          "signal": "Gemini 4 Live and Gemini 4 Live Translate"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://flaviocopes.com/google-ai-account-bans/",
-          "signal": "It seems a Gemini ban might not be limited to just Gemini"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ePSS9aoxVbM",
-          "signal": "first time use ai | chatgpt | zx10r | r15 #shorts #viral  #r15 #chatgpt #ai #gemini #bike"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=DLPdApfev0k",
-          "signal": "first time use ai | chatgpt | brother and sister | #shorts #viral  #r15 #chatgpt #ai #gemini #bike"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ijeck-wpagg",
-          "signal": "ChatGPT ☠️#challenge​ #gemini​ #challengeaccepted​ #viral​ #bengali​ #youtubeshorts​ #youtube​"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=CctQNPirgDw",
-          "signal": "1 Se 1 Lakh Tak Ginti : Gemini Shocked 😳 #ai #gemini #chatgpt #tricky #tech"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent b",
+      "name": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts mod",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -342,7 +274,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "explainer",
+      "pillar": "discovery",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -352,8 +284,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.quantamagazine.org/does-behavior-emerge-from-beyond-the-physical-world-20261130/",
-          "signal": "Michael Levin's \"Platonic Space Hypothesis\" aims to explain emergent behavior"
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "signal": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model"
         }
       ],
       "content_ideas": []
@@ -386,7 +318,7 @@
       "content_ideas": []
     },
     {
-      "name": "Squashfs: Fix a lot of AI issues and AI style issues",
+      "name": "Redmond WA Police secretly implemented AI mass surveillance",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -406,8 +338,37 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
-          "signal": "Squashfs: Fix a lot of AI issues and AI style issues"
+          "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
+          "signal": "Redmond WA Police secretly implemented AI mass surveillance"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "AI adoption is an org design problem",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 4,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 8,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://cottageindustry.ai/p/ai-adoption-is-an-org-design-problem",
+          "signal": "AI adoption is an org design problem"
         }
       ],
       "content_ideas": []
@@ -415,14 +376,13 @@
   ],
   "rising_tools": [
     {
-      "name": "Claude",
+      "name": "Qwen",
       "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
         "facebook_inferred",
         "hackernews",
-        "instagram_inferred",
-        "youtube"
+        "instagram_inferred"
       ],
       "what_it_is": "",
       "audience_angle": "",
@@ -438,76 +398,13 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.requesty.ai/blog/claude-5-minute-prompt-cache",
-          "signal": "Claude 5-minute prompt cache vs GPT 30-minute cache: the cost of pauses"
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "signal": "Qwen4-35B-A3B"
         },
         {
           "platform": "hackernews",
-          "url": "https://www.businessinsider.com/microsoft-ai-ceo-says-anthropics-claude-welfare-plan-is-dangerous-2026-12",
-          "signal": "MSFT AI CEO: Anthropic's efforts to protect Claude's feelings 'dangerous'"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LLIMRXL7zS4",
-          "signal": "Run This New Claude Level FREE Unlimited AI On Your Laptop (3-Step Setup)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=GrFez9F0TF4",
-          "signal": "I Made Viral NEW AI Animation Videos Using Claude (FREE Skill)"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Gemini",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
-          "signal": "Gemini 4 Live and Gemini 4 Live Translate"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://flaviocopes.com/google-ai-account-bans/",
-          "signal": "It seems a Gemini ban might not be limited to just Gemini"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ePSS9aoxVbM",
-          "signal": "first time use ai | chatgpt | zx10r | r15 #shorts #viral  #r15 #chatgpt #ai #gemini #bike"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=DLPdApfev0k",
-          "signal": "first time use ai | chatgpt | brother and sister | #shorts #viral  #r15 #chatgpt #ai #gemini #bike"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ijeck-wpagg",
-          "signal": "ChatGPT ☠️#challenge​ #gemini​ #challengeaccepted​ #viral​ #bengali​ #youtubeshorts​ #youtube​"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=CctQNPirgDw",
-          "signal": "1 Se 1 Lakh Tak Ginti : Gemini Shocked 😳 #ai #gemini #chatgpt #tricky #tech"
+          "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+          "signal": "Qwen4 35B A3B – Artificial Analysis"
         }
       ],
       "content_ideas": []
@@ -517,16 +414,14 @@
       "category": "tool_launch",
       "momentum": "hot",
       "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
+      "pillar": "explainer",
+      "best_format": "short",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -535,38 +430,38 @@
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=NRh9EBUN6lA",
-          "signal": "This AI Trading Tool Connects ChatGPT to Real Markets?! Liquid Review"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=EowoOJuK0Qs",
-          "signal": "Me treating ChatGPT like my employee 😂💀 You too?"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=LhY-NtiVbnY",
           "signal": "chat gpt knows better 💪💔.. Im dying #chess #clutchchess #gothamchess #chatgpt"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=gQGrs5bezuA",
-          "signal": "Cómo hacer enojar a ChatGPT en 7.36 segundos 😡"
+          "url": "https://www.youtube.com/watch?v=3Ym_IwwsG84",
+          "signal": "I Let ChatGPT dots Run My Computers and Daily Automations"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=eGNuKEyUqPY",
-          "signal": "ChatGPT Found An Impossible Mate In One 😭"
+          "url": "https://www.youtube.com/watch?v=nbbHT9T1vzI",
+          "signal": "ChatGPT Dots Now Included With Plus. What They Can Do"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=-ZFyby8Bc8Y",
-          "signal": "ChatGPT Has Become the Teacher’s Teacher! 😂🤖 The Student Has Outsmarted Everyone! #Shorts"
+          "url": "https://www.youtube.com/watch?v=Gaf_jCnA6mc",
+          "signal": "ChatGPT Tutorial: How to Use Chat GPT For Beginners"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=vMvkR8WEOpE",
+          "signal": "ChatGPT Just Changed A LOT AGAIN (Here’s What’s New)"
         }
       ],
       "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "Objections to \"AI\" — strongest signal this cycle"
+  "tool_of_week_candidate": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so f — strongest signal this cycle"
 }
