@@ -7,18 +7,18 @@ Best source link: https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJR
 All coverage: https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0bFBoTFpHQWJITWtEWWp6eEhxTjRaeE92aTF4MFhCWW0wZHJzenJNR2RzalJ2UnMxdVItNklnMWR3dUVZWGhiQWpUM1NaQndkcEU3X3FWd1lwOW9IZ01XX0JDamxLMjJjbnlzaHhpUi12aFI0TmE2V3AyRFlKTm10NzBoYXpXZVJvT2JodHhpMS1Db19CVnFCTWMxa09mcHJjUnpxZzFIWXJ6SEs4NkpjY21kSUYxZGY4ekhKTE1n?oc=5 · https://news.google.com/rss/articles/CBMiwgFBVV95cUxORGtaRHRmZFVzbDd6T3F0WEZKY2VWWWZzb2kwYUZfWlJVaFVzUW1IOVdYZlZMbE4zT2JjTXdCSmsxUHEwNE42SmpETW1vamYxZC1PWFhvV0JfNWlqS3o2VnNaV0pHaVJLS2xRcWo1c3p0QV9SeUFNSDd2RF8yNm5sdk4tUTlzamd6MEtBNmNlOHNZcXdOU1ZaUjhxNHZXXzgxR1JhRmFGT2xOUWpHT2hyNFV1VEZ6UzVTek1MQ2dfX1g0UQ?oc=5 · https://www.cp24.com/news/world/2026/12/04/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/ · https://www.ctvnews.ca/canada/royal-family/article/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/ · https://www.local10.com/tech/2026/12/04/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/ · https://www.wral.com/news/ap/5f2f9-king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/
 
 ## 🤯 Most Interesting / Real-World AI Uses
-1. **What is Lean? A guide to the software verifying AI maths breakthroughs** — science angle
+1. **OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI** — science angle
+   https://www.nature.com/articles/d41586-026-03994-0
+2. **What is Lean? A guide to the software verifying AI maths breakthroughs** — science angle
    https://www.nature.com/articles/d41586-026-03876-5
-2. **Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research** — science angle
+3. **Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research** — science angle
    https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/
-3. **New USF Health-developed AI app could help doctors identify airway problems sooner - the University of South Florida** — science angle
+4. **New USF Health-developed AI app could help doctors identify airway problems sooner - the University of South Florida** — science angle
    https://news.google.com/rss/articles/CBMiwgFBVV95cUxORWYtbU9TWFNybDRZQlhlUWxDdEtvOWlvZGtybXNMb0dOYXU4YzdFSDhRYUU2ODZ3YWxlRlJxQmpMN1RnSm1KSU4zb2ozcFpKV1BuM1ZyTHpnbVdjMl9LaDRIeG4zRzl2SDVrTE5ablM2SnRxY2c3STlJUVpGQkR0V3hTY0JhWHZFaXk2T1A5WWNsalZJSXpnV3pEVXBicllIbUZidnhYSlNWNm10M1AyWV9pSHJMaGFpbkN2dkpINkJJUQ?oc=5
-4. **What 580,000 ChatGPT messages reveal about how scientists use AI** — science angle
+5. **What 580,000 ChatGPT messages reveal about how scientists use AI** — science angle
    https://www.nature.com/articles/d41586-026-03898-z
-5. **Yale scientists develop brain-computer interface that lets you play video games with your mind** — science angle
+6. **Yale scientists develop brain-computer interface that lets you play video games with your mind** — science angle
    https://www.sciencedaily.com/releases/2026/11/261128193140.htm
-6. **AI is not the goal. Better patient care is. - American Medical Association | AMA** — science angle
-   https://news.google.com/rss/articles/CBMilgFBVV95cUxNQ0g5eHJ5bjJaNk1FZHBKbC05R3NkaWltMTRuVkhMMjRoQm1fY3JodVFnTlBfX0J5TVdoVHZrVW16SFlkNXRzVDhoX0pUeFAxR091dWVYZFVYamxoUHhiRW4xd0VjTGFHSmplS09ETWVsTTRxMkQ3NHk0ejlmU0d0S25BbVlEOEtMTmtoay1HamtST3RCcnc?oc=5
 7. **Transforming healthcare with AI: Advancing personalized medicine and patient outcomes - News-Medical** — science angle
    https://news.google.com/rss/articles/CBMizAFBVV95cUxPQlNIZ1RfdU1VbHJPTm9iRGl2cFZkZTdFS2Z4QlYxY3pxbGhfYnhiNjktWWxrZUZZcVVYci1LWm1WZkJHZVZCVkc0b29tLUFSYVdBZHlBYjcyV2VMVTNfY3BfcFNTZkZ6S0xvYXNlX3YxSkdoci1CQmVhejdySW9xWTdSUzcweU8tUUFRWExwNGU2bkNtam1UQ0NhZEUydkJPSTM3N2dkUlVFb1RDS1pJVlItMm1Jd003STUyX0gwTHVNeDh4enA1enFEbmM?oc=5
 8. **Will AI replace doctors? Not the part that heals - KevinMD.com** — science angle
@@ -47,14 +47,14 @@ All coverage: https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0b
    https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5
 
 ## 🧪 AI in Science Highlights
+- **OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI** — https://www.nature.com/articles/d41586-026-03994-0
 - **What is Lean? A guide to the software verifying AI maths breakthroughs** — https://www.nature.com/articles/d41586-026-03876-5
 - **Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research** — https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/
 - **New USF Health-developed AI app could help doctors identify airway problems sooner - the University of South Florida** — https://news.google.com/rss/articles/CBMiwgFBVV95cUxORWYtbU9TWFNybDRZQlhlUWxDdEtvOWlvZGtybXNMb0dOYXU4YzdFSDhRYUU2ODZ3YWxlRlJxQmpMN1RnSm1KSU4zb2ozcFpKV1BuM1ZyTHpnbVdjMl9LaDRIeG4zRzl2SDVrTE5ablM2SnRxY2c3STlJUVpGQkR0V3hTY0JhWHZFaXk2T1A5WWNsalZJSXpnV3pEVXBicllIbUZidnhYSlNWNm10M1AyWV9pSHJMaGFpbkN2dkpINkJJUQ?oc=5
 - **AI in Clinical Trials Market to Hit USD 77.30 Billion by 2034, Driven by AI-Powered Drug Development and a 39.14% CAGR | Fortune Business Insights™** — https://nynewsly.com/ai-in-clinical-trials-market-to-hit-usd-77-30-billion-by-2034-driven-by-ai-powered-drug-development-and-a-39-14-cagr-fortune-business-insights/69600/
-- **Mistral’s latest AI model tackles physics instead of language - Semafor** — https://news.google.com/rss/articles/CBMipgFBVV95cUxNLVZhbnNwaWNKV2t2YVE1aXBzeDMtcG5keS1zdkdkcnVRS05na1hMamk4YVQwNE1pVXFJRVE0akRCYWVRWGRobVB1M2xVOVNXQUp5cGo0QnB0b2xObW9iSTVkSUx3OE5wQWRpV1haX1JObkhLNEpFTDRaT1dMX0cxdGlxcFphOHpUYjY4TDNSUzliLTBwcmRUN0NtTlkyY1RXZDRmdEd3?oc=5
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2407
+- Total stories tracked: 2460
 - Most active topic: nvidia
 - Busiest category: Research Papers
 
