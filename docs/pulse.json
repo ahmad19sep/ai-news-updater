@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:54:28.081556+00:00",
+  "generated_at": "2026-12-05T07:53:14.137471+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,42 +7,35 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 25,
+      "hackernews": 26,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
     {
-      "name": "Qwen",
-      "category": "tool_launch",
+      "name": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "category": "use_case",
       "momentum": "rising",
       "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
       "pillar": "discovery",
-      "best_format": "reel",
+      "best_format": "short",
       "video_worthy": 10,
       "monetization": {
-        "affiliate_likely": true,
+        "affiliate_likely": false,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "signal": "Qwen4-35B-A3B"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
-          "signal": "Qwen4 35B A3B – Artificial Analysis"
+          "url": "https://an.dywa.ng/ecc.html",
+          "signal": "Did AI rediscover a cryptographic attack NSA had known since 2015?"
         }
       ],
       "content_ideas": []
@@ -75,45 +68,20 @@
       "content_ideas": []
     },
     {
-      "name": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so f",
-      "category": "use_case",
-      "momentum": "rising",
+      "name": "Qwen",
+      "category": "tool_launch",
+      "momentum": "hot",
       "platforms": [
-        "hackernews"
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
       "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://lists.zx2c4.com/pipermail/wireguard/2026-December/009817.html",
-          "signal": "Post Quantum WireGuard, WireGuard v2, ongoing AI discoveries, and so forth"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Chatgpt",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
+      "best_format": "reel",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -121,34 +89,14 @@
       },
       "sources": [
         {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LhY-NtiVbnY",
-          "signal": "chat gpt knows better 💪💔.. Im dying #chess #clutchchess #gothamchess #chatgpt"
+          "platform": "hackernews",
+          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+          "signal": "Qwen4-35B-A3B"
         },
         {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=3Ym_IwwsG84",
-          "signal": "I Let ChatGPT dots Run My Computers and Daily Automations"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=nbbHT9T1vzI",
-          "signal": "ChatGPT Dots Now Included With Plus. What They Can Do"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=GSJzMTa8XbY",
-          "signal": "AI News: Beautiful New ChatGPT App, Huge Grok Bot Update, and Anthropic Slows Down"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Gaf_jCnA6mc",
-          "signal": "ChatGPT Tutorial: How to Use Chat GPT For Beginners"
+          "platform": "hackernews",
+          "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+          "signal": "Qwen4 35B A3B – Artificial Analysis"
         }
       ],
       "content_ideas": []
@@ -181,7 +129,7 @@
       "content_ideas": []
     },
     {
-      "name": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "name": "Intellectual Debt After Generative AI",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -201,8 +149,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://an.dywa.ng/ecc.html",
-          "signal": "Did AI rediscover a cryptographic attack NSA had known since 2015?"
+          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
+          "signal": "Intellectual Debt After Generative AI"
         }
       ],
       "content_ideas": []
@@ -230,6 +178,60 @@
           "platform": "hackernews",
           "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
           "signal": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Chatgpt",
+      "category": "tool_launch",
+      "momentum": "hot",
+      "platforms": [
+        "facebook_inferred",
+        "instagram_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=aGLM4I-QxW8",
+          "signal": "Asking ChatGPT during a panic💀#memes #funny #conversation #chatgpt #comedy #humor #dankmemes #shorts"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=25Thv1-8yJQ",
+          "signal": "ChatGPT is ruining my RELATIONSHIP 🤯 #shorts #couple #comedy"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=6nfumQ1HPHw",
+          "signal": "🤖 Star Managed to Get Away This Time Using ChatGPT! 😏💻"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=URMKXj_LENM",
+          "signal": "first time use ai 😂| first time use chatgpt | chatgpt | funny video |#chatgpt #funny #shorts #viral"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=c0-yqOy4VL8",
+          "signal": "Part-106‼️ChatGPT Arrangement telugu funny comedy videos #chatgpt #telugusongs #telugushorts #fyp"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=chatgpt%20dots",
+          "signal": "chatgpt dots"
         }
       ],
       "content_ideas": []
@@ -289,33 +291,6 @@
       "content_ideas": []
     },
     {
-      "name": "Intellectual Debt After Generative AI",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-          "signal": "Intellectual Debt After Generative AI"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "Redmond WA Police secretly implemented AI mass surveillance",
       "category": "use_case",
       "momentum": "rising",
@@ -343,9 +318,36 @@
       "content_ideas": []
     },
     {
+      "name": "The spectrum between coding and vibe coding",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 7,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
+          "signal": "The spectrum between coding and vibe coding"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Flux",
       "category": "tool_launch",
-      "momentum": "rising",
+      "momentum": "hot",
       "platforms": [
         "facebook_inferred",
         "hackernews",
@@ -376,7 +378,7 @@
     {
       "name": "Qwen",
       "category": "tool_launch",
-      "momentum": "rising",
+      "momentum": "hot",
       "platforms": [
         "facebook_inferred",
         "hackernews",
@@ -408,9 +410,63 @@
       "content_ideas": []
     },
     {
+      "name": "Chatgpt",
+      "category": "tool_launch",
+      "momentum": "hot",
+      "platforms": [
+        "facebook_inferred",
+        "instagram_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=aGLM4I-QxW8",
+          "signal": "Asking ChatGPT during a panic💀#memes #funny #conversation #chatgpt #comedy #humor #dankmemes #shorts"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=25Thv1-8yJQ",
+          "signal": "ChatGPT is ruining my RELATIONSHIP 🤯 #shorts #couple #comedy"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=6nfumQ1HPHw",
+          "signal": "🤖 Star Managed to Get Away This Time Using ChatGPT! 😏💻"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=URMKXj_LENM",
+          "signal": "first time use ai 😂| first time use chatgpt | chatgpt | funny video |#chatgpt #funny #shorts #viral"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=c0-yqOy4VL8",
+          "signal": "Part-106‼️ChatGPT Arrangement telugu funny comedy videos #chatgpt #telugusongs #telugushorts #fyp"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=chatgpt%20dots",
+          "signal": "chatgpt dots"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Flux",
       "category": "tool_launch",
-      "momentum": "rising",
+      "momentum": "hot",
       "platforms": [
         "facebook_inferred",
         "hackernews",
@@ -435,60 +491,8 @@
         }
       ],
       "content_ideas": []
-    },
-    {
-      "name": "Chatgpt",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LhY-NtiVbnY",
-          "signal": "chat gpt knows better 💪💔.. Im dying #chess #clutchchess #gothamchess #chatgpt"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=3Ym_IwwsG84",
-          "signal": "I Let ChatGPT dots Run My Computers and Daily Automations"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=nbbHT9T1vzI",
-          "signal": "ChatGPT Dots Now Included With Plus. What They Can Do"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=GSJzMTa8XbY",
-          "signal": "AI News: Beautiful New ChatGPT App, Huge Grok Bot Update, and Anthropic Slows Down"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Gaf_jCnA6mc",
-          "signal": "ChatGPT Tutorial: How to Use Chat GPT For Beginners"
-        }
-      ],
-      "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "Qwen — strongest signal this cycle"
+  "tool_of_week_candidate": "Did AI rediscover a cryptographic attack NSA had known since 2015? — strongest signal this cycle"
 }
