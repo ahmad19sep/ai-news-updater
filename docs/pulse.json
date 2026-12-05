@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T07:53:14.137471+00:00",
+  "generated_at": "2026-12-05T20:33:30.591141+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 26,
+      "hackernews": 24,
       "youtube": 106
     },
     "llm_provider": null
@@ -102,33 +102,6 @@
       "content_ideas": []
     },
     {
-      "name": "A fictional, and simplified, account of an AI-enabled attack",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://ai-killchain.airwars.org",
-          "signal": "A fictional, and simplified, account of an AI-enabled attack"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "Intellectual Debt After Generative AI",
       "category": "use_case",
       "momentum": "rising",
@@ -151,33 +124,6 @@
           "platform": "hackernews",
           "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
           "signal": "Intellectual Debt After Generative AI"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-          "signal": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)"
         }
       ],
       "content_ideas": []
@@ -215,29 +161,29 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=6nfumQ1HPHw",
-          "signal": "🤖 Star Managed to Get Away This Time Using ChatGPT! 😏💻"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=URMKXj_LENM",
           "signal": "first time use ai 😂| first time use chatgpt | chatgpt | funny video |#chatgpt #funny #shorts #viral"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=c0-yqOy4VL8",
-          "signal": "Part-106‼️ChatGPT Arrangement telugu funny comedy videos #chatgpt #telugusongs #telugushorts #fyp"
+          "url": "https://www.youtube.com/watch?v=khzzgOn_s3M",
+          "signal": "Part-112‼️ChatGPT house construction telugu fun part #telugushorts #chatgpt #telugureels  #comedy"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/results?search_query=chatgpt%20dots",
-          "signal": "chatgpt dots"
+          "url": "https://www.youtube.com/watch?v=HaHB-fLtf-M",
+          "signal": "Asking ChatGPT about a ghost 👻#memes #funny #conversation #chatgpt #comedy #humor #dankmemes #shorts"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=2FB8MUrKago",
+          "signal": "chatgpt gone wrong series😂 #shorts #chatgpt #viral #trending #shortsfeed #funny  @bindaasbablu"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts mod",
+      "name": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -257,8 +203,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
-          "signal": "MiniMax-M4, an open-weight, natively multimodal Mixture-of-Experts model"
+          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
+          "signal": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)"
         }
       ],
       "content_ideas": []
@@ -318,6 +264,33 @@
       "content_ideas": []
     },
     {
+      "name": "Make Me a Million-Bench: a benchmark where AIs build companies in the ",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://andonlabs.com/evals/mmm-bench",
+          "signal": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "The spectrum between coding and vibe coding",
       "category": "use_case",
       "momentum": "rising",
@@ -330,7 +303,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 7,
+      "video_worthy": 8,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -345,21 +318,19 @@
       "content_ideas": []
     },
     {
-      "name": "Flux",
+      "name": "Mistral",
       "category": "tool_launch",
-      "momentum": "hot",
+      "momentum": "rising",
       "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
       "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 6,
+      "best_format": "short",
+      "video_worthy": 7,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
@@ -367,14 +338,69 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://bfl.ai/blog/flux-3-1",
-          "signal": "Flux 3.1 Image"
+          "url": "https://mistral.ai/products/vibe/",
+          "signal": "Mistral Vibe: The coding agent for chonky codebases"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Ask HN: What non-AI products are you working on?",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "linkedin_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 5,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=50760079",
+          "signal": "Ask HN: What non-AI products are you working on?"
         }
       ],
       "content_ideas": []
     }
   ],
   "rising_tools": [
+    {
+      "name": "Mistral",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 7,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://mistral.ai/products/vibe/",
+          "signal": "Mistral Vibe: The coding agent for chonky codebases"
+        }
+      ],
+      "content_ideas": []
+    },
     {
       "name": "Qwen",
       "category": "tool_launch",
@@ -442,52 +468,23 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=6nfumQ1HPHw",
-          "signal": "🤖 Star Managed to Get Away This Time Using ChatGPT! 😏💻"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=URMKXj_LENM",
           "signal": "first time use ai 😂| first time use chatgpt | chatgpt | funny video |#chatgpt #funny #shorts #viral"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=c0-yqOy4VL8",
-          "signal": "Part-106‼️ChatGPT Arrangement telugu funny comedy videos #chatgpt #telugusongs #telugushorts #fyp"
+          "url": "https://www.youtube.com/watch?v=khzzgOn_s3M",
+          "signal": "Part-112‼️ChatGPT house construction telugu fun part #telugushorts #chatgpt #telugureels  #comedy"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/results?search_query=chatgpt%20dots",
-          "signal": "chatgpt dots"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Flux",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 6,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
+          "url": "https://www.youtube.com/watch?v=HaHB-fLtf-M",
+          "signal": "Asking ChatGPT about a ghost 👻#memes #funny #conversation #chatgpt #comedy #humor #dankmemes #shorts"
+        },
         {
-          "platform": "hackernews",
-          "url": "https://bfl.ai/blog/flux-3-1",
-          "signal": "Flux 3.1 Image"
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=2FB8MUrKago",
+          "signal": "chatgpt gone wrong series😂 #shorts #chatgpt #viral #trending #shortsfeed #funny  @bindaasbablu"
         }
       ],
       "content_ideas": []
