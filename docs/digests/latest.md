@@ -41,10 +41,10 @@ All coverage: https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0b
    https://www.mrt.com/news/world/article/canada-confirms-government-data-stolen-in-22559257.php
 8. **Jensen Huang Says Nvidia AI Chips Were Diverted to China - Yahoo Finance** — Jensen Huang News — Score 43
    https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlROUFM4V09yWFhzd3NIbUIta0Rxa0h3TlhUMlpXMU9Tam15N2RFdG45WGNmWnVFYndUbEFKakJKcExaZUNwLThoWU9pS1ktU2xISzdEUGJOOUktVnJqRVhJNzBwX3prc1BuM0VOOGFiZWJYNkRXWUNKekc3YUJlTjl0OV9uUXU0ZU5ZTFFfNF8wTG92NlE?oc=5
-9. **New Mexico Attorney General speaks on lawsuit against Elon Musk over AI creation of sexual abuse material - KRQE** — Elon Musk AI News — Score 41
-   https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLUdWdFhiWnM2S0VsdXdMaG41RVRhTFFHTTg5eF8zN1hZYVZkcXhuYnBGZ21aeEVZLU5JVElQUEliR0lCUElCcUJrZmpkZXRHdVJQMi0tbElMT2RrcjNaSFBFSFlQaGZuQmFOZFh6R0g2NFIxWjM4ZnFwMjR4Y2N3MFhGX3U0Nlc3cGJKMVkyaVE1ZlJsU0V2eXJldG5HSHBxcmRzUHR2ZUViUXhHWkIyNVU1Y0ZRTzZ1NThnZkxieERFNndkTHRObEF6ZUVpZnNrWUZfYWtPbERqZw?oc=5
-10. **Brazil Sends Google the Bill for YouTube’s Fake AI Doctors - LatinAmerican Post** — AI in Health — Score 41
+9. **Brazil Sends Google the Bill for YouTube’s Fake AI Doctors - LatinAmerican Post** — AI in Health — Score 41
    https://news.google.com/rss/articles/CBMirgFBVV95cUxOcElwdkFPRV81WVdXMUdIX1doMVV2bExGdlZyU1ItMG9wZGtNMEhGLURyZXZqcmkxSnZqYVJmS0lNZlotRU1JRk5sVGtrQlU2V25mOWVjano1TXh5eFZDZlRzdUpRTEpLbkQyNE5pa1IxRTN0WDZFai1MVlJKRUFTcGVmYzhubGhaMzVyejBNMXY4TEpYLW5OYXJJSjFrc2IzWGFDOWxvSmtNcE92ekE?oc=5
+10. **EXCLUSIVE: Anthropic plans announcement around the security of post-quantum encryption, sources say - Reuters** — Anthropic News — Score 40
+   https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5
 
 ## 🧪 AI in Science Highlights
 - **Brazil Sends Google the Bill for YouTube’s Fake AI Doctors - LatinAmerican Post** — https://news.google.com/rss/articles/CBMirgFBVV95cUxOcElwdkFPRV81WVdXMUdIX1doMVV2bExGdlZyU1ItMG9wZGtNMEhGLURyZXZqcmkxSnZqYVJmS0lNZlotRU1JRk5sVGtrQlU2V25mOWVjano1TXh5eFZDZlRzdUpRTEpLbkQyNE5pa1IxRTN0WDZFai1MVlJKRUFTcGVmYzhubGhaMzVyejBNMXY4TEpYLW5OYXJJSjFrc2IzWGFDOWxvSmtNcE92ekE?oc=5
@@ -54,7 +54,7 @@ All coverage: https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0b
 - **New USF Health-developed AI app could help doctors identify airway problems sooner - the University of South Florida** — https://news.google.com/rss/articles/CBMiwgFBVV95cUxORWYtbU9TWFNybDRZQlhlUWxDdEtvOWlvZGtybXNMb0dOYXU4YzdFSDhRYUU2ODZ3YWxlRlJxQmpMN1RnSm1KSU4zb2ozcFpKV1BuM1ZyTHpnbVdjMl9LaDRIeG4zRzl2SDVrTE5ablM2SnRxY2c3STlJUVpGQkR0V3hTY0JhWHZFaXk2T1A5WWNsalZJSXpnV3pEVXBicllIbUZidnhYSlNWNm10M1AyWV9pSHJMaGFpbkN2dkpINkJJUQ?oc=5
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2478
+- Total stories tracked: 2503
 - Most active topic: anthropic
 - Busiest category: Research Papers
 
