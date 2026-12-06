@@ -1,10 +1,10 @@
-# 🗞️ AI THIS WEEK — 28 Nov 2026 to 05 Dec 2026
+# 🗞️ AI THIS WEEK — 29 Nov 2026 to 06 Dec 2026
 
 ## 🔥 Biggest Story of the Week
 **King Charles III and tech leaders unveil principles to head off 'existential risks' of AI - WPLG Local 10**
-Covered by 6 source(s) · Score: 66
+Covered by 7 source(s) · Score: 76
 Best source link: https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0bFBoTFpHQWJITWtEWWp6eEhxTjRaeE92aTF4MFhCWW0wZHJzenJNR2RzalJ2UnMxdVItNklnMWR3dUVZWGhiQWpUM1NaQndkcEU3X3FWd1lwOW9IZ01XX0JDamxLMjJjbnlzaHhpUi12aFI0TmE2V3AyRFlKTm10NzBoYXpXZVJvT2JodHhpMS1Db19CVnFCTWMxa09mcHJjUnpxZzFIWXJ6SEs4NkpjY21kSUYxZGY4ekhKTE1n?oc=5
-All coverage: https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0bFBoTFpHQWJITWtEWWp6eEhxTjRaeE92aTF4MFhCWW0wZHJzenJNR2RzalJ2UnMxdVItNklnMWR3dUVZWGhiQWpUM1NaQndkcEU3X3FWd1lwOW9IZ01XX0JDamxLMjJjbnlzaHhpUi12aFI0TmE2V3AyRFlKTm10NzBoYXpXZVJvT2JodHhpMS1Db19CVnFCTWMxa09mcHJjUnpxZzFIWXJ6SEs4NkpjY21kSUYxZGY4ekhKTE1n?oc=5 · https://news.google.com/rss/articles/CBMiwgFBVV95cUxORGtaRHRmZFVzbDd6T3F0WEZKY2VWWWZzb2kwYUZfWlJVaFVzUW1IOVdYZlZMbE4zT2JjTXdCSmsxUHEwNE42SmpETW1vamYxZC1PWFhvV0JfNWlqS3o2VnNaV0pHaVJLS2xRcWo1c3p0QV9SeUFNSDd2RF8yNm5sdk4tUTlzamd6MEtBNmNlOHNZcXdOU1ZaUjhxNHZXXzgxR1JhRmFGT2xOUWpHT2hyNFV1VEZ6UzVTek1MQ2dfX1g0UQ?oc=5 · https://www.cp24.com/news/world/2026/12/04/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/ · https://www.ctvnews.ca/canada/royal-family/article/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/ · https://www.local10.com/tech/2026/12/04/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/ · https://www.wral.com/news/ap/5f2f9-king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/
+All coverage: https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0bFBoTFpHQWJITWtEWWp6eEhxTjRaeE92aTF4MFhCWW0wZHJzenJNR2RzalJ2UnMxdVItNklnMWR3dUVZWGhiQWpUM1NaQndkcEU3X3FWd1lwOW9IZ01XX0JDamxLMjJjbnlzaHhpUi12aFI0TmE2V3AyRFlKTm10NzBoYXpXZVJvT2JodHhpMS1Db19CVnFCTWMxa09mcHJjUnpxZzFIWXJ6SEs4NkpjY21kSUYxZGY4ekhKTE1n?oc=5 · https://news.google.com/rss/articles/CBMiwgFBVV95cUxORGtaRHRmZFVzbDd6T3F0WEZKY2VWWWZzb2kwYUZfWlJVaFVzUW1IOVdYZlZMbE4zT2JjTXdCSmsxUHEwNE42SmpETW1vamYxZC1PWFhvV0JfNWlqS3o2VnNaV0pHaVJLS2xRcWo1c3p0QV9SeUFNSDd2RF8yNm5sdk4tUTlzamd6MEtBNmNlOHNZcXdOU1ZaUjhxNHZXXzgxR1JhRmFGT2xOUWpHT2hyNFV1VEZ6UzVTek1MQ2dfX1g0UQ?oc=5 · https://www.cp24.com/news/world/2026/12/04/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/ · https://www.ctvnews.ca/canada/royal-family/article/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/ · https://www.local10.com/tech/2026/12/04/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/ · https://www.wral.com/news/ap/5f2f9-king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/ · https://news.google.com/rss/articles/CBMijwFBVV95cUxNRXFQR1dNdWlrQThYS0ZsSGdKMGd6UnJFVGRRaENHQWNMNkJQY3MwTGp3OHpWQThKR1kyaTd3Tl9iZXd0WnZaV3Z2RkpoOHdEZTR2dDM2YjNIS1ZMME5QbEhFTjB0eWR1b0EyWVN2MFU0VVV5QUNCcXJWeGhGTjZhMjFRdWY1VU1lNXdVZzNCNA?oc=5
 
 ## 🤯 Most Interesting / Real-World AI Uses
 1. **OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI** — science angle
@@ -25,12 +25,12 @@ All coverage: https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0b
    https://news.google.com/rss/articles/CBMihwFBVV95cUxPVmtPa0x1aGNvSDh4ZUZXVkJTM2tJeW85NWhQUEJMTGVud1Y2UkFucXY2RDF3WkhjYktieTlWcjcwQk1WckNLdTlTOGV0Tl9EUUkxanRISmVKRHdQS0Z4VEVWeGFhUkFDWWRyZkdTeGd3X0J5X2owUkZwMVVwWlhfajJRVnRHSVE?oc=5
 
 ## 📊 Top 10 Stories This Week (ranked)
-1. **King Charles III and tech leaders unveil principles to head off 'existential risks' of AI - WPLG Local 10** — Demis Hassabis News — Score 66
+1. **King Charles III and tech leaders unveil principles to head off 'existential risks' of AI - WPLG Local 10** — Demis Hassabis News — Score 76
    https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0bFBoTFpHQWJITWtEWWp6eEhxTjRaeE92aTF4MFhCWW0wZHJzenJNR2RzalJ2UnMxdVItNklnMWR3dUVZWGhiQWpUM1NaQndkcEU3X3FWd1lwOW9IZ01XX0JDamxLMjJjbnlzaHhpUi12aFI0TmE2V3AyRFlKTm10NzBoYXpXZVJvT2JodHhpMS1Db19CVnFCTWMxa09mcHJjUnpxZzFIWXJ6SEs4NkpjY21kSUYxZGY4ekhKTE1n?oc=5
-2. **Prosecutors want safeguards to stop AI chatbots from encouraging gun violence** — mankatofreepress — Score 56
-   https://www.mankatofreepress.com/news/state_national_news/prosecutors-want-safeguards-to-stop-ai-chatbots-from-encouraging-gun-violence/article_f387b85f-0d2a-51c3-aad1-1ed9316f7075.html
-3. **Beyond Nvidia, Democrats Set Sights on Preventing AI’s Worst Harms - Broadband Breakfast** — Sam Altman News — Score 56
+2. **Beyond Nvidia, Democrats Set Sights on Preventing AI’s Worst Harms - Broadband Breakfast** — Sam Altman News — Score 56
    https://news.google.com/rss/articles/CBMinAFBVV95cUxNRkxyVUJiX1F6TWlNSlJOMWdKNFBmd2FRc0d3bjBSV2dBUXhFeUs5RXFHNEJDUTlmbW9ndTJ0Vkc1RHF3MS1hQlBPcUkzdXczWC1tOHNHakQxZEpYLVNCTVNTY3RabkU0VW93WllCSUFwRU1JX1R6bDdDMmtLNkZ5c2RaVk14Mml1N0l0ZFMyOGNMX21HOEpULXIyOG8?oc=5
+3. **Prosecutors want safeguards to stop AI chatbots from encouraging gun violence** — mankatofreepress — Score 53
+   https://www.mankatofreepress.com/news/state_national_news/prosecutors-want-safeguards-to-stop-ai-chatbots-from-encouraging-gun-violence/article_f387b85f-0d2a-51c3-aad1-1ed9316f7075.html
 4. **Objections to "AI"** — Hacker News AI — Score 52.7
    https://eugenrochko.com/robots
 5. **Markel launches AI agent for marine war underwriting - Coverager** — AI Agents — Score 48
@@ -43,19 +43,19 @@ All coverage: https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0b
    https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlROUFM4V09yWFhzd3NIbUIta0Rxa0h3TlhUMlpXMU9Tam15N2RFdG45WGNmWnVFYndUbEFKakJKcExaZUNwLThoWU9pS1ktU2xISzdEUGJOOUktVnJqRVhJNzBwX3prc1BuM0VOOGFiZWJYNkRXWUNKekc3YUJlTjl0OV9uUXU0ZU5ZTFFfNF8wTG92NlE?oc=5
 9. **New Mexico Attorney General speaks on lawsuit against Elon Musk over AI creation of sexual abuse material - KRQE** — Elon Musk AI News — Score 41
    https://news.google.com/rss/articles/CBMi2gFBVV95cUxNLUdWdFhiWnM2S0VsdXdMaG41RVRhTFFHTTg5eF8zN1hZYVZkcXhuYnBGZ21aeEVZLU5JVElQUEliR0lCUElCcUJrZmpkZXRHdVJQMi0tbElMT2RrcjNaSFBFSFlQaGZuQmFOZFh6R0g2NFIxWjM4ZnFwMjR4Y2N3MFhGX3U0Nlc3cGJKMVkyaVE1ZlJsU0V2eXJldG5HSHBxcmRzUHR2ZUViUXhHWkIyNVU1Y0ZRTzZ1NThnZkxieERFNndkTHRObEF6ZUVpZnNrWUZfYWtPbERqZw?oc=5
-10. **EXCLUSIVE: Anthropic plans announcement around the security of post-quantum encryption, sources say - Reuters** — Anthropic News — Score 40
-   https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5
+10. **Brazil Sends Google the Bill for YouTube’s Fake AI Doctors - LatinAmerican Post** — AI in Health — Score 41
+   https://news.google.com/rss/articles/CBMirgFBVV95cUxOcElwdkFPRV81WVdXMUdIX1doMVV2bExGdlZyU1ItMG9wZGtNMEhGLURyZXZqcmkxSnZqYVJmS0lNZlotRU1JRk5sVGtrQlU2V25mOWVjano1TXh5eFZDZlRzdUpRTEpLbkQyNE5pa1IxRTN0WDZFai1MVlJKRUFTcGVmYzhubGhaMzVyejBNMXY4TEpYLW5OYXJJSjFrc2IzWGFDOWxvSmtNcE92ekE?oc=5
 
 ## 🧪 AI in Science Highlights
+- **Brazil Sends Google the Bill for YouTube’s Fake AI Doctors - LatinAmerican Post** — https://news.google.com/rss/articles/CBMirgFBVV95cUxOcElwdkFPRV81WVdXMUdIX1doMVV2bExGdlZyU1ItMG9wZGtNMEhGLURyZXZqcmkxSnZqYVJmS0lNZlotRU1JRk5sVGtrQlU2V25mOWVjano1TXh5eFZDZlRzdUpRTEpLbkQyNE5pa1IxRTN0WDZFai1MVlJKRUFTcGVmYzhubGhaMzVyejBNMXY4TEpYLW5OYXJJSjFrc2IzWGFDOWxvSmtNcE92ekE?oc=5
 - **OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI** — https://www.nature.com/articles/d41586-026-03994-0
 - **What is Lean? A guide to the software verifying AI maths breakthroughs** — https://www.nature.com/articles/d41586-026-03876-5
 - **Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research** — https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/
 - **New USF Health-developed AI app could help doctors identify airway problems sooner - the University of South Florida** — https://news.google.com/rss/articles/CBMiwgFBVV95cUxORWYtbU9TWFNybDRZQlhlUWxDdEtvOWlvZGtybXNMb0dOYXU4YzdFSDhRYUU2ODZ3YWxlRlJxQmpMN1RnSm1KSU4zb2ozcFpKV1BuM1ZyTHpnbVdjMl9LaDRIeG4zRzl2SDVrTE5ablM2SnRxY2c3STlJUVpGQkR0V3hTY0JhWHZFaXk2T1A5WWNsalZJSXpnV3pEVXBicllIbUZidnhYSlNWNm10M1AyWV9pSHJMaGFpbkN2dkpINkJJUQ?oc=5
-- **AI in Clinical Trials Market to Hit USD 77.30 Billion by 2034, Driven by AI-Powered Drug Development and a 39.14% CAGR | Fortune Business Insights™** — https://nynewsly.com/ai-in-clinical-trials-market-to-hit-usd-77-30-billion-by-2034-driven-by-ai-powered-drug-development-and-a-39-14-cagr-fortune-business-insights/69600/
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2460
-- Most active topic: nvidia
+- Total stories tracked: 2478
+- Most active topic: anthropic
 - Busiest category: Research Papers
 
 ---
