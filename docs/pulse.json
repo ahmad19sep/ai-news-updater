@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T07:39:44.398644+00:00",
+  "generated_at": "2026-12-06T20:35:30.536719+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,39 +7,12 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 22,
+      "hackernews": 20,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
-    {
-      "name": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://an.dywa.ng/ecc.html",
-          "signal": "Did AI rediscover a cryptographic attack NSA had known since 2015?"
-        }
-      ],
-      "content_ideas": []
-    },
     {
       "name": "Chatgpt",
       "category": "tool_launch",
@@ -63,13 +36,8 @@
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=aGLM4I-QxW8",
-          "signal": "Asking ChatGPT during a panic💀#memes #funny #conversation #chatgpt #comedy #humor #dankmemes #shorts"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Y9PKr8lWE0c",
-          "signal": "chatgpt first time use | bike girl | bike funny video | #bike #shorts #girl #viral"
+          "url": "https://www.youtube.com/watch?v=ZkWokKd2HaA",
+          "signal": "girl is NOT TUFF😭💔 #memes #funny #chatgpt #satire"
         },
         {
           "platform": "youtube",
@@ -78,24 +46,29 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ZkWokKd2HaA",
-          "signal": "girl is NOT TUFF😭💔 #memes #funny #chatgpt #satire"
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=khzzgOn_s3M",
-          "signal": "Part-112‼️ChatGPT house construction telugu fun part #telugushorts #chatgpt #telugureels  #comedy"
+          "url": "https://www.youtube.com/watch?v=jAz1aVwKWzM",
+          "signal": "How Smart People Are Using ChatGPT Dots (5 Real Examples)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=URMKXj_LENM",
-          "signal": "first time use ai 😂| first time use chatgpt | chatgpt | funny video |#chatgpt #funny #shorts #viral"
+          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
+          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($",
+      "name": "Making Open-Source Models Reliable Research Assistants for Mathematici",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -115,8 +88,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.reddit.com/r/googlecloud/comments/1yazk1p/google_sent_me_to_collections_20min_vertex_ai/",
-          "signal": "Google sent me to collections: GCP's 20-min AI alert fired 10h late ($76K bill)"
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "signal": "Making Open-Source Models Reliable Research Assistants for Mathematicians"
         }
       ],
       "content_ideas": []
@@ -149,6 +122,33 @@
       "content_ideas": []
     },
     {
+      "name": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "signal": "MAI Transcribe 2.5: The new frontier of speech recognition"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Make Me a Million-Bench: a benchmark where AIs build companies in the ",
       "category": "use_case",
       "momentum": "rising",
@@ -176,33 +176,6 @@
       "content_ideas": []
     },
     {
-      "name": "The spectrum between coding and vibe coding",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 8,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://dmitryfrank.com/articles/ai_for_coding_in_2026",
-          "signal": "The spectrum between coding and vibe coding"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
       "category": "use_case",
       "momentum": "rising",
@@ -215,7 +188,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 6,
+      "video_worthy": 7,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -230,39 +203,12 @@
       "content_ideas": []
     },
     {
-      "name": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 5,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-          "signal": "MAI Transcribe 2.5: The new frontier of speech recognition"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Ask HN: What non-AI products are you working on?",
-      "category": "use_case",
-      "momentum": "rising",
+      "name": "Gemini",
+      "category": "tool_launch",
+      "momentum": "cooling",
       "platforms": [
         "hackernews",
-        "linkedin_inferred"
+        "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
@@ -270,16 +216,31 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 5,
+      "video_worthy": 6,
       "monetization": {
-        "affiliate_likely": false,
+        "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50760079",
-          "signal": "Ask HN: What non-AI products are you working on?"
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "signal": "Mid-conversation system instructions in the Gemini API"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=qKU4ZPYcSe4",
+          "signal": "ChatGPT, Claude, Gemini and Grok Ran Towns. What Happened?"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=yAcIHi2Tr2U",
+          "signal": "Google Gemini Just Made Its Personal AI Agent FREE (Full Setup)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=chatgpt%20vs%20gemini",
+          "signal": "chatgpt vs gemini"
         }
       ],
       "content_ideas": []
@@ -312,7 +273,7 @@
       "content_ideas": []
     },
     {
-      "name": "AI Victory Conditions",
+      "name": "“I know better than you”: Evaluating silent instruction overrides",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -324,7 +285,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 4,
+      "video_worthy": 3,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -332,14 +293,43 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://cottageindustry.ai/p/victory-conditions",
-          "signal": "AI Victory Conditions"
+          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
+          "signal": "“I know better than you”: Evaluating silent instruction overrides"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Who is accountable for the acts of AI systems?",
+      "name": "Minimax M4 Benchmarks on Artificial Analysis",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 3,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://artificialanalysis.ai/models/minimax-m4",
+          "signal": "Minimax M4 Benchmarks on Artificial Analysis"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Time to Replace the Managers with AI?",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -351,7 +341,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 4,
+      "video_worthy": 3,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -359,8 +349,47 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
-          "signal": "Who is accountable for the acts of AI systems?"
+          "url": "https://openexecutive.ai",
+          "signal": "Time to Replace the Managers with AI?"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "cooling",
+      "platforms": [
+        "facebook_inferred",
+        "instagram_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 3,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LLIMRXL7zS4",
+          "signal": "Run This New Claude Level FREE Unlimited AI On Your Laptop (3-Step Setup)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=uzLa0HN_zyc",
+          "signal": "How to Make AI Ads From One Product Photo (Runway + Claude MCP Tutorial)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=TbT4txUzu9E",
+          "signal": "7 Claude AI Side Hustles You Can Do At Night"
         }
       ],
       "content_ideas": []
@@ -417,13 +446,8 @@
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=aGLM4I-QxW8",
-          "signal": "Asking ChatGPT during a panic💀#memes #funny #conversation #chatgpt #comedy #humor #dankmemes #shorts"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Y9PKr8lWE0c",
-          "signal": "chatgpt first time use | bike girl | bike funny video | #bike #shorts #girl #viral"
+          "url": "https://www.youtube.com/watch?v=ZkWokKd2HaA",
+          "signal": "girl is NOT TUFF😭💔 #memes #funny #chatgpt #satire"
         },
         {
           "platform": "youtube",
@@ -432,23 +456,110 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ZkWokKd2HaA",
-          "signal": "girl is NOT TUFF😭💔 #memes #funny #chatgpt #satire"
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=khzzgOn_s3M",
-          "signal": "Part-112‼️ChatGPT house construction telugu fun part #telugushorts #chatgpt #telugureels  #comedy"
+          "url": "https://www.youtube.com/watch?v=jAz1aVwKWzM",
+          "signal": "How Smart People Are Using ChatGPT Dots (5 Real Examples)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=URMKXj_LENM",
-          "signal": "first time use ai 😂| first time use chatgpt | chatgpt | funny video |#chatgpt #funny #shorts #viral"
+          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
+          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Gemini",
+      "category": "tool_launch",
+      "momentum": "cooling",
+      "platforms": [
+        "hackernews",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 6,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/",
+          "signal": "Mid-conversation system instructions in the Gemini API"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=qKU4ZPYcSe4",
+          "signal": "ChatGPT, Claude, Gemini and Grok Ran Towns. What Happened?"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=yAcIHi2Tr2U",
+          "signal": "Google Gemini Just Made Its Personal AI Agent FREE (Full Setup)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=chatgpt%20vs%20gemini",
+          "signal": "chatgpt vs gemini"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "cooling",
+      "platforms": [
+        "facebook_inferred",
+        "instagram_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 3,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LLIMRXL7zS4",
+          "signal": "Run This New Claude Level FREE Unlimited AI On Your Laptop (3-Step Setup)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=uzLa0HN_zyc",
+          "signal": "How to Make AI Ads From One Product Photo (Runway + Claude MCP Tutorial)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=TbT4txUzu9E",
+          "signal": "7 Claude AI Side Hustles You Can Do At Night"
         }
       ],
       "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "Did AI rediscover a cryptographic attack NSA had known since 2015? — strongest signal this cycle"
+  "tool_of_week_candidate": "Chatgpt — strongest signal this cycle"
 }
