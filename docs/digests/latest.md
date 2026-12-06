@@ -21,16 +21,16 @@ All coverage: https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0b
    https://www.nature.com/articles/d41586-026-03898-z
 7. **Yale scientists develop brain-computer interface that lets you play video games with your mind** — science angle
    https://www.sciencedaily.com/releases/2026/11/261128193140.htm
-8. **Will AI replace doctors? Not the part that heals - KevinMD.com** — science angle
-   https://news.google.com/rss/articles/CBMihwFBVV95cUxPVmtPa0x1aGNvSDh4ZUZXVkJTM2tJeW85NWhQUEJMTGVud1Y2UkFucXY2RDF3WkhjYktieTlWcjcwQk1WckNLdTlTOGV0Tl9EUUkxanRISmVKRHdQS0Z4VEVWeGFhUkFDWWRyZkdTeGd3X0J5X2owUkZwMVVwWlhfajJRVnRHSVE?oc=5
+8. **Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need - The Guardian** — science angle
+   https://news.google.com/rss/articles/CBMi0AFBVV95cUxNczlRdExDeTlvbFpIS2d4OGZZSEZROW56em5Oa1ZkZHpaVzM0NFdfNzFIUnF0YUJTdzV0UFdOaXpYRU9rQTVYVEtuLTk4ZmFheGpBbVY3RktnUWN2YzVMY01VRkhfVGMwWHF4ZXBZckZNMDRzTzdpV0d0TUcwbTlSamVETHVIdXROaVRiTDJYTmVscW5EbFhBdklsQUFINm4teVB0QUsxaUpqNndkZktYSmwzaWh4Q0RSU0xXdjJ5Nkg5TDE4SF9walR5QVJrdXZh?oc=5
 
 ## 📊 Top 10 Stories This Week (ranked)
 1. **King Charles III and tech leaders unveil principles to head off 'existential risks' of AI - WPLG Local 10** — Demis Hassabis News — Score 73
    https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0bFBoTFpHQWJITWtEWWp6eEhxTjRaeE92aTF4MFhCWW0wZHJzenJNR2RzalJ2UnMxdVItNklnMWR3dUVZWGhiQWpUM1NaQndkcEU3X3FWd1lwOW9IZ01XX0JDamxLMjJjbnlzaHhpUi12aFI0TmE2V3AyRFlKTm10NzBoYXpXZVJvT2JodHhpMS1Db19CVnFCTWMxa09mcHJjUnpxZzFIWXJ6SEs4NkpjY21kSUYxZGY4ekhKTE1n?oc=5
-2. **Beyond Nvidia, Democrats Set Sights on Preventing AI’s Worst Harms - Broadband Breakfast** — Sam Altman News — Score 56
-   https://news.google.com/rss/articles/CBMinAFBVV95cUxNRkxyVUJiX1F6TWlNSlJOMWdKNFBmd2FRc0d3bjBSV2dBUXhFeUs5RXFHNEJDUTlmbW9ndTJ0Vkc1RHF3MS1hQlBPcUkzdXczWC1tOHNHakQxZEpYLVNCTVNTY3RabkU0VW93WllCSUFwRU1JX1R6bDdDMmtLNkZ5c2RaVk14Mml1N0l0ZFMyOGNMX21HOEpULXIyOG8?oc=5
-3. **Prosecutors want safeguards to stop AI chatbots from encouraging gun violence** — mankatofreepress — Score 53
+2. **Prosecutors want safeguards to stop AI chatbots from encouraging gun violence** — mankatofreepress — Score 53
    https://www.mankatofreepress.com/news/state_national_news/prosecutors-want-safeguards-to-stop-ai-chatbots-from-encouraging-gun-violence/article_f387b85f-0d2a-51c3-aad1-1ed9316f7075.html
+3. **Beyond Nvidia, Democrats Set Sights on Preventing AI’s Worst Harms - Broadband Breakfast** — Sam Altman News — Score 53
+   https://news.google.com/rss/articles/CBMinAFBVV95cUxNRkxyVUJiX1F6TWlNSlJOMWdKNFBmd2FRc0d3bjBSV2dBUXhFeUs5RXFHNEJDUTlmbW9ndTJ0Vkc1RHF3MS1hQlBPcUkzdXczWC1tOHNHakQxZEpYLVNCTVNTY3RabkU0VW93WllCSUFwRU1JX1R6bDdDMmtLNkZ5c2RaVk14Mml1N0l0ZFMyOGNMX21HOEpULXIyOG8?oc=5
 4. **Objections to "AI"** — Hacker News AI — Score 52.7
    https://eugenrochko.com/robots
 5. **Markel launches AI agent for marine war underwriting - Coverager** — AI Agents — Score 48
@@ -54,7 +54,7 @@ All coverage: https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0b
 - **New USF Health-developed AI app could help doctors identify airway problems sooner - the University of South Florida** — https://news.google.com/rss/articles/CBMiwgFBVV95cUxORWYtbU9TWFNybDRZQlhlUWxDdEtvOWlvZGtybXNMb0dOYXU4YzdFSDhRYUU2ODZ3YWxlRlJxQmpMN1RnSm1KSU4zb2ozcFpKV1BuM1ZyTHpnbVdjMl9LaDRIeG4zRzl2SDVrTE5ablM2SnRxY2c3STlJUVpGQkR0V3hTY0JhWHZFaXk2T1A5WWNsalZJSXpnV3pEVXBicllIbUZidnhYSlNWNm10M1AyWV9pSHJMaGFpbkN2dkpINkJJUQ?oc=5
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2507
+- Total stories tracked: 2496
 - Most active topic: anthropic
 - Busiest category: Research Papers
 
