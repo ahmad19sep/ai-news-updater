@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-05T20:33:30.591141+00:00",
+  "generated_at": "2026-12-06T07:39:44.398644+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 24,
+      "hackernews": 22,
       "youtube": 106
     },
     "llm_provider": null
@@ -41,94 +41,6 @@
       "content_ideas": []
     },
     {
-      "name": "I quit big tech to build with AI",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://drawsolve.com/blog/building-with-ai",
-          "signal": "I quit big tech to build with AI"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Qwen",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "signal": "Qwen4-35B-A3B"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
-          "signal": "Qwen4 35B A3B – Artificial Analysis"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Intellectual Debt After Generative AI",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.noemamag.com/intellectual-debt-after-generative-ai/",
-          "signal": "Intellectual Debt After Generative AI"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "Chatgpt",
       "category": "tool_launch",
       "momentum": "hot",
@@ -156,13 +68,18 @@
         },
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Y9PKr8lWE0c",
+          "signal": "chatgpt first time use | bike girl | bike funny video | #bike #shorts #girl #viral"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=25Thv1-8yJQ",
           "signal": "ChatGPT is ruining my RELATIONSHIP 🤯 #shorts #couple #comedy"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=URMKXj_LENM",
-          "signal": "first time use ai 😂| first time use chatgpt | chatgpt | funny video |#chatgpt #funny #shorts #viral"
+          "url": "https://www.youtube.com/watch?v=ZkWokKd2HaA",
+          "signal": "girl is NOT TUFF😭💔 #memes #funny #chatgpt #satire"
         },
         {
           "platform": "youtube",
@@ -171,13 +88,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HaHB-fLtf-M",
-          "signal": "Asking ChatGPT about a ghost 👻#memes #funny #conversation #chatgpt #comedy #humor #dankmemes #shorts"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=2FB8MUrKago",
-          "signal": "chatgpt gone wrong series😂 #shorts #chatgpt #viral #trending #shortsfeed #funny  @bindaasbablu"
+          "url": "https://www.youtube.com/watch?v=URMKXj_LENM",
+          "signal": "first time use ai 😂| first time use chatgpt | chatgpt | funny video |#chatgpt #funny #shorts #viral"
         }
       ],
       "content_ideas": []
@@ -210,8 +122,8 @@
       "content_ideas": []
     },
     {
-      "name": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble",
-      "category": "use_case",
+      "name": "Mistral",
+      "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
         "hackernews"
@@ -224,41 +136,14 @@
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
-        "affiliate_likely": false,
+        "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://futurism.com/artificial-intelligence/openai-financial-trouble",
-          "signal": "OpenAI Is Struggling to Raise Capital: \"Air has come out of the bubble\""
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Redmond WA Police secretly implemented AI mass surveillance",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://eastsidewatch.com/news/2026/11/redmond-police-secretly-implemented-ai-mass-surveillance/",
-          "signal": "Redmond WA Police secretly implemented AI mass surveillance"
+          "url": "https://mistral.ai/products/vibe/",
+          "signal": "Mistral Vibe: The coding agent for chonky codebases"
         }
       ],
       "content_ideas": []
@@ -318,8 +203,8 @@
       "content_ideas": []
     },
     {
-      "name": "Mistral",
-      "category": "tool_launch",
+      "name": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "category": "use_case",
       "momentum": "rising",
       "platforms": [
         "hackernews"
@@ -330,16 +215,43 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 7,
+      "video_worthy": 6,
       "monetization": {
-        "affiliate_likely": true,
+        "affiliate_likely": false,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://mistral.ai/products/vibe/",
-          "signal": "Mistral Vibe: The coding agent for chonky codebases"
+          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
+          "signal": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 5,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+          "signal": "MAI Transcribe 2.5: The new frontier of speech recognition"
         }
       ],
       "content_ideas": []
@@ -371,6 +283,87 @@
         }
       ],
       "content_ideas": []
+    },
+    {
+      "name": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability E",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 5,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
+          "signal": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "AI Victory Conditions",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 4,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://cottageindustry.ai/p/victory-conditions",
+          "signal": "AI Victory Conditions"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Who is accountable for the acts of AI systems?",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 4,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.harvardmagazine.com/ai/ai-legal-responsibility",
+          "signal": "Who is accountable for the acts of AI systems?"
+        }
+      ],
+      "content_ideas": []
     }
   ],
   "rising_tools": [
@@ -387,7 +380,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 7,
+      "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
@@ -397,40 +390,6 @@
           "platform": "hackernews",
           "url": "https://mistral.ai/products/vibe/",
           "signal": "Mistral Vibe: The coding agent for chonky codebases"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Qwen",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-          "signal": "Qwen4-35B-A3B"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
-          "signal": "Qwen4 35B A3B – Artificial Analysis"
         }
       ],
       "content_ideas": []
@@ -463,13 +422,18 @@
         },
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Y9PKr8lWE0c",
+          "signal": "chatgpt first time use | bike girl | bike funny video | #bike #shorts #girl #viral"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=25Thv1-8yJQ",
           "signal": "ChatGPT is ruining my RELATIONSHIP 🤯 #shorts #couple #comedy"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=URMKXj_LENM",
-          "signal": "first time use ai 😂| first time use chatgpt | chatgpt | funny video |#chatgpt #funny #shorts #viral"
+          "url": "https://www.youtube.com/watch?v=ZkWokKd2HaA",
+          "signal": "girl is NOT TUFF😭💔 #memes #funny #chatgpt #satire"
         },
         {
           "platform": "youtube",
@@ -478,13 +442,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HaHB-fLtf-M",
-          "signal": "Asking ChatGPT about a ghost 👻#memes #funny #conversation #chatgpt #comedy #humor #dankmemes #shorts"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=2FB8MUrKago",
-          "signal": "chatgpt gone wrong series😂 #shorts #chatgpt #viral #trending #shortsfeed #funny  @bindaasbablu"
+          "url": "https://www.youtube.com/watch?v=URMKXj_LENM",
+          "signal": "first time use ai 😂| first time use chatgpt | chatgpt | funny video |#chatgpt #funny #shorts #viral"
         }
       ],
       "content_ideas": []
