@@ -17,12 +17,12 @@ All coverage: https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0b
    https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/
 5. **New USF Health-developed AI app could help doctors identify airway problems sooner - the University of South Florida** — science angle
    https://news.google.com/rss/articles/CBMiwgFBVV95cUxORWYtbU9TWFNybDRZQlhlUWxDdEtvOWlvZGtybXNMb0dOYXU4YzdFSDhRYUU2ODZ3YWxlRlJxQmpMN1RnSm1KSU4zb2ozcFpKV1BuM1ZyTHpnbVdjMl9LaDRIeG4zRzl2SDVrTE5ablM2SnRxY2c3STlJUVpGQkR0V3hTY0JhWHZFaXk2T1A5WWNsalZJSXpnV3pEVXBicllIbUZidnhYSlNWNm10M1AyWV9pSHJMaGFpbkN2dkpINkJJUQ?oc=5
-6. **What 580,000 ChatGPT messages reveal about how scientists use AI** — science angle
+6. **Brazil Sends Google the Bill for YouTube's Fake AI Doctors** — 205 upvotes on Reddit/HN
+   https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/
+7. **What 580,000 ChatGPT messages reveal about how scientists use AI** — science angle
    https://www.nature.com/articles/d41586-026-03898-z
-7. **Yale scientists develop brain-computer interface that lets you play video games with your mind** — science angle
+8. **Yale scientists develop brain-computer interface that lets you play video games with your mind** — science angle
    https://www.sciencedaily.com/releases/2026/11/261128193140.htm
-8. **Trust me, I’m a doctor … or am I? The AI medical influencers hawking you supplements you don’t need - The Guardian** — science angle
-   https://news.google.com/rss/articles/CBMi0AFBVV95cUxNczlRdExDeTlvbFpIS2d4OGZZSEZROW56em5Oa1ZkZHpaVzM0NFdfNzFIUnF0YUJTdzV0UFdOaXpYRU9rQTVYVEtuLTk4ZmFheGpBbVY3RktnUWN2YzVMY01VRkhfVGMwWHF4ZXBZckZNMDRzTzdpV0d0TUcwbTlSamVETHVIdXROaVRiTDJYTmVscW5EbFhBdklsQUFINm4teVB0QUsxaUpqNndkZktYSmwzaWh4Q0RSU0xXdjJ5Nkg5TDE4SF9walR5QVJrdXZh?oc=5
 
 ## 📊 Top 10 Stories This Week (ranked)
 1. **King Charles III and tech leaders unveil principles to head off 'existential risks' of AI - WPLG Local 10** — Demis Hassabis News — Score 73
@@ -35,16 +35,16 @@ All coverage: https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0b
    https://eugenrochko.com/robots
 5. **Markel launches AI agent for marine war underwriting - Coverager** — AI Agents — Score 48
    https://news.google.com/rss/articles/CBMigAFBVV95cUxOaWwzSVAtWkI2RWtZb0MtYlJhSXJUam9pVXd4TWNENm1uX2tpM2NIaDBvb0VyVzlpYnhXWl9iRldncWloS2Jva2NqV2JJUWYwdjB1M1VFdzhlc2pXWERNQm9DcE5jWnJtaGIwNnU3WGRUZjgwVndLU3hrUm1uVk4tUg?oc=5
-6. **Canada confirms government data stolen in cyberattack as Carney warns of AI threat** — mrt — Score 43
+6. **Meta launches Muse AI agent in EU - Reuters** — AI Agents — Score 45
+   https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3FKV1VxX0xPcjhyZGNoVHo3X19wMmhUSGU0N0JIcEdhR2ZsaHd6TS1wXzdwMmhtY3dlYnE1aUxpcnFQbE1BRFRjSzN5R1lHRDlxZ0N0a21jUmJGeFltN2tLQjlIODlZVHhmLXFydE1iRmw5QnlfMjhMa1M5cmFhTXQyMA?oc=5
+7. **Canada confirms government data stolen in cyberattack as Carney warns of AI threat** — mrt — Score 43
    https://www.mrt.com/news/world/article/canada-confirms-government-data-stolen-in-22559257.php
-7. **Jensen Huang Says Nvidia AI Chips Were Diverted to China - Yahoo Finance** — Jensen Huang News — Score 43
+8. **Jensen Huang Says Nvidia AI Chips Were Diverted to China - Yahoo Finance** — Jensen Huang News — Score 43
    https://news.google.com/rss/articles/CBMilgFBVV95cUxNRlROUFM4V09yWFhzd3NIbUIta0Rxa0h3TlhUMlpXMU9Tam15N2RFdG45WGNmWnVFYndUbEFKakJKcExaZUNwLThoWU9pS1ktU2xISzdEUGJOOUktVnJqRVhJNzBwX3prc1BuM0VOOGFiZWJYNkRXWUNKekc3YUJlTjl0OV9uUXU0ZU5ZTFFfNF8wTG92NlE?oc=5
-8. **Bucks County man pleads guilty to using AI to create child sexual abuse images with real kids' faces - FOX 29 Philadelphia** — Using AI To... — Score 43
+9. **Bucks County man pleads guilty to using AI to create child sexual abuse images with real kids' faces - FOX 29 Philadelphia** — Using AI To... — Score 43
    https://news.google.com/rss/articles/CBMitgFBVV95cUxOOTB4OVlqMjMyczI3SFVrNnYwOG0wNndCbzRZRXRkYXV2bWRZUlY5cGxtZ19pOTMzYzlJNU5YQ21JTFNmWmEteGJIeDNDQjM5TVRCUFFvX0NkN0RyaFNIaXpoUzNnUHRhS3BNdWxoVFpYdmU4MlZWSVhlczhmd2xKX2FkeXRVbU5fY0NmZkFhYVVfOUlnM00yOGlyaGw4ZTh6S3p0dUdRal9CRjhXdWpIdFVScFY3UQ?oc=5
-9. **EXCLUSIVE: Anthropic plans announcement around the security of post-quantum encryption, sources say - Reuters** — Anthropic News — Score 40
+10. **EXCLUSIVE: Anthropic plans announcement around the security of post-quantum encryption, sources say - Reuters** — Anthropic News — Score 40
    https://news.google.com/rss/articles/CBMixgFBVV95cUxOaEhXMEl2bXhsTnFxbTRrQ3JQblZBN0Q2ODI5VDFCa0g5Yll4bzZhNUhUT0VvTmh0ZDJsMUV4RDVmU2pLNlZvdHRWZDJqOVJXNHJnWi1RT1FHRzV5VWx2WS0wTGdkem5sVXp4ZVRlNERaQ0pMM29NZWVWVzJtd0FYel9ydHU2V0FjQ1phbjJJeVczWlU4TnNfSEY4R19TYlRJZklYZEJDeXRkNGJyLVpJUzVFbS1pMENXS1liVVJPM3lGTjM1ZWc?oc=5
-10. **Anthropic plans post-quantum encryption announcement, Reuters reports - The Next Web** — Anthropic News — Score 40
-   https://news.google.com/rss/articles/CBMif0FVX3lxTE40eF9PeEVpd0VUQzd6V0NWVzFjVzVfXzFJQnNORlhTR1o0eW1TdUlTcE9PWmZpU0dKcVBhV2RZeHZRTkRHU0NMclBEZ29FWFFoX3M4U3JPMUVuRG1kTzk5SGg5cnhkaHJqODNleXhSODZXaDNvWE5EV190V2NfSjQ?oc=5
 
 ## 🧪 AI in Science Highlights
 - **Brazil Sends Google the Bill for YouTube’s Fake AI Doctors - LatinAmerican Post** — https://news.google.com/rss/articles/CBMirgFBVV95cUxOcElwdkFPRV81WVdXMUdIX1doMVV2bExGdlZyU1ItMG9wZGtNMEhGLURyZXZqcmkxSnZqYVJmS0lNZlotRU1JRk5sVGtrQlU2V25mOWVjano1TXh5eFZDZlRzdUpRTEpLbkQyNE5pa1IxRTN0WDZFai1MVlJKRUFTcGVmYzhubGhaMzVyejBNMXY4TEpYLW5OYXJJSjFrc2IzWGFDOWxvSmtNcE92ekE?oc=5
@@ -54,9 +54,9 @@ All coverage: https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0b
 - **New USF Health-developed AI app could help doctors identify airway problems sooner - the University of South Florida** — https://news.google.com/rss/articles/CBMiwgFBVV95cUxORWYtbU9TWFNybDRZQlhlUWxDdEtvOWlvZGtybXNMb0dOYXU4YzdFSDhRYUU2ODZ3YWxlRlJxQmpMN1RnSm1KSU4zb2ozcFpKV1BuM1ZyTHpnbVdjMl9LaDRIeG4zRzl2SDVrTE5ablM2SnRxY2c3STlJUVpGQkR0V3hTY0JhWHZFaXk2T1A5WWNsalZJSXpnV3pEVXBicllIbUZidnhYSlNWNm10M1AyWV9pSHJMaGFpbkN2dkpINkJJUQ?oc=5
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2621
-- Most active topic: models
-- Busiest category: Research Papers
+- Total stories tracked: 2683
+- Most active topic: anthropic
+- Busiest category: New Tools & Models
 
 ---
 *Auto-generated by AI News Radar. Source links are original. Ready for editorial polish.*
