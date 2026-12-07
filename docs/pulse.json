@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T20:35:30.536719+00:00",
+  "generated_at": "2026-12-07T08:20:08.571649+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,12 +7,39 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 20,
+      "hackernews": 22,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
+    {
+      "name": "Making open-source models reliable research assistants for mathematici",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
+          "signal": "Making open-source models reliable research assistants for mathematicians"
+        }
+      ],
+      "content_ideas": []
+    },
     {
       "name": "Chatgpt",
       "category": "tool_launch",
@@ -51,45 +78,18 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=jAz1aVwKWzM",
-          "signal": "How Smart People Are Using ChatGPT Dots (5 Real Examples)"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
           "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Making Open-Source Models Reliable Research Assistants for Mathematici",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+        },
         {
-          "platform": "hackernews",
-          "url": "https://hy.tencent.ai/research/hymath?langVersion=en",
-          "signal": "Making Open-Source Models Reliable Research Assistants for Mathematicians"
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3Ym_IwwsG84",
+          "signal": "I Let ChatGPT dots Run My Computers and Daily Automations"
         }
       ],
       "content_ideas": []
@@ -122,6 +122,34 @@
       "content_ideas": []
     },
     {
+      "name": "NSA weighing restrictions on AI-powered cryptography work",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "linkedin_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+          "signal": "NSA weighing restrictions on AI-powered cryptography work"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "MAI Transcribe 2.5: The new frontier of speech recognition",
       "category": "use_case",
       "momentum": "rising",
@@ -149,19 +177,20 @@
       "content_ideas": []
     },
     {
-      "name": "Make Me a Million-Bench: a benchmark where AIs build companies in the ",
+      "name": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise ",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
-        "hackernews"
+        "hackernews",
+        "linkedin_inferred"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
+      "pillar": "practical_earning",
+      "best_format": "long_form",
+      "video_worthy": 7,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -169,8 +198,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://andonlabs.com/evals/mmm-bench",
-          "signal": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world"
+          "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
+          "signal": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts"
         }
       ],
       "content_ideas": []
@@ -198,6 +227,34 @@
           "platform": "hackernews",
           "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
           "signal": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Data centers in space don't work",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "linkedin_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 7,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
+          "signal": "Data centers in space don't work"
         }
       ],
       "content_ideas": []
@@ -236,11 +293,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=yAcIHi2Tr2U",
           "signal": "Google Gemini Just Made Its Personal AI Agent FREE (Full Setup)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/results?search_query=chatgpt%20vs%20gemini",
-          "signal": "chatgpt vs gemini"
         }
       ],
       "content_ideas": []
@@ -285,7 +337,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 3,
+      "video_worthy": 4,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -295,35 +347,6 @@
           "platform": "hackernews",
           "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
           "signal": "“I know better than you”: Evaluating silent instruction overrides"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Minimax M4 Benchmarks on Artificial Analysis",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 3,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://artificialanalysis.ai/models/minimax-m4",
-          "signal": "Minimax M4 Benchmarks on Artificial Analysis"
         }
       ],
       "content_ideas": []
@@ -351,45 +374,6 @@
           "platform": "hackernews",
           "url": "https://openexecutive.ai",
           "signal": "Time to Replace the Managers with AI?"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "cooling",
-      "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 3,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LLIMRXL7zS4",
-          "signal": "Run This New Claude Level FREE Unlimited AI On Your Laptop (3-Step Setup)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=uzLa0HN_zyc",
-          "signal": "How to Make AI Ads From One Product Photo (Runway + Claude MCP Tutorial)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=TbT4txUzu9E",
-          "signal": "7 Claude AI Side Hustles You Can Do At Night"
         }
       ],
       "content_ideas": []
@@ -461,18 +445,18 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=jAz1aVwKWzM",
-          "signal": "How Smart People Are Using ChatGPT Dots (5 Real Examples)"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
           "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=3Ym_IwwsG84",
+          "signal": "I Let ChatGPT dots Run My Computers and Daily Automations"
         }
       ],
       "content_ideas": []
@@ -511,55 +495,11 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=yAcIHi2Tr2U",
           "signal": "Google Gemini Just Made Its Personal AI Agent FREE (Full Setup)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/results?search_query=chatgpt%20vs%20gemini",
-          "signal": "chatgpt vs gemini"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "cooling",
-      "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 3,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LLIMRXL7zS4",
-          "signal": "Run This New Claude Level FREE Unlimited AI On Your Laptop (3-Step Setup)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=uzLa0HN_zyc",
-          "signal": "How to Make AI Ads From One Product Photo (Runway + Claude MCP Tutorial)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=TbT4txUzu9E",
-          "signal": "7 Claude AI Side Hustles You Can Do At Night"
         }
       ],
       "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "Chatgpt — strongest signal this cycle"
+  "tool_of_week_candidate": "Making open-source models reliable research assistants for mathematici — strongest signal this cycle"
 }
