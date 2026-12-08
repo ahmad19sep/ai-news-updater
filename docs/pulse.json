@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T08:20:08.571649+00:00",
+  "generated_at": "2026-12-08T02:05:40.922150+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 22,
+      "hackernews": 23,
       "youtube": 106
     },
     "llm_provider": null
@@ -73,50 +73,23 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+          "url": "https://www.youtube.com/watch?v=khzzgOn_s3M",
+          "signal": "Part-112‼️ChatGPT house construction telugu fun part #telugushorts #chatgpt #telugureels  #comedy"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
-          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
+          "url": "https://www.youtube.com/watch?v=2FB8MUrKago",
+          "signal": "chatgpt gone wrong series😂 #shorts #chatgpt #viral #trending #shortsfeed #funny  @bindaasbablu"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+          "url": "https://www.youtube.com/watch?v=AztDb9hq7vM",
+          "signal": "ChatGPT is not real bro😂✌️ #funny #outofcontext #memes #screenshot"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=3Ym_IwwsG84",
-          "signal": "I Let ChatGPT dots Run My Computers and Daily Automations"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Mistral",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://mistral.ai/products/vibe/",
-          "signal": "Mistral Vibe: The coding agent for chonky codebases"
+          "url": "https://www.youtube.com/watch?v=9flMat5hVYg",
+          "signal": "ChatGPT gotta chill 😭🙏"
         }
       ],
       "content_ideas": []
@@ -145,6 +118,33 @@
           "platform": "hackernews",
           "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
           "signal": "NSA weighing restrictions on AI-powered cryptography work"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Ask HN: Is Learning a Waste of Time?",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=50797973",
+          "signal": "Ask HN: Is Learning a Waste of Time?"
         }
       ],
       "content_ideas": []
@@ -190,7 +190,7 @@
       "local_relevance": 0,
       "pillar": "practical_earning",
       "best_format": "long_form",
-      "video_worthy": 7,
+      "video_worthy": 10,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -205,7 +205,89 @@
       "content_ideas": []
     },
     {
-      "name": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors",
+      "name": "Data centers in space don't work",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "linkedin_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 8,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
+          "signal": "Data centers in space don't work"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Ask HN: Is AI \"Skill\" Irrelevant?",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 8,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=50796504",
+          "signal": "Ask HN: Is AI \"Skill\" Irrelevant?"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "What AI math is like: a look into the sub-n-log-n multiplication algor",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 8,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
+          "signal": "What AI math is like: a look into the sub-n-log-n multiplication algorithm"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "The Flattening of Culture Enters the A.I. Era",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -225,36 +307,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/",
-          "signal": "Brazil Sends Google the Bill for YouTube's Fake AI Doctors"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Data centers in space don't work",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews",
-        "linkedin_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 7,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
-          "signal": "Data centers in space don't work"
+          "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
+          "signal": "The Flattening of Culture Enters the A.I. Era"
         }
       ],
       "content_ideas": []
@@ -262,7 +316,7 @@
     {
       "name": "Gemini",
       "category": "tool_launch",
-      "momentum": "cooling",
+      "momentum": "hot",
       "platforms": [
         "hackernews",
         "youtube"
@@ -286,19 +340,19 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=qKU4ZPYcSe4",
-          "signal": "ChatGPT, Claude, Gemini and Grok Ran Towns. What Happened?"
+          "url": "https://www.youtube.com/watch?v=yAcIHi2Tr2U",
+          "signal": "Google Gemini Just Made Its Personal AI Agent FREE (Full Setup)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=yAcIHi2Tr2U",
-          "signal": "Google Gemini Just Made Its Personal AI Agent FREE (Full Setup)"
+          "url": "https://www.youtube.com/watch?v=qKU4ZPYcSe4",
+          "signal": "ChatGPT, Claude, Gemini and Grok Ran Towns. What Happened?"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability E",
+      "name": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a St",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -318,95 +372,14 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://journals.sagepub.com/doi/10.1177/10949968261487442",
-          "signal": "AI-Driven Scam Economy: Persuasion Knowledge, Consumer Vulnerability Empowerment"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "“I know better than you”: Evaluating silent instruction overrides",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 4,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.roboticscenter.ai/research/papers/i-know-better-than-you-evaluating-silent-instruction-overrides-across-15-frontier-and-open-2612",
-          "signal": "“I know better than you”: Evaluating silent instruction overrides"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Time to Replace the Managers with AI?",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 3,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://openexecutive.ai",
-          "signal": "Time to Replace the Managers with AI?"
+          "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
+          "signal": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'"
         }
       ],
       "content_ideas": []
     }
   ],
   "rising_tools": [
-    {
-      "name": "Mistral",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://mistral.ai/products/vibe/",
-          "signal": "Mistral Vibe: The coding agent for chonky codebases"
-        }
-      ],
-      "content_ideas": []
-    },
     {
       "name": "Chatgpt",
       "category": "tool_launch",
@@ -440,23 +413,23 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+          "url": "https://www.youtube.com/watch?v=khzzgOn_s3M",
+          "signal": "Part-112‼️ChatGPT house construction telugu fun part #telugushorts #chatgpt #telugureels  #comedy"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
-          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
+          "url": "https://www.youtube.com/watch?v=2FB8MUrKago",
+          "signal": "chatgpt gone wrong series😂 #shorts #chatgpt #viral #trending #shortsfeed #funny  @bindaasbablu"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+          "url": "https://www.youtube.com/watch?v=AztDb9hq7vM",
+          "signal": "ChatGPT is not real bro😂✌️ #funny #outofcontext #memes #screenshot"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=3Ym_IwwsG84",
-          "signal": "I Let ChatGPT dots Run My Computers and Daily Automations"
+          "url": "https://www.youtube.com/watch?v=9flMat5hVYg",
+          "signal": "ChatGPT gotta chill 😭🙏"
         }
       ],
       "content_ideas": []
@@ -464,7 +437,7 @@
     {
       "name": "Gemini",
       "category": "tool_launch",
-      "momentum": "cooling",
+      "momentum": "hot",
       "platforms": [
         "hackernews",
         "youtube"
@@ -488,13 +461,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=qKU4ZPYcSe4",
-          "signal": "ChatGPT, Claude, Gemini and Grok Ran Towns. What Happened?"
+          "url": "https://www.youtube.com/watch?v=yAcIHi2Tr2U",
+          "signal": "Google Gemini Just Made Its Personal AI Agent FREE (Full Setup)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=yAcIHi2Tr2U",
-          "signal": "Google Gemini Just Made Its Personal AI Agent FREE (Full Setup)"
+          "url": "https://www.youtube.com/watch?v=qKU4ZPYcSe4",
+          "signal": "ChatGPT, Claude, Gemini and Grok Ran Towns. What Happened?"
         }
       ],
       "content_ideas": []
