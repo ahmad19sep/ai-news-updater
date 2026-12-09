@@ -1,4 +1,4 @@
-# 🗞️ AI THIS WEEK — 01 Dec 2026 to 08 Dec 2026
+# 🗞️ AI THIS WEEK — 02 Dec 2026 to 09 Dec 2026
 
 ## 🔥 Biggest Story of the Week
 **King Charles III and tech leaders unveil principles to head off 'existential risks' of AI - WPLG Local 10**
@@ -19,32 +19,32 @@ All coverage: https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0b
    https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/
 6. **New USF Health-developed AI app could help doctors identify airway problems sooner - the University of South Florida** — science angle
    https://news.google.com/rss/articles/CBMiwgFBVV95cUxORWYtbU9TWFNybDRZQlhlUWxDdEtvOWlvZGtybXNMb0dOYXU4YzdFSDhRYUU2ODZ3YWxlRlJxQmpMN1RnSm1KSU4zb2ozcFpKV1BuM1ZyTHpnbVdjMl9LaDRIeG4zRzl2SDVrTE5ablM2SnRxY2c3STlJUVpGQkR0V3hTY0JhWHZFaXk2T1A5WWNsalZJSXpnV3pEVXBicllIbUZidnhYSlNWNm10M1AyWV9pSHJMaGFpbkN2dkpINkJJUQ?oc=5
-7. **Brazil Sends Google the Bill for YouTube's Fake AI Doctors** — 205 upvotes on Reddit/HN
+7. **MIT hosts first annual gathering of Leinweber Physics Postdoctoral Fellows to discuss the future of physics** — science angle
+   https://news.mit.edu/2026/mit-hosts-first-annual-gathering-leinweber-physics-postdoctoral-fellows-1208
+8. **Brazil Sends Google the Bill for YouTube's Fake AI Doctors** — 205 upvotes on Reddit/HN
    https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/
-8. **Yale scientists develop brain-computer interface that lets you play video games with your mind** — science angle
-   https://www.sciencedaily.com/releases/2026/11/261128193140.htm
 
 ## 📊 Top 10 Stories This Week (ranked)
 1. **King Charles III and tech leaders unveil principles to head off 'existential risks' of AI - WPLG Local 10** — Demis Hassabis News — Score 73
    https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0bFBoTFpHQWJITWtEWWp6eEhxTjRaeE92aTF4MFhCWW0wZHJzenJNR2RzalJ2UnMxdVItNklnMWR3dUVZWGhiQWpUM1NaQndkcEU3X3FWd1lwOW9IZ01XX0JDamxLMjJjbnlzaHhpUi12aFI0TmE2V3AyRFlKTm10NzBoYXpXZVJvT2JodHhpMS1Db19CVnFCTWMxa09mcHJjUnpxZzFIWXJ6SEs4NkpjY21kSUYxZGY4ekhKTE1n?oc=5
-2. **Prosecutors want safeguards to stop AI chatbots from encouraging gun violence** — mankatofreepress — Score 53
-   https://www.mankatofreepress.com/news/state_national_news/prosecutors-want-safeguards-to-stop-ai-chatbots-from-encouraging-gun-violence/article_f387b85f-0d2a-51c3-aad1-1ed9316f7075.html
-3. **Beyond Nvidia, Democrats Set Sights on Preventing AI’s Worst Harms - Broadband Breakfast** — Sam Altman News — Score 53
-   https://news.google.com/rss/articles/CBMinAFBVV95cUxNRkxyVUJiX1F6TWlNSlJOMWdKNFBmd2FRc0d3bjBSV2dBUXhFeUs5RXFHNEJDUTlmbW9ndTJ0Vkc1RHF3MS1hQlBPcUkzdXczWC1tOHNHakQxZEpYLVNCTVNTY3RabkU0VW93WllCSUFwRU1JX1R6bDdDMmtLNkZ5c2RaVk14Mml1N0l0ZFMyOGNMX21HOEpULXIyOG8?oc=5
-4. **Objections to "AI"** — Hacker News AI — Score 52.7
-   https://eugenrochko.com/robots
-5. **New York Times sues Elon Musk’s AI company for copyright infringement - The Guardian** — Elon Musk AI News — Score 51
-   https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2s3cUpfalh1bV9kbzI1Y3ppYVJKNmxiMHJSOHhJdjdpSDFkXzdKX25DTWREckVsRzI5c0FzbGdYd0xYNHBtMkZfbDlrbHFLWFlVWEtlTUg3N0xiWk5Tdm1tRWt1d01IUzRjLV9hblJGVUtDMDV6RlhPVHNuMENITGdxWjJDU0hNa0xlX2R5X2lVX0hTak1MNmlXZ3VIUzZYNlRfVTY1TXFNNDJaa0FSeElmaFpfV3M?oc=5
-6. **New York Times sues Musk's SpaceXSI over Grok AI copyright infringement - The Jerusalem Post** — Elon Musk AI News — Score 51
+2. **Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges - NBC News** — Jensen Huang News — Score 66
+   https://news.google.com/rss/articles/CBMivAFBVV95cUxQVVRkZXlTa2hub1FBeHZTbGpya25KcGJDQjVzWlRUSTA2aUYxUUE3a2ZJeVpJSU5FRC1ja09ZZmVCMVhKYXhhY2tDdWpSazZfaTcwMmk1Z2JMemRwV2w4cGdpQm53RFRjcXRfQ0trSnlweU5pTEh1a0duSnN2X0U2RU9CUEI5MlJmUU1tNFAxOGpNXzZOS0lLTzVrVVUyMzNTcm5KOTVzT01xVmhqMmViT0dZdlNhekctSThkUg?oc=5
+3. **New York Times sues Musk's SpaceXSI over Grok AI copyright infringement - The Jerusalem Post** — Elon Musk AI News — Score 61
    https://news.google.com/rss/articles/CBMihgFBVV95cUxQREU2a0ljOHRaVzFaLTJFMUhsUkh0dWVqWjFTaGZETTNadEJNb2MzTXNFU19fRVlHSlMyYlY5MlJYUjRqR3pWV2pibHNYMXNXbHlNQUQ2S05OZTNpNlduaVo2VmJRZXNjNWhvOVpSR1Rteld3MFhiY1VPakJ3OGh3bHVkYU1RUQ?oc=5
-7. **Markel launches AI agent for marine war underwriting - Coverager** — AI Agents — Score 48
+4. **Prosecutors want safeguards to stop AI chatbots from encouraging gun violence** — mankatofreepress — Score 53
+   https://www.mankatofreepress.com/news/state_national_news/prosecutors-want-safeguards-to-stop-ai-chatbots-from-encouraging-gun-violence/article_f387b85f-0d2a-51c3-aad1-1ed9316f7075.html
+5. **Beyond Nvidia, Democrats Set Sights on Preventing AI’s Worst Harms - Broadband Breakfast** — Sam Altman News — Score 53
+   https://news.google.com/rss/articles/CBMinAFBVV95cUxNRkxyVUJiX1F6TWlNSlJOMWdKNFBmd2FRc0d3bjBSV2dBUXhFeUs5RXFHNEJDUTlmbW9ndTJ0Vkc1RHF3MS1hQlBPcUkzdXczWC1tOHNHakQxZEpYLVNCTVNTY3RabkU0VW93WllCSUFwRU1JX1R6bDdDMmtLNkZ5c2RaVk14Mml1N0l0ZFMyOGNMX21HOEpULXIyOG8?oc=5
+6. **Objections to "AI"** — Hacker News AI — Score 52.7
+   https://eugenrochko.com/robots
+7. **New York Times sues Elon Musk’s AI company for copyright infringement - The Guardian** — Elon Musk AI News — Score 51
+   https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2s3cUpfalh1bV9kbzI1Y3ppYVJKNmxiMHJSOHhJdjdpSDFkXzdKX25DTWREckVsRzI5c0FzbGdYd0xYNHBtMkZfbDlrbHFLWFlVWEtlTUg3N0xiWk5Tdm1tRWt1d01IUzRjLV9hblJGVUtDMDV6RlhPVHNuMENITGdxWjJDU0hNa0xlX2R5X2lVX0hTak1MNmlXZ3VIUzZYNlRfVTY1TXFNNDJaa0FSeElmaFpfV3M?oc=5
+8. **Markel launches AI agent for marine war underwriting - Coverager** — AI Agents — Score 48
    https://news.google.com/rss/articles/CBMigAFBVV95cUxOaWwzSVAtWkI2RWtZb0MtYlJhSXJUam9pVXd4TWNENm1uX2tpM2NIaDBvb0VyVzlpYnhXWl9iRldncWloS2Jva2NqV2JJUWYwdjB1M1VFdzhlc2pXWERNQm9DcE5jWnJtaGIwNnU3WGRUZjgwVndLU3hrUm1uVk4tUg?oc=5
-8. **OpenAI CEO Sam Altman says humanity ‘on the eve of the singularity’ - Al Jazeera** — Sam Altman News — Score 46
-   https://news.google.com/rss/articles/CBMirgFBVV95cUxNY1Vrekh0TmFqblVIZXRGNXBJYl9FRE5Xb1JxbW45bjZwRU5fUWFRaHNMc2U2UW1DSDBVckE5V05jNWZ1ZGpMWG9LcEQxS3JqZUYwY2xpaG1CMWl5WEtkUEZNOVpJbGFsblY4TUxfUGZWSm1ncl8zMkk5NVNRdDFkTnJ0S2JLa2VOa256bkNGbHM2aTBCMUh6Yk5NbTRqWDVyNkZwVEk1TnNVaVZCRXfSAbMBQVVfeXFMTXJabDF2YVRLbk5UcVZjRTg4cXZWQTgzMTU3STE2NnpyUGFiUnc1SUJ5czNPTkNHb0hwWFdpWUg2SXdZNFV6M3A4cHRGZkQxRFNnclIwaFVXbUplLXhoVy00NldwVHR3NnZPTzA0V1VJR3o4dVZtVUZGbjZwbVVoOXJqMnJUNU50VG1JUWhMYjR4UEFhZmZleHFRZDhVNzhXMzFadVd2QWhSVWI1TUs1X1VvUzA?oc=5
-9. **Meta launches Muse AI agent in EU - Reuters** — AI Agents — Score 45
+9. **Perplexity builds and secures AI search with Codex and Daybreak** — OpenAI Blog — Score 48
+   https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
+10. **Meta launches Muse AI agent in EU - Reuters** — AI Agents — Score 45
    https://news.google.com/rss/articles/CBMigwFBVV95cUxPS3FKV1VxX0xPcjhyZGNoVHo3X19wMmhUSGU0N0JIcEdhR2ZsaHd6TS1wXzdwMmhtY3dlYnE1aUxpcnFQbE1BRFRjSzN5R1lHRDlxZ0N0a21jUmJGeFltN2tLQjlIODlZVHhmLXFydE1iRmw5QnlfMjhMa1M5cmFhTXQyMA?oc=5
-10. **Canada confirms government data stolen in cyberattack as Carney warns of AI threat** — mrt — Score 43
-   https://www.mrt.com/news/world/article/canada-confirms-government-data-stolen-in-22559257.php
 
 ## 🧪 AI in Science Highlights
 - **CVS Health Is Using AI To Transform Patient Health And Experience - Yahoo Finance Singapore** — https://news.google.com/rss/articles/CBMihAFBVV95cUxPYkFaOHRmckNVRm1qOE5Oc18zelYwR2ZKcEgyYW5KalMtb19LWWhRQUw3SWdxOWtmVHdfTFhNNGdxVnQ3M1lhZXBJNWxGcnRuSGItOFhJVEl5U2JCcHJ1QVdLek1ieDNORXpSXzR4M1cwU21ybk4wTE1fTkphUUxBQTFzeWk?oc=5
@@ -54,9 +54,9 @@ All coverage: https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0b
 - **Patients Move Closer to Better Treatments as NVIDIA and Healthcare Leaders Speed Research** — https://blogs.nvidia.com/blog/healthcare-leaders-patients-better-treatments-speed-research/
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2655
+- Total stories tracked: 2882
 - Most active topic: models
-- Busiest category: New Tools & Models
+- Busiest category: Research Papers
 
 ---
 *Auto-generated by AI News Radar. Source links are original. Ready for editorial polish.*
