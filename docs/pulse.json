@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T18:34:44.821552+00:00",
+  "generated_at": "2026-12-09T11:31:16.083004+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 25,
+      "hackernews": 24,
       "youtube": 106
     },
     "llm_provider": null
@@ -41,7 +41,7 @@
       "content_ideas": []
     },
     {
-      "name": "Ten years ago I asked HN for help",
+      "name": "Tell HN: Ten years ago I asked HN for help",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -62,7 +62,61 @@
         {
           "platform": "hackernews",
           "url": "https://news.ycombinator.com/item?id=50805617",
-          "signal": "Ten years ago I asked HN for help"
+          "signal": "Tell HN: Ten years ago I asked HN for help"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Nano Banana",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "signal": "Nano Banana 3"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Ask HN: I'm burned out",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=50808749",
+          "signal": "Ask HN: I'm burned out"
         }
       ],
       "content_ideas": []
@@ -105,46 +159,18 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
-          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
           "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Gw1SoO5HSog",
-          "signal": "I Told ChatGPT I&#39;m Santa 🎅....... It Asked for Prove🎅"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "NSA weighing restrictions on AI-powered cryptography work",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews",
-        "linkedin_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
+          "url": "https://www.youtube.com/watch?v=LBb3owawvbY",
+          "signal": "I Banned A and E From ChatGPT… It Couldn&#39;t Say Its Own Name 😭💀"
+        },
         {
-          "platform": "hackernews",
-          "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
-          "signal": "NSA weighing restrictions on AI-powered cryptography work"
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
         }
       ],
       "content_ideas": []
@@ -177,7 +203,61 @@
       "content_ideas": []
     },
     {
-      "name": "Nano Banana",
+      "name": "State of AI, 2026",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://openrouter.ai/state-of-ai/2026",
+          "signal": "State of AI, 2026"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "I am curious about the anti-AI motivations",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+          "signal": "I am curious about the anti-AI motivations"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Copilot",
       "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
@@ -189,7 +269,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 10,
+      "video_worthy": 8,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
@@ -197,118 +277,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-          "signal": "Nano Banana 3"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise ",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews",
-        "linkedin_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://twitter.com/rohanpaul_ai/status/2128994665320079536",
-          "signal": "Opus 5.5 quietly changed business instructions in 42.8% of enterprise prompts"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Ask HN: I'm Burned Out",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 9,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50808749",
-          "signal": "Ask HN: I'm Burned Out"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Data centers in space don't work",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews",
-        "linkedin_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 8,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://postquantum.com/quantum-computing/quantum-ai-data-centers-space/",
-          "signal": "Data centers in space don't work"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "What AI math is like: a look into the sub-n-log-n multiplication algor",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 8,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://vitalik.eth.limo/general/2026/12/07/what_ai_math_is_like_a_look_into_the_sub-n-log-n_multiplication_algorithm.html",
-          "signal": "What AI math is like: a look into the sub-n-log-n multiplication algorithm"
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "signal": "Copilot Fusion"
         }
       ],
       "content_ideas": []
@@ -366,6 +336,34 @@
         }
       ],
       "content_ideas": []
+    },
+    {
+      "name": "AI made me quit my developer career",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "linkedin_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 5,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
+          "signal": "AI made me quit my developer career"
+        }
+      ],
+      "content_ideas": []
     }
   ],
   "rising_tools": [
@@ -392,6 +390,33 @@
           "platform": "hackernews",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
           "signal": "Nano Banana 3"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Copilot",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 8,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+          "signal": "Copilot Fusion"
         }
       ],
       "content_ideas": []
@@ -434,18 +459,18 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
-          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
           "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Gw1SoO5HSog",
-          "signal": "I Told ChatGPT I&#39;m Santa 🎅....... It Asked for Prove🎅"
+          "url": "https://www.youtube.com/watch?v=LBb3owawvbY",
+          "signal": "I Banned A and E From ChatGPT… It Couldn&#39;t Say Its Own Name 😭💀"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
         }
       ],
       "content_ideas": []
