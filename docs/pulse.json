@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T11:31:16.083004+00:00",
+  "generated_at": "2026-12-10T03:09:34.202817+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,18 +7,20 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 24,
+      "hackernews": 27,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
     {
-      "name": "Ask HN: Is learning a waste of time?",
-      "category": "use_case",
+      "name": "Nano Banana",
+      "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
-        "hackernews"
+        "hackernews",
+        "linkedin_inferred",
+        "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
@@ -28,14 +30,19 @@
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
-        "affiliate_likely": false,
+        "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50797973",
-          "signal": "Ask HN: Is learning a waste of time?"
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+          "signal": "Nano Banana 3"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+          "signal": "Nano Banana 3: Built for creative work"
         }
       ],
       "content_ideas": []
@@ -68,8 +75,8 @@
       "content_ideas": []
     },
     {
-      "name": "Nano Banana",
-      "category": "tool_launch",
+      "name": "I am curious about the anti-AI motivations",
+      "category": "use_case",
       "momentum": "rising",
       "platforms": [
         "hackernews"
@@ -82,14 +89,14 @@
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
-        "affiliate_likely": true,
+        "affiliate_likely": false,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-          "signal": "Nano Banana 3"
+          "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
+          "signal": "I am curious about the anti-AI motivations"
         }
       ],
       "content_ideas": []
@@ -122,6 +129,33 @@
       "content_ideas": []
     },
     {
+      "name": "Why are we taking AI executives seriously?",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=50822944",
+          "signal": "Why are we taking AI executives seriously?"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Chatgpt",
       "category": "tool_launch",
       "momentum": "hot",
@@ -154,13 +188,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ZkWokKd2HaA",
-          "signal": "girl is NOT TUFF😭💔 #memes #funny #chatgpt #satire"
+          "url": "https://www.youtube.com/watch?v=Y9PKr8lWE0c",
+          "signal": "chatgpt first time use | bike girl | bike funny video | #bike #shorts #girl #viral"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+          "url": "https://www.youtube.com/watch?v=9rDDbhmrXOk",
+          "signal": "ChatGPT Just Dropped 12 INSANE New Features (Master All in 15 Mins)"
         },
         {
           "platform": "youtube",
@@ -169,35 +203,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Ask HN: Is AI \"Skill\" Irrelevant?",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50796504",
-          "signal": "Ask HN: Is AI \"Skill\" Irrelevant?"
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
         }
       ],
       "content_ideas": []
@@ -230,7 +237,81 @@
       "content_ideas": []
     },
     {
-      "name": "I am curious about the anti-AI motivations",
+      "name": "Theta – A foundation model trained on neural network weights directly",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "linkedin_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://weightspacelabs.ai/theta/",
+          "signal": "Theta – A foundation model trained on neural network weights directly"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred",
+        "linkedin_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "practical_earning",
+      "best_format": "long_form",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "signal": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+          "signal": "Anthropic restricts Claude AI models from being used to break cryptography"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QazGqxEKauw",
+          "signal": "AI Agents started Business without Humans. Guess the Profits? #aiagents #aibusiness #claude"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Nl9BQRE5FqU",
+          "signal": "Claude + This FREE AI Tool = UNLIMITED AI Voice Generation!"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "After Oakland installed classroom air purifiers, kids missed less scho",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -250,41 +331,14 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-          "signal": "I am curious about the anti-AI motivations"
+          "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+          "signal": "After Oakland installed classroom air purifiers, kids missed less school"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Copilot",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 8,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-          "signal": "Copilot Fusion"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "The Flattening of Culture Enters the A.I. Era",
+      "name": "Ask HN: What are the best resources/examples for writing well?",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -296,7 +350,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 7,
+      "video_worthy": 10,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -304,14 +358,14 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.newyorker.com/culture/infinite-scroll/the-flattening-of-culture-enters-the-ai-era",
-          "signal": "The Flattening of Culture Enters the A.I. Era"
+          "url": "https://news.ycombinator.com/item?id=50820868",
+          "signal": "Ask HN: What are the best resources/examples for writing well?"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a St",
+      "name": "How much water and electricity does AI use?",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -321,9 +375,9 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
+      "pillar": "explainer",
       "best_format": "short",
-      "video_worthy": 5,
+      "video_worthy": 10,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -331,36 +385,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.thecityreporter.nyc/2026/12/07/google-classroom-public-schools-mamdani-kamar-samuels-technology/",
-          "signal": "NYC Schools Shut Off AI Features in Google Search: 'We Are Taking a Stand'"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "AI made me quit my developer career",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews",
-        "linkedin_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 5,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://isellsoap.net/articles/ai-made-me-quit-my-developer-career/",
-          "signal": "AI made me quit my developer career"
+          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
+          "signal": "How much water and electricity does AI use?"
         }
       ],
       "content_ideas": []
@@ -372,7 +398,9 @@
       "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
-        "hackernews"
+        "hackernews",
+        "linkedin_inferred",
+        "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
@@ -390,24 +418,33 @@
           "platform": "hackernews",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
           "signal": "Nano Banana 3"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+          "signal": "Nano Banana 3: Built for creative work"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Copilot",
+      "name": "Claude",
       "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
-        "hackernews"
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred",
+        "linkedin_inferred",
+        "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 8,
+      "pillar": "practical_earning",
+      "best_format": "long_form",
+      "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
@@ -415,8 +452,23 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-          "signal": "Copilot Fusion"
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "signal": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
+          "signal": "Anthropic restricts Claude AI models from being used to break cryptography"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QazGqxEKauw",
+          "signal": "AI Agents started Business without Humans. Guess the Profits? #aiagents #aibusiness #claude"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Nl9BQRE5FqU",
+          "signal": "Claude + This FREE AI Tool = UNLIMITED AI Voice Generation!"
         }
       ],
       "content_ideas": []
@@ -454,13 +506,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ZkWokKd2HaA",
-          "signal": "girl is NOT TUFF😭💔 #memes #funny #chatgpt #satire"
+          "url": "https://www.youtube.com/watch?v=Y9PKr8lWE0c",
+          "signal": "chatgpt first time use | bike girl | bike funny video | #bike #shorts #girl #viral"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+          "url": "https://www.youtube.com/watch?v=9rDDbhmrXOk",
+          "signal": "ChatGPT Just Dropped 12 INSANE New Features (Master All in 15 Mins)"
         },
         {
           "platform": "youtube",
@@ -469,13 +521,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
         }
       ],
       "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "Ask HN: Is learning a waste of time? — strongest signal this cycle"
+  "tool_of_week_candidate": "Nano Banana — strongest signal this cycle"
 }
