@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T03:09:34.202817+00:00",
+  "generated_at": "2026-12-10T22:52:56.837917+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,127 +7,12 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 27,
+      "hackernews": 26,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
-    {
-      "name": "Nano Banana",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews",
-        "linkedin_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-          "signal": "Nano Banana 3"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
-          "signal": "Nano Banana 3: Built for creative work"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Tell HN: Ten years ago I asked HN for help",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50805617",
-          "signal": "Tell HN: Ten years ago I asked HN for help"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "I am curious about the anti-AI motivations",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://twitter.com/ID_AA_Carmack/status/2130364067005251907",
-          "signal": "I am curious about the anti-AI motivations"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Ask HN: I'm burned out",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50808749",
-          "signal": "Ask HN: I'm burned out"
-        }
-      ],
-      "content_ideas": []
-    },
     {
       "name": "Why are we taking AI executives seriously?",
       "category": "use_case",
@@ -156,61 +41,7 @@
       "content_ideas": []
     },
     {
-      "name": "Chatgpt",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=mMPu_t-Ii3U",
-          "signal": "مش هتصدق مين أخد المركز الأول! 🏆 ترتيبي لأقوى 10 أدوات AI #الذكاء_الاصطناعي #AI #ChatGPT #تقنية"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ufJJu7KBgiU",
-          "signal": "Proving Chatgpt Wrong... | BEst Funny Chatgpt Chats | Try not to laugh"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Y9PKr8lWE0c",
-          "signal": "chatgpt first time use | bike girl | bike funny video | #bike #shorts #girl #viral"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=9rDDbhmrXOk",
-          "signal": "ChatGPT Just Dropped 12 INSANE New Features (Master All in 15 Mins)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LBb3owawvbY",
-          "signal": "I Banned A and E From ChatGPT… It Couldn&#39;t Say Its Own Name 😭💀"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "State of AI, 2026",
+      "name": "After Oakland installed classroom air purifiers, kids missed less scho",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -230,8 +61,116 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://openrouter.ai/state-of-ai/2026",
-          "signal": "State of AI, 2026"
+          "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
+          "signal": "After Oakland installed classroom air purifiers, kids missed less school"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Chatgpt",
+      "category": "tool_launch",
+      "momentum": "hot",
+      "platforms": [
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "explainer",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ufJJu7KBgiU",
+          "signal": "Proving Chatgpt Wrong... | BEst Funny Chatgpt Chats | Try not to laugh"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=nvCYE1sCtRw",
+          "signal": "Try Not to Laugh Challenge 105 🤣 | ChatGPT Gone wrong 98 | #funny #viral #shorts"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
+          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred",
+        "linkedin_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "practical_earning",
+      "best_format": "long_form",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
+          "signal": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+          "signal": "Claude likes to silently change your contracts"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=cua_vk4YYBI",
+          "signal": "I Built an Entire Marketing Campaign Using Claude + Dreamina AI!"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QazGqxEKauw",
+          "signal": "AI Agents started Business without Humans. Guess the Profits? #aiagents #aibusiness #claude"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=dXZrEuPyjiE",
+          "signal": "Turn Your Ideas into 2D Animation Videos for FREE with Claude AI"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Nl9BQRE5FqU",
+          "signal": "Claude + This FREE AI Tool = UNLIMITED AI Voice Generation!"
         }
       ],
       "content_ideas": []
@@ -265,53 +204,7 @@
       "content_ideas": []
     },
     {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred",
-        "linkedin_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-          "signal": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-          "signal": "Anthropic restricts Claude AI models from being used to break cryptography"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=QazGqxEKauw",
-          "signal": "AI Agents started Business without Humans. Guess the Profits? #aiagents #aibusiness #claude"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Nl9BQRE5FqU",
-          "signal": "Claude + This FREE AI Tool = UNLIMITED AI Voice Generation!"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "After Oakland installed classroom air purifiers, kids missed less scho",
+      "name": "A bill to provide for federal oversight of frontier AI [pdf]",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -331,8 +224,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-          "signal": "After Oakland installed classroom air purifiers, kids missed less school"
+          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
+          "signal": "A bill to provide for federal oversight of frontier AI [pdf]"
         }
       ],
       "content_ideas": []
@@ -365,6 +258,33 @@
       "content_ideas": []
     },
     {
+      "name": "Gemini",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "signal": "Gemini Transcribe 1"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "How much water and electricity does AI use?",
       "category": "use_case",
       "momentum": "rising",
@@ -390,17 +310,13 @@
         }
       ],
       "content_ideas": []
-    }
-  ],
-  "rising_tools": [
+    },
     {
-      "name": "Nano Banana",
-      "category": "tool_launch",
+      "name": "Two House bills target open-weight AI with KYC checks and weight-relea",
+      "category": "use_case",
       "momentum": "rising",
       "platforms": [
-        "hackernews",
-        "linkedin_inferred",
-        "youtube"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
@@ -408,7 +324,62 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 10,
+      "video_worthy": 7,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://twitter.com/superalesha/status/2130956967006908910",
+          "signal": "Two House bills target open-weight AI with KYC checks and weight-release bans"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos pol",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 7,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.reuters.com/world/americans-sour-nvidia-ceo-huang-skeptical-ai-reutersipsos-poll-finds-2026-12-09/",
+          "signal": "Americans sour on Nvidia CEO Huang, skeptical of AI, Reuters/Ipsos poll finds"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Wan",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "practical_earning",
+      "best_format": "long_form",
+      "video_worthy": 6,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
@@ -416,17 +387,19 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
-          "signal": "Nano Banana 3"
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+          "signal": "What 490k people told Anthropic they want from AI"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
-          "signal": "Nano Banana 3: Built for creative work"
+          "url": "https://www.youtube.com/watch?v=Nomqo40P4HA",
+          "signal": "🎮 Want to Create Your Own Mini Games &amp; Earn Money Using AI?"
         }
       ],
       "content_ideas": []
-    },
+    }
+  ],
+  "rising_tools": [
     {
       "name": "Claude",
       "category": "tool_launch",
@@ -457,13 +430,23 @@
         },
         {
           "platform": "hackernews",
-          "url": "https://www.cnbc.com/2026/12/08/anthropic-claude-ai-cryptography.html",
-          "signal": "Anthropic restricts Claude AI models from being used to break cryptography"
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+          "signal": "Claude likes to silently change your contracts"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=cua_vk4YYBI",
+          "signal": "I Built an Entire Marketing Campaign Using Claude + Dreamina AI!"
         },
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=QazGqxEKauw",
           "signal": "AI Agents started Business without Humans. Guess the Profits? #aiagents #aibusiness #claude"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=dXZrEuPyjiE",
+          "signal": "Turn Your Ideas into 2D Animation Videos for FREE with Claude AI"
         },
         {
           "platform": "youtube",
@@ -474,20 +457,78 @@
       "content_ideas": []
     },
     {
-      "name": "Chatgpt",
+      "name": "Gemini",
       "category": "tool_launch",
-      "momentum": "hot",
+      "momentum": "rising",
       "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
-        "youtube"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
       "pillar": "discovery",
-      "best_format": "reel",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+          "signal": "Gemini Transcribe 1"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Wan",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "practical_earning",
+      "best_format": "long_form",
+      "video_worthy": 6,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+          "signal": "What 490k people told Anthropic they want from AI"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Nomqo40P4HA",
+          "signal": "🎮 Want to Create Your Own Mini Games &amp; Earn Money Using AI?"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Chatgpt",
+      "category": "tool_launch",
+      "momentum": "hot",
+      "platforms": [
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "explainer",
+      "best_format": "short",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -496,38 +537,38 @@
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=mMPu_t-Ii3U",
-          "signal": "مش هتصدق مين أخد المركز الأول! 🏆 ترتيبي لأقوى 10 أدوات AI #الذكاء_الاصطناعي #AI #ChatGPT #تقنية"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=ufJJu7KBgiU",
           "signal": "Proving Chatgpt Wrong... | BEst Funny Chatgpt Chats | Try not to laugh"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Y9PKr8lWE0c",
-          "signal": "chatgpt first time use | bike girl | bike funny video | #bike #shorts #girl #viral"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=9rDDbhmrXOk",
-          "signal": "ChatGPT Just Dropped 12 INSANE New Features (Master All in 15 Mins)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LBb3owawvbY",
-          "signal": "I Banned A and E From ChatGPT… It Couldn&#39;t Say Its Own Name 😭💀"
+          "url": "https://www.youtube.com/watch?v=nvCYE1sCtRw",
+          "signal": "Try Not to Laugh Challenge 105 🤣 | ChatGPT Gone wrong 98 | #funny #viral #shorts"
         },
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
           "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
+          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
         }
       ],
       "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "Nano Banana — strongest signal this cycle"
+  "tool_of_week_candidate": "Why are we taking AI executives seriously? — strongest signal this cycle"
 }
