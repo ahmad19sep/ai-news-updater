@@ -1,4 +1,4 @@
-# 🗞️ AI THIS WEEK — 02 Dec 2026 to 09 Dec 2026
+# 🗞️ AI THIS WEEK — 03 Dec 2026 to 10 Dec 2026
 
 ## 🔥 Biggest Story of the Week
 **King Charles III and tech leaders unveil principles to head off 'existential risks' of AI - WPLG Local 10**
@@ -7,10 +7,10 @@ Best source link: https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJR
 All coverage: https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0bFBoTFpHQWJITWtEWWp6eEhxTjRaeE92aTF4MFhCWW0wZHJzenJNR2RzalJ2UnMxdVItNklnMWR3dUVZWGhiQWpUM1NaQndkcEU3X3FWd1lwOW9IZ01XX0JDamxLMjJjbnlzaHhpUi12aFI0TmE2V3AyRFlKTm10NzBoYXpXZVJvT2JodHhpMS1Db19CVnFCTWMxa09mcHJjUnpxZzFIWXJ6SEs4NkpjY21kSUYxZGY4ekhKTE1n?oc=5 · https://news.google.com/rss/articles/CBMiwgFBVV95cUxORGtaRHRmZFVzbDd6T3F0WEZKY2VWWWZzb2kwYUZfWlJVaFVzUW1IOVdYZlZMbE4zT2JjTXdCSmsxUHEwNE42SmpETW1vamYxZC1PWFhvV0JfNWlqS3o2VnNaV0pHaVJLS2xRcWo1c3p0QV9SeUFNSDd2RF8yNm5sdk4tUTlzamd6MEtBNmNlOHNZcXdOU1ZaUjhxNHZXXzgxR1JhRmFGT2xOUWpHT2hyNFV1VEZ6UzVTek1MQ2dfX1g0UQ?oc=5 · https://www.cp24.com/news/world/2026/12/04/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/ · https://www.ctvnews.ca/canada/royal-family/article/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/ · https://www.local10.com/tech/2026/12/04/king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/ · https://www.wral.com/news/ap/5f2f9-king-charles-iii-and-tech-leaders-unveil-principles-to-head-off-existential-risks-of-ai/ · https://news.google.com/rss/articles/CBMijwFBVV95cUxNRXFQR1dNdWlrQThYS0ZsSGdKMGd6UnJFVGRRaENHQWNMNkJQY3MwTGp3OHpWQThKR1kyaTd3Tl9iZXd0WnZaV3Z2RkpoOHdEZTR2dDM2YjNIS1ZMME5QbEhFTjB0eWR1b0EyWVN2MFU0VVV5QUNCcXJWeGhGTjZhMjFRdWY1VU1lNXdVZzNCNA?oc=5
 
 ## 🤯 Most Interesting / Real-World AI Uses
-1. **CVS Health Is Using AI To Transform Patient Health And Experience - Yahoo Finance Singapore** — science angle
-   https://news.google.com/rss/articles/CBMihAFBVV95cUxPYkFaOHRmckNVRm1qOE5Oc18zelYwR2ZKcEgyYW5KalMtb19LWWhRQUw3SWdxOWtmVHdfTFhNNGdxVnQ3M1lhZXBJNWxGcnRuSGItOFhJVEl5U2JCcHJ1QVdLek1ieDNORXpSXzR4M1cwU21ybk4wTE1fTkphUUxBQTFzeWk?oc=5
-2. **Brazil Sends Google the Bill for YouTube’s Fake AI Doctors - LatinAmerican Post** — science angle
+1. **Brazil Sends Google the Bill for YouTube’s Fake AI Doctors - LatinAmerican Post** — science angle
    https://news.google.com/rss/articles/CBMirgFBVV95cUxOcElwdkFPRV81WVdXMUdIX1doMVV2bExGdlZyU1ItMG9wZGtNMEhGLURyZXZqcmkxSnZqYVJmS0lNZlotRU1JRk5sVGtrQlU2V25mOWVjano1TXh5eFZDZlRzdUpRTEpLbkQyNE5pa1IxRTN0WDZFai1MVlJKRUFTcGVmYzhubGhaMzVyejBNMXY4TEpYLW5OYXJJSjFrc2IzWGFDOWxvSmtNcE92ekE?oc=5
+2. **CVS Health Is Using AI To Transform Patient Health And Experience - Yahoo Finance Singapore** — science angle
+   https://news.google.com/rss/articles/CBMihAFBVV95cUxPYkFaOHRmckNVRm1qOE5Oc18zelYwR2ZKcEgyYW5KalMtb19LWWhRQUw3SWdxOWtmVHdfTFhNNGdxVnQ3M1lhZXBJNWxGcnRuSGItOFhJVEl5U2JCcHJ1QVdLek1ieDNORXpSXzR4M1cwU21ybk4wTE1fTkphUUxBQTFzeWk?oc=5
 3. **What is Lean? A guide to the software verifying AI maths breakthroughs** — science angle
    https://www.nature.com/articles/d41586-026-03876-5
 4. **OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI** — science angle
@@ -29,9 +29,9 @@ All coverage: https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0b
    https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0bFBoTFpHQWJITWtEWWp6eEhxTjRaeE92aTF4MFhCWW0wZHJzenJNR2RzalJ2UnMxdVItNklnMWR3dUVZWGhiQWpUM1NaQndkcEU3X3FWd1lwOW9IZ01XX0JDamxLMjJjbnlzaHhpUi12aFI0TmE2V3AyRFlKTm10NzBoYXpXZVJvT2JodHhpMS1Db19CVnFCTWMxa09mcHJjUnpxZzFIWXJ6SEs4NkpjY21kSUYxZGY4ekhKTE1n?oc=5
 2. **Chinese CEO working on behalf of Megaspeed diverted Nvidia AI chips to China, U.S. indictment alleges - NBC News** — Jensen Huang News — Score 66
    https://news.google.com/rss/articles/CBMivAFBVV95cUxQVVRkZXlTa2hub1FBeHZTbGpya25KcGJDQjVzWlRUSTA2aUYxUUE3a2ZJeVpJSU5FRC1ja09ZZmVCMVhKYXhhY2tDdWpSazZfaTcwMmk1Z2JMemRwV2w4cGdpQm53RFRjcXRfQ0trSnlweU5pTEh1a0duSnN2X0U2RU9CUEI5MlJmUU1tNFAxOGpNXzZOS0lLTzVrVVUyMzNTcm5KOTVzT01xVmhqMmViT0dZdlNhekctSThkUg?oc=5
-3. **New York Times sues Musk's SpaceXSI over Grok AI copyright infringement - The Jerusalem Post** — Elon Musk AI News — Score 61
+3. **New York Times sues Musk's SpaceXSI over Grok AI copyright infringement - The Jerusalem Post** — Elon Musk AI News — Score 58
    https://news.google.com/rss/articles/CBMihgFBVV95cUxQREU2a0ljOHRaVzFaLTJFMUhsUkh0dWVqWjFTaGZETTNadEJNb2MzTXNFU19fRVlHSlMyYlY5MlJYUjRqR3pWV2pibHNYMXNXbHlNQUQ2S05OZTNpNlduaVo2VmJRZXNjNWhvOVpSR1Rteld3MFhiY1VPakJ3OGh3bHVkYU1RUQ?oc=5
-4. **Perplexity builds and secures AI search with Codex and Daybreak** — OpenAI Blog — Score 58
+4. **Perplexity builds and secures AI search with Codex and Daybreak** — OpenAI Blog — Score 55
    https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex
 5. **Why are we taking AI executives seriously?** — Hacker News AI — Score 54.6
    https://news.ycombinator.com/item?id=50822944
@@ -43,20 +43,20 @@ All coverage: https://news.google.com/rss/articles/CBMixwFBVV95cUxPWDdKWWpJRmg0b
    https://news.google.com/rss/articles/CBMisAFBVV95cUxOWld0a1RFUUZfbmZFUlZFSWtYRWl0MnB5eXMzdndJWkIyN3h1bU85OFRIUkdmS2IyUjU5XzVoTHplSWc3U3NQLXlmb3VRcVJYZkNwaXdLc2JyRk5OWUxjRjNMVlAxMFEwanp1ZnFJMFVOZlJ5RGVLVkNtTnY0MG1JVkY3Mm9pcF9LMlpsekZkejFoRWpKUkw5SVNqYTNkYzdmNHZGUkRfQ0V3azdnRjQ5NA?oc=5
 9. **Objections to "AI"** — Hacker News AI — Score 52.7
    https://eugenrochko.com/robots
-10. **New York Times sues Elon Musk’s AI company for copyright infringement - The Guardian** — Elon Musk AI News — Score 51
-   https://news.google.com/rss/articles/CBMitwFBVV95cUxPY2s3cUpfalh1bV9kbzI1Y3ppYVJKNmxiMHJSOHhJdjdpSDFkXzdKX25DTWREckVsRzI5c0FzbGdYd0xYNHBtMkZfbDlrbHFLWFlVWEtlTUg3N0xiWk5Tdm1tRWt1d01IUzRjLV9hblJGVUtDMDV6RlhPVHNuMENITGdxWjJDU0hNa0xlX2R5X2lVX0hTak1MNmlXZ3VIUzZYNlRfVTY1TXFNNDJaa0FSeElmaFpfV3M?oc=5
+10. **Markel launches AI agent for marine war underwriting - Coverager** — AI Agents — Score 48
+   https://news.google.com/rss/articles/CBMigAFBVV95cUxOaWwzSVAtWkI2RWtZb0MtYlJhSXJUam9pVXd4TWNENm1uX2tpM2NIaDBvb0VyVzlpYnhXWl9iRldncWloS2Jva2NqV2JJUWYwdjB1M1VFdzhlc2pXWERNQm9DcE5jWnJtaGIwNnU3WGRUZjgwVndLU3hrUm1uVk4tUg?oc=5
 
 ## 🧪 AI in Science Highlights
-- **CVS Health Is Using AI To Transform Patient Health And Experience - Yahoo Finance Singapore** — https://news.google.com/rss/articles/CBMihAFBVV95cUxPYkFaOHRmckNVRm1qOE5Oc18zelYwR2ZKcEgyYW5KalMtb19LWWhRQUw3SWdxOWtmVHdfTFhNNGdxVnQ3M1lhZXBJNWxGcnRuSGItOFhJVEl5U2JCcHJ1QVdLek1ieDNORXpSXzR4M1cwU21ybk4wTE1fTkphUUxBQTFzeWk?oc=5
 - **Brazil Sends Google the Bill for YouTube’s Fake AI Doctors - LatinAmerican Post** — https://news.google.com/rss/articles/CBMirgFBVV95cUxOcElwdkFPRV81WVdXMUdIX1doMVV2bExGdlZyU1ItMG9wZGtNMEhGLURyZXZqcmkxSnZqYVJmS0lNZlotRU1JRk5sVGtrQlU2V25mOWVjano1TXh5eFZDZlRzdUpRTEpLbkQyNE5pa1IxRTN0WDZFai1MVlJKRUFTcGVmYzhubGhaMzVyejBNMXY4TEpYLW5OYXJJSjFrc2IzWGFDOWxvSmtNcE92ekE?oc=5
+- **CVS Health Is Using AI To Transform Patient Health And Experience - Yahoo Finance Singapore** — https://news.google.com/rss/articles/CBMihAFBVV95cUxPYkFaOHRmckNVRm1qOE5Oc18zelYwR2ZKcEgyYW5KalMtb19LWWhRQUw3SWdxOWtmVHdfTFhNNGdxVnQ3M1lhZXBJNWxGcnRuSGItOFhJVEl5U2JCcHJ1QVdLek1ieDNORXpSXzR4M1cwU21ybk4wTE1fTkphUUxBQTFzeWk?oc=5
 - **What is Lean? A guide to the software verifying AI maths breakthroughs** — https://www.nature.com/articles/d41586-026-03876-5
 - **OpenAI claims another maths breakthrough as Poincaré conjecture falls to AI** — https://www.nature.com/articles/d41586-026-03994-0
 - **New USF Health-developed AI app could help doctors identify airway problems sooner - the University of South Florida** — https://news.google.com/rss/articles/CBMiwgFBVV95cUxORWYtbU9TWFNybDRZQlhlUWxDdEtvOWlvZGtybXNMb0dOYXU4YzdFSDhRYUU2ODZ3YWxlRlJxQmpMN1RnSm1KSU4zb2ozcFpKV1BuM1ZyTHpnbVdjMl9LaDRIeG4zRzl2SDVrTE5ablM2SnRxY2c3STlJUVpGQkR0V3hTY0JhWHZFaXk2T1A5WWNsalZJSXpnV3pEVXBicllIbUZidnhYSlNWNm10M1AyWV9pSHJMaGFpbkN2dkpINkJJUQ?oc=5
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2698
+- Total stories tracked: 2929
 - Most active topic: models
-- Busiest category: AI General News
+- Busiest category: Research Papers
 
 ---
 *Auto-generated by AI News Radar. Source links are original. Ready for editorial polish.*
