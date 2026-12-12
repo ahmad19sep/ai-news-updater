@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-11T15:12:45.065333+00:00",
+  "generated_at": "2026-12-12T09:38:56.133897+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -13,6 +13,38 @@
     "llm_provider": null
   },
   "trends": [
+    {
+      "name": "Wan",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "signal": "Dario Amodei wants to destroy open LLMs through the TRACE Act?"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+          "signal": "What 490k people told Anthropic they want from AI"
+        }
+      ],
+      "content_ideas": []
+    },
     {
       "name": "US govt and frontier AI labs plotting to kill off open-weight AI model",
       "category": "use_case",
@@ -36,141 +68,6 @@
           "platform": "hackernews",
           "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
           "signal": "US govt and frontier AI labs plotting to kill off open-weight AI models?"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "After Oakland installed classroom air purifiers, kids missed less scho",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/",
-          "signal": "After Oakland installed classroom air purifiers, kids missed less school"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred",
-        "linkedin_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-          "signal": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
-          "signal": "Claude likes to silently change your contracts"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=GE-dmGEKe8g",
-          "signal": "AI Has A Secret Language We Can&#39;t Decipher #AI #claude #openai"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=QazGqxEKauw",
-          "signal": "AI Agents started Business without Humans. Guess the Profits? #aiagents #aibusiness #claude"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=dXZrEuPyjiE",
-          "signal": "Turn Your Ideas into 2D Animation Videos for FREE with Claude AI"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Nl9BQRE5FqU",
-          "signal": "Claude + This FREE AI Tool = UNLIMITED AI Voice Generation!"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Chatgpt",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ufJJu7KBgiU",
-          "signal": "Proving Chatgpt Wrong... | BEst Funny Chatgpt Chats | Try not to laugh"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
-          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=cYdqN0NmSd8",
-          "signal": "ChatGPT Is Your New Best Friend... And It&#39;s TERRIFYING"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
         }
       ],
       "content_ideas": []
@@ -203,11 +100,39 @@
       "content_ideas": []
     },
     {
+      "name": "OpenFace – A permanent archive for open-source AI models",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://openface.co/",
+          "signal": "OpenFace – A permanent archive for open-source AI models"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Gemini",
       "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
-        "hackernews"
+        "hackernews",
+        "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
@@ -225,12 +150,130 @@
           "platform": "hackernews",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
           "signal": "Gemini Transcribe 1"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "signal": "Google raises Gemini 4 prices by 25%"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zD6SpEH2wlk",
+          "signal": "AI Masterclass 2027: Become an Expert in Claude, AI Agents, Gemini, n8n, Grokbot"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "A bill to provide for federal oversight of frontier AI [pdf]",
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "hot",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred",
+        "linkedin_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "practical_earning",
+      "best_format": "long_form",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "signal": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
+          "signal": "Claude likes to silently change your contracts"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=2cIeQKsMo6Q",
+          "signal": "Top 1% Cinematic 3D Animations (50+ Claude Prompts)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=GE-dmGEKe8g",
+          "signal": "AI Has A Secret Language We Can&#39;t Decipher #AI #claude #openai"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QazGqxEKauw",
+          "signal": "AI Agents started Business without Humans. Guess the Profits? #aiagents #aibusiness #claude"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=dXZrEuPyjiE",
+          "signal": "Turn Your Ideas into 2D Animation Videos for FREE with Claude AI"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Chatgpt",
+      "category": "tool_launch",
+      "momentum": "hot",
+      "platforms": [
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "explainer",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ufJJu7KBgiU",
+          "signal": "Proving Chatgpt Wrong... | BEst Funny Chatgpt Chats | Try not to laugh"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=4wldC25l3-k",
+          "signal": "ChatGPT 6.3 Astra is the GREATEST AI model ever released"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
+          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "A Statement from Cryptography Researchers",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -250,35 +293,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://sarajacobs.house.gov/imo/media/doc/safe_ai_act.pdf",
-          "signal": "A bill to provide for federal oversight of frontier AI [pdf]"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "How much water and electricity does AI use?",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/",
-          "signal": "How much water and electricity does AI use?"
+          "url": "https://cryptography-letter.ai",
+          "signal": "A Statement from Cryptography Researchers"
         }
       ],
       "content_ideas": []
@@ -311,45 +327,7 @@
       "content_ideas": []
     },
     {
-      "name": "Wan",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "hackernews",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
-      "video_worthy": 8,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
-          "signal": "What 490k people told Anthropic they want from AI"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Ejp8XB9HMfA",
-          "signal": "Doctor Ai &amp; Kirin | Want it, want it - DZHABER | Love On Hire รับจ้างเลิกรัก | 4K [Eng Sub]"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Nomqo40P4HA",
-          "signal": "🎮 Want to Create Your Own Mini Games &amp; Earn Money Using AI?"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "How to Make Real Pixel Art Games with AI",
+      "name": "How to make real pixel art games with AI",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -363,7 +341,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "reel",
-      "video_worthy": 8,
+      "video_worthy": 9,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -372,7 +350,34 @@
         {
           "platform": "hackernews",
           "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-          "signal": "How to Make Real Pixel Art Games with AI"
+          "signal": "How to make real pixel art games with AI"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Ask HN: Technical books for learning AI?",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 7,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=50854831",
+          "signal": "Ask HN: Technical books for learning AI?"
         }
       ],
       "content_ideas": []
@@ -409,7 +414,7 @@
   ],
   "rising_tools": [
     {
-      "name": "Gemini",
+      "name": "Wan",
       "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
@@ -429,8 +434,51 @@
       "sources": [
         {
           "platform": "hackernews",
+          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
+          "signal": "Dario Amodei wants to destroy open LLMs through the TRACE Act?"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
+          "signal": "What 490k people told Anthropic they want from AI"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Gemini",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
           "signal": "Gemini Transcribe 1"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://aistudio.google.com/docs/changelog",
+          "signal": "Google raises Gemini 4 prices by 25%"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zD6SpEH2wlk",
+          "signal": "AI Masterclass 2027: Become an Expert in Claude, AI Agents, Gemini, n8n, Grokbot"
         }
       ],
       "content_ideas": []
@@ -460,13 +508,18 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges",
-          "signal": "Kimi K3.1 Pro performs comparably to Claude Mythos 5 on our new cyber ranges"
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "signal": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
         },
         {
           "platform": "hackernews",
           "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
           "signal": "Claude likes to silently change your contracts"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=2cIeQKsMo6Q",
+          "signal": "Top 1% Cinematic 3D Animations (50+ Claude Prompts)"
         },
         {
           "platform": "youtube",
@@ -482,11 +535,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=dXZrEuPyjiE",
           "signal": "Turn Your Ideas into 2D Animation Videos for FREE with Claude AI"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Nl9BQRE5FqU",
-          "signal": "Claude + This FREE AI Tool = UNLIMITED AI Voice Generation!"
         }
       ],
       "content_ideas": []
@@ -517,6 +565,11 @@
         },
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=4wldC25l3-k",
+          "signal": "ChatGPT 6.3 Astra is the GREATEST AI model ever released"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
           "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
         },
@@ -532,56 +585,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=cYdqN0NmSd8",
-          "signal": "ChatGPT Is Your New Best Friend... And It&#39;s TERRIFYING"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
           "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Wan",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "hackernews",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
-      "video_worthy": 8,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
-          "signal": "What 490k people told Anthropic they want from AI"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Ejp8XB9HMfA",
-          "signal": "Doctor Ai &amp; Kirin | Want it, want it - DZHABER | Love On Hire รับจ้างเลิกรัก | 4K [Eng Sub]"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Nomqo40P4HA",
-          "signal": "🎮 Want to Create Your Own Mini Games &amp; Earn Money Using AI?"
         }
       ],
       "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "US govt and frontier AI labs plotting to kill off open-weight AI model — strongest signal this cycle"
+  "tool_of_week_candidate": "Wan — strongest signal this cycle"
 }
