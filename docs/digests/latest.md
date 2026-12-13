@@ -19,10 +19,10 @@ All coverage: https://www.islandpacket.com/news/nation-world/national/article318
    https://www.nature.com/articles/d41586-026-04063-2
 6. **Opinion | AI Will Help Your Doctor Sort His Faxes - WSJ** — science angle
    https://news.google.com/rss/articles/CBMiggFBVV95cUxPVUhmZ2ZPVGlFcV9NZlVCMGhlZjlkWVNwTkdoenFzODItSVVPZVVla2g0bndWaWU3UnlRYjBRMW1BTFFXS0JjV0FtbmdvVk41UE5GZ0haV3RMQVRLX28wMFhodEhTSmltbG5VOGw4V0NJSmFodkZRX3B3M0NiSG5oUXd3?oc=5
-7. **Video. ‘They are not your doctor’ – GP warns against relying on AI for medica - Euronews.com** — science angle
-   https://news.google.com/rss/articles/CBMitwFBVV95cUxQaWFQNjVPZFlwa3lxelJES2JZZzVib3c2eEhBaVNCZjN4YjhzTmFmWVNZbUVzNFlNMDVvcTRFTEZ6d2dqSlpZbnV6SkVSQmFXOVJ4VkNRZnlxbGpOTUFkUDJjUWJET055dndvZjcwXzd2QUh1WEtJdGYxUzl2cXVHdTJQUGt0X1c2cE1ndlJ6akZnREk3TGdaZEJ6dWJfZzFUQ2lLcC1vYkJNalN6T01ua2VHa3BwdWM?oc=5
-8. **Scripps AI-based pilot program requires nurses to document patient care out loud** — science angle
-   https://www.sandiegouniontribune.com/2026/12/06/scripps-ai-based-pilot-program-requires-nurses-to-document-patient-care-out-loud/
+7. **AI TO REPLACE DOCTORS? Clinical judgment remains indispensable despite medical technology advances – hospital chief - Panay News** — science angle
+   https://news.google.com/rss/articles/CBMi1gFBVV95cUxOVUR3RUV5c0pLR0NDMU8wRW1OcnRudHdEX1hHaEluVUJsNHhJNmZyQ085VjlMdHBZTm1lU0ZRbDRqQjJXd3hMTVRzTFFPQzdKSVlKc3VmbjVfcVpyTEVSSDdMelhOMF9kWEQ1b0s2RWRBemY3ZGZjbTBEMlUtTnpqbkJReF9tcUdtN25adzl2NVVseHE2bXRWT3BTUEE5R2xFRG1VYVUxdnpQVHIycXR6T2plMTFvT1llNFNPSC0wTnRrcm1DclpKNHoyMlQtNmhDbGszSWln?oc=5
+8. **From stroke care to AI, inaugural neurology camp shows young doctors a specialty in transition - Korea Biomedical Review** — science angle
+   https://news.google.com/rss/articles/CBMibkFVX3lxTE53V1ZKRHN5NV9Hc1JRa1lxb1ctVHZXakM3NVNpZGpvSGlrQVRFQzZBX29NN0dMcnhDZ3I4SGR1M2o3VFllZG9CZHhZVW1fR2V3WDgtTW00Q1BTcXFqVDRreFhCNExLaGhqWGxocDFB0gFyQVVfeXFMTjd6alNnN1BSRFAweUNHWDZmYXh4XzNLYUlFUEpZVnl1MkhsRmVVb21sQ2V0djVnUEgzZFgta2JfVzVZanRUQURPSVN5b285cC14eDRJVC10clVTRjlFWGladTc0Z1pneVktdEhyYjVrZkxB?oc=5
 
 ## 📊 Top 10 Stories This Week (ranked)
 1. **California Gov. Newsom, in his final days, orders fast-track of AI guardrails, emergency shutdown protocols** — islandpacket — Score 96
@@ -54,7 +54,7 @@ All coverage: https://www.islandpacket.com/news/nation-world/national/article318
 - **AI researchers’ big fear: being responsible for a technology they do not control** — https://www.nature.com/articles/d41586-026-04063-2
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2476
+- Total stories tracked: 2390
 - Most active topic: agent
 - Busiest category: Research Papers
 
