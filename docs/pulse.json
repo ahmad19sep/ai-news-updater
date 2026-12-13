@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-12T09:38:56.133897+00:00",
+  "generated_at": "2026-12-13T04:31:15.108472+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 28,
+      "hackernews": 24,
       "youtube": 106
     },
     "llm_provider": null
@@ -36,38 +36,6 @@
           "platform": "hackernews",
           "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
           "signal": "Dario Amodei wants to destroy open LLMs through the TRACE Act?"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
-          "signal": "What 490k people told Anthropic they want from AI"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "US govt and frontier AI labs plotting to kill off open-weight AI model",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://twitter.com/franzbruckhoff/status/2130839147124519241",
-          "signal": "US govt and frontier AI labs plotting to kill off open-weight AI models?"
         }
       ],
       "content_ideas": []
@@ -127,100 +95,6 @@
       "content_ideas": []
     },
     {
-      "name": "Gemini",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-          "signal": "Gemini Transcribe 1"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://aistudio.google.com/docs/changelog",
-          "signal": "Google raises Gemini 4 prices by 25%"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=zD6SpEH2wlk",
-          "signal": "AI Masterclass 2027: Become an Expert in Claude, AI Agents, Gemini, n8n, Grokbot"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred",
-        "linkedin_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-          "signal": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
-          "signal": "Claude likes to silently change your contracts"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=2cIeQKsMo6Q",
-          "signal": "Top 1% Cinematic 3D Animations (50+ Claude Prompts)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=GE-dmGEKe8g",
-          "signal": "AI Has A Secret Language We Can&#39;t Decipher #AI #claude #openai"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=QazGqxEKauw",
-          "signal": "AI Agents started Business without Humans. Guess the Profits? #aiagents #aibusiness #claude"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=dXZrEuPyjiE",
-          "signal": "Turn Your Ideas into 2D Animation Videos for FREE with Claude AI"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "Chatgpt",
       "category": "tool_launch",
       "momentum": "hot",
@@ -261,13 +135,86 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
-          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
+          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
+          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
+          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Search smuggling: AI rigs its research to prove its point",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+          "signal": "Search smuggling: AI rigs its research to prove its point"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "hot",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred",
+        "linkedin_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "practical_earning",
+      "best_format": "long_form",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "signal": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=dXZrEuPyjiE",
+          "signal": "Turn Your Ideas into 2D Animation Videos for FREE with Claude AI"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=GE-dmGEKe8g",
+          "signal": "AI Has A Secret Language We Can&#39;t Decipher #AI #claude #openai"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QazGqxEKauw",
+          "signal": "AI Agents started Business without Humans. Guess the Profits? #aiagents #aibusiness #claude"
         }
       ],
       "content_ideas": []
@@ -300,7 +247,7 @@
       "content_ideas": []
     },
     {
-      "name": "Two House bills target open-weight AI with KYC checks and weight-relea",
+      "name": "Ask HN: Technical books for learning AI?",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -312,7 +259,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 9,
+      "video_worthy": 10,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -320,8 +267,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://twitter.com/superalesha/status/2130956967006908910",
-          "signal": "Two House bills target open-weight AI with KYC checks and weight-release bans"
+          "url": "https://news.ycombinator.com/item?id=50854831",
+          "signal": "Ask HN: Technical books for learning AI?"
         }
       ],
       "content_ideas": []
@@ -356,7 +303,7 @@
       "content_ideas": []
     },
     {
-      "name": "Ask HN: Technical books for learning AI?",
+      "name": "OpenAI reportedly sees major revenue slowdown",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -376,28 +323,26 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50854831",
-          "signal": "Ask HN: Technical books for learning AI?"
+          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
+          "signal": "OpenAI reportedly sees major revenue slowdown"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Does YC still accept non-AI startups since most of the hype is all abo",
+      "name": "Show HN: No Slop UI",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 7,
+      "pillar": "explainer",
+      "best_format": "short",
+      "video_worthy": 6,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -405,8 +350,35 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50840177",
-          "signal": "Does YC still accept non-AI startups since most of the hype is all about AI?"
+          "url": "https://no-slop-ui.dev/",
+          "signal": "Show HN: No Slop UI"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Updating the alignment and AI R&D risk assessments from our August Ris",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 6,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.anthropic.com/news/risk-report-updates",
+          "signal": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
         }
       ],
       "content_ideas": []
@@ -436,105 +408,6 @@
           "platform": "hackernews",
           "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
           "signal": "Dario Amodei wants to destroy open LLMs through the TRACE Act?"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://institute.anthropic.com/your-thoughts-on-ai/",
-          "signal": "What 490k people told Anthropic they want from AI"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Gemini",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
-          "signal": "Gemini Transcribe 1"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://aistudio.google.com/docs/changelog",
-          "signal": "Google raises Gemini 4 prices by 25%"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=zD6SpEH2wlk",
-          "signal": "AI Masterclass 2027: Become an Expert in Claude, AI Agents, Gemini, n8n, Grokbot"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred",
-        "linkedin_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-          "signal": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://www.theregister.com/ai-and-ml/2026/12/07/claude-likes-to-silently-change-your-contracts/5315165",
-          "signal": "Claude likes to silently change your contracts"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=2cIeQKsMo6Q",
-          "signal": "Top 1% Cinematic 3D Animations (50+ Claude Prompts)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=GE-dmGEKe8g",
-          "signal": "AI Has A Secret Language We Can&#39;t Decipher #AI #claude #openai"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=QazGqxEKauw",
-          "signal": "AI Agents started Business without Humans. Guess the Profits? #aiagents #aibusiness #claude"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=dXZrEuPyjiE",
-          "signal": "Turn Your Ideas into 2D Animation Videos for FREE with Claude AI"
         }
       ],
       "content_ideas": []
@@ -580,13 +453,59 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
-          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
+          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
+          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
+          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "hot",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred",
+        "linkedin_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "practical_earning",
+      "best_format": "long_form",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
+          "signal": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=dXZrEuPyjiE",
+          "signal": "Turn Your Ideas into 2D Animation Videos for FREE with Claude AI"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=GE-dmGEKe8g",
+          "signal": "AI Has A Secret Language We Can&#39;t Decipher #AI #claude #openai"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QazGqxEKauw",
+          "signal": "AI Agents started Business without Humans. Guess the Profits? #aiagents #aibusiness #claude"
         }
       ],
       "content_ideas": []
