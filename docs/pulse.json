@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T04:31:15.108472+00:00",
+  "generated_at": "2026-12-13T21:44:00.591242+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,93 +7,12 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 24,
+      "hackernews": 19,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
-    {
-      "name": "Wan",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-          "signal": "Dario Amodei wants to destroy open LLMs through the TRACE Act?"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Is your son an open source AI hacker?",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
-          "signal": "Is your son an open source AI hacker?"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "OpenFace – A permanent archive for open-source AI models",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://openface.co/",
-          "signal": "OpenFace – A permanent archive for open-source AI models"
-        }
-      ],
-      "content_ideas": []
-    },
     {
       "name": "Chatgpt",
       "category": "tool_launch",
@@ -120,8 +39,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=4wldC25l3-k",
-          "signal": "ChatGPT 6.3 Astra is the GREATEST AI model ever released"
+          "url": "https://www.youtube.com/watch?v=nvCYE1sCtRw",
+          "signal": "Try Not to Laugh Challenge 105 🤣 | ChatGPT Gone wrong 98 | #funny #viral #shorts"
         },
         {
           "platform": "youtube",
@@ -135,13 +54,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
+          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
+          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
-          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
+          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
         }
       ],
       "content_ideas": []
@@ -174,53 +93,7 @@
       "content_ideas": []
     },
     {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred",
-        "linkedin_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-          "signal": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=dXZrEuPyjiE",
-          "signal": "Turn Your Ideas into 2D Animation Videos for FREE with Claude AI"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=GE-dmGEKe8g",
-          "signal": "AI Has A Secret Language We Can&#39;t Decipher #AI #claude #openai"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=QazGqxEKauw",
-          "signal": "AI Agents started Business without Humans. Guess the Profits? #aiagents #aibusiness #claude"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "A Statement from Cryptography Researchers",
+      "name": "AI is writing the equivalent of the public internet every 15 days",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -232,62 +105,6 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://cryptography-letter.ai",
-          "signal": "A Statement from Cryptography Researchers"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Ask HN: Technical books for learning AI?",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50854831",
-          "signal": "Ask HN: Technical books for learning AI?"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "How to make real pixel art games with AI",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
       "video_worthy": 9,
       "monetization": {
         "affiliate_likely": false,
@@ -296,8 +113,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://mopan.ai/blog/how-to-make-real-pixel-art-games-with-ai",
-          "signal": "How to make real pixel art games with AI"
+          "url": "https://www.sid.ai/research/llm-output-vs-human-text",
+          "signal": "AI is writing the equivalent of the public internet every 15 days"
         }
       ],
       "content_ideas": []
@@ -315,7 +132,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 7,
+      "video_worthy": 8,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -342,7 +159,7 @@
       "local_relevance": 0,
       "pillar": "explainer",
       "best_format": "short",
-      "video_worthy": 6,
+      "video_worthy": 7,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -357,7 +174,53 @@
       "content_ideas": []
     },
     {
-      "name": "Updating the alignment and AI R&D risk assessments from our August Ris",
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "cooling",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred",
+        "linkedin_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "practical_earning",
+      "best_format": "long_form",
+      "video_worthy": 6,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=50876719",
+          "signal": "Ask HN: Has anyone written a complex software system with Claude?"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=GE-dmGEKe8g",
+          "signal": "AI Has A Secret Language We Can&#39;t Decipher #AI #claude #openai"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=QazGqxEKauw",
+          "signal": "AI Agents started Business without Humans. Guess the Profits? #aiagents #aibusiness #claude"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=bvSwumLz-vo",
+          "signal": "One Student + Claude AI Just Found a Hidden Dwarf Planet in 5 Hours!"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -377,17 +240,71 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.anthropic.com/news/risk-report-updates",
-          "signal": "Updating the alignment and AI R&D risk assessments from our August Risk Report"
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+          "signal": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors"
         }
       ],
       "content_ideas": []
-    }
-  ],
-  "rising_tools": [
+    },
     {
-      "name": "Wan",
-      "category": "tool_launch",
+      "name": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "explainer",
+      "best_format": "short",
+      "video_worthy": 4,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://github.com/tuct/alpstuga-esphome",
+          "signal": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Show HN: AI Era: an open timeline of artificial intelligence since 170",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 4,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://eraofai.org/",
+          "signal": "Show HN: AI Era: an open timeline of artificial intelligence since 1700"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
+      "category": "use_case",
       "momentum": "rising",
       "platforms": [
         "hackernews"
@@ -398,20 +315,89 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 10,
+      "video_worthy": 3,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.air.security/blog-posts/ai-hulud",
+          "signal": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "AI is about to bestow income inequality we've never seen before",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "practical_earning",
+      "best_format": "long_form",
+      "video_worthy": 3,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
+          "signal": "AI is about to bestow income inequality we've never seen before"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Nano Banana",
+      "category": "tool_launch",
+      "momentum": "cooling",
+      "platforms": [
+        "facebook_inferred",
+        "instagram_inferred",
+        "linkedin_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 3,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
-          "platform": "hackernews",
-          "url": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants",
-          "signal": "Dario Amodei wants to destroy open LLMs through the TRACE Act?"
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Lu8XtPFV2gw",
+          "signal": "I Tested the Craziest Use Cases for Nano Banana 3 (Insane Results!)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+          "signal": "Nano Banana 3: Built for creative work"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ash4fgzWrQw",
+          "signal": "Nano Banana 3 just raised the bar for AI images"
         }
       ],
       "content_ideas": []
-    },
+    }
+  ],
+  "rising_tools": [
     {
       "name": "Chatgpt",
       "category": "tool_launch",
@@ -438,8 +424,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=4wldC25l3-k",
-          "signal": "ChatGPT 6.3 Astra is the GREATEST AI model ever released"
+          "url": "https://www.youtube.com/watch?v=nvCYE1sCtRw",
+          "signal": "Try Not to Laugh Challenge 105 🤣 | ChatGPT Gone wrong 98 | #funny #viral #shorts"
         },
         {
           "platform": "youtube",
@@ -453,13 +439,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
+          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
+          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
-          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
+          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
         }
       ],
       "content_ideas": []
@@ -467,7 +453,7 @@
     {
       "name": "Claude",
       "category": "tool_launch",
-      "momentum": "hot",
+      "momentum": "cooling",
       "platforms": [
         "facebook_inferred",
         "hackernews",
@@ -481,7 +467,7 @@
       "local_relevance": 0,
       "pillar": "practical_earning",
       "best_format": "long_form",
-      "video_worthy": 10,
+      "video_worthy": 6,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
@@ -489,13 +475,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-          "signal": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=dXZrEuPyjiE",
-          "signal": "Turn Your Ideas into 2D Animation Videos for FREE with Claude AI"
+          "url": "https://news.ycombinator.com/item?id=50876719",
+          "signal": "Ask HN: Has anyone written a complex software system with Claude?"
         },
         {
           "platform": "youtube",
@@ -506,11 +487,56 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=QazGqxEKauw",
           "signal": "AI Agents started Business without Humans. Guess the Profits? #aiagents #aibusiness #claude"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=bvSwumLz-vo",
+          "signal": "One Student + Claude AI Just Found a Hidden Dwarf Planet in 5 Hours!"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Nano Banana",
+      "category": "tool_launch",
+      "momentum": "cooling",
+      "platforms": [
+        "facebook_inferred",
+        "instagram_inferred",
+        "linkedin_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 3,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Lu8XtPFV2gw",
+          "signal": "I Tested the Craziest Use Cases for Nano Banana 3 (Insane Results!)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
+          "signal": "Nano Banana 3: Built for creative work"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ash4fgzWrQw",
+          "signal": "Nano Banana 3 just raised the bar for AI images"
         }
       ],
       "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "Wan — strongest signal this cycle"
+  "tool_of_week_candidate": "Chatgpt — strongest signal this cycle"
 }
