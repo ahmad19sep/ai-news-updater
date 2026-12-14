@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-13T21:44:00.591242+00:00",
+  "generated_at": "2026-12-14T14:14:53.150219+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,66 +7,14 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 19,
+      "hackernews": 18,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
     {
-      "name": "Chatgpt",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ufJJu7KBgiU",
-          "signal": "Proving Chatgpt Wrong... | BEst Funny Chatgpt Chats | Try not to laugh"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=nvCYE1sCtRw",
-          "signal": "Try Not to Laugh Challenge 105 🤣 | ChatGPT Gone wrong 98 | #funny #viral #shorts"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
-          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Search smuggling: AI rigs its research to prove its point",
+      "name": "Young viewers are losing interest in AI-made content",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -86,8 +34,87 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
-          "signal": "Search smuggling: AI rigs its research to prove its point"
+          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
+          "signal": "Young viewers are losing interest in AI-made content"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Chatgpt",
+      "category": "tool_launch",
+      "momentum": "hot",
+      "platforms": [
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=nvCYE1sCtRw",
+          "signal": "Try Not to Laugh Challenge 105 🤣 | ChatGPT Gone wrong 98 | #funny #viral #shorts"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=AeNXVo2jxEs",
+          "signal": "ChatGPT found his LOVE 😍 #roblox #rblx #fyp #trending"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=4wldC25l3-k",
+          "signal": "ChatGPT 6.3 Astra is the GREATEST technology ever released"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
+          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
+          "signal": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors"
         }
       ],
       "content_ideas": []
@@ -105,7 +132,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 9,
+      "video_worthy": 10,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -132,7 +159,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 8,
+      "video_worthy": 9,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -147,49 +174,19 @@
       "content_ideas": []
     },
     {
-      "name": "Show HN: No Slop UI",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
-      "video_worthy": 7,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://no-slop-ui.dev/",
-          "signal": "Show HN: No Slop UI"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "Claude",
       "category": "tool_launch",
       "momentum": "cooling",
       "platforms": [
-        "facebook_inferred",
         "hackernews",
-        "instagram_inferred",
-        "linkedin_inferred",
         "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
+      "pillar": "discovery",
+      "best_format": "short",
       "video_worthy": 6,
       "monetization": {
         "affiliate_likely": true,
@@ -208,40 +205,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=QazGqxEKauw",
-          "signal": "AI Agents started Business without Humans. Guess the Profits? #aiagents #aibusiness #claude"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=bvSwumLz-vo",
           "signal": "One Student + Claude AI Just Found a Hidden Dwarf Planet in 5 Hours!"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 6,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-          "signal": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors"
         }
       ],
       "content_ideas": []
@@ -259,7 +224,7 @@
       "local_relevance": 0,
       "pillar": "explainer",
       "best_format": "short",
-      "video_worthy": 4,
+      "video_worthy": 5,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -269,35 +234,6 @@
           "platform": "hackernews",
           "url": "https://github.com/tuct/alpstuga-esphome",
           "signal": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Show HN: AI Era: an open timeline of artificial intelligence since 170",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 4,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://eraofai.org/",
-          "signal": "Show HN: AI Era: an open timeline of artificial intelligence since 1700"
         }
       ],
       "content_ideas": []
@@ -315,7 +251,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 3,
+      "video_worthy": 4,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -330,28 +266,45 @@
       "content_ideas": []
     },
     {
-      "name": "AI is about to bestow income inequality we've never seen before",
-      "category": "use_case",
-      "momentum": "rising",
+      "name": "Gemini",
+      "category": "tool_launch",
+      "momentum": "cooling",
       "platforms": [
-        "hackernews"
+        "facebook_inferred",
+        "instagram_inferred",
+        "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
-      "video_worthy": 3,
+      "local_relevance": 4,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 4,
       "monetization": {
-        "affiliate_likely": false,
+        "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
-          "platform": "hackernews",
-          "url": "https://www.theguardian.com/technology/2026/dec/11/ai-income-inequality-economy",
-          "signal": "AI is about to bestow income inequality we've never seen before"
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
+          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=YdpnBI13u8g",
+          "signal": "I Banned the Letter &quot;E&quot; From ChatGPT and Gemini… 💀"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=o1vFUn3E8Fs",
+          "signal": "How to Make 2D Moral Story Animation Videos with Gemini (FREE) | Hindi Kahaniya Kaise Banaye"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wqFcBsrhjoA",
+          "signal": "Why Gemini is terrifying #ai"
         }
       ],
       "content_ideas": []
@@ -395,6 +348,60 @@
         }
       ],
       "content_ideas": []
+    },
+    {
+      "name": "Kaiser nurses set to strike over AI",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 3,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
+          "signal": "Kaiser nurses set to strike over AI"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "AI has cracked Russia's doomsday radio, the most famous numbers statio",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 3,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://100toolkit.com/blog/uvb-76/",
+          "signal": "AI has cracked Russia's doomsday radio, the most famous numbers station"
+        }
+      ],
+      "content_ideas": []
     }
   ],
   "rising_tools": [
@@ -409,7 +416,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "explainer",
+      "pillar": "discovery",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -419,13 +426,13 @@
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ufJJu7KBgiU",
-          "signal": "Proving Chatgpt Wrong... | BEst Funny Chatgpt Chats | Try not to laugh"
+          "url": "https://www.youtube.com/watch?v=nvCYE1sCtRw",
+          "signal": "Try Not to Laugh Challenge 105 🤣 | ChatGPT Gone wrong 98 | #funny #viral #shorts"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=nvCYE1sCtRw",
-          "signal": "Try Not to Laugh Challenge 105 🤣 | ChatGPT Gone wrong 98 | #funny #viral #shorts"
+          "url": "https://www.youtube.com/watch?v=AeNXVo2jxEs",
+          "signal": "ChatGPT found his LOVE 😍 #roblox #rblx #fyp #trending"
         },
         {
           "platform": "youtube",
@@ -439,13 +446,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
-          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
+          "url": "https://www.youtube.com/watch?v=4wldC25l3-k",
+          "signal": "ChatGPT 6.3 Astra is the GREATEST technology ever released"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
+          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
+          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
         }
       ],
       "content_ideas": []
@@ -455,18 +462,15 @@
       "category": "tool_launch",
       "momentum": "cooling",
       "platforms": [
-        "facebook_inferred",
         "hackernews",
-        "instagram_inferred",
-        "linkedin_inferred",
         "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
+      "pillar": "discovery",
+      "best_format": "short",
       "video_worthy": 6,
       "monetization": {
         "affiliate_likely": true,
@@ -485,13 +489,52 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=QazGqxEKauw",
-          "signal": "AI Agents started Business without Humans. Guess the Profits? #aiagents #aibusiness #claude"
+          "url": "https://www.youtube.com/watch?v=bvSwumLz-vo",
+          "signal": "One Student + Claude AI Just Found a Hidden Dwarf Planet in 5 Hours!"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Gemini",
+      "category": "tool_launch",
+      "momentum": "cooling",
+      "platforms": [
+        "facebook_inferred",
+        "instagram_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 4,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 4,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
+          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=bvSwumLz-vo",
-          "signal": "One Student + Claude AI Just Found a Hidden Dwarf Planet in 5 Hours!"
+          "url": "https://www.youtube.com/watch?v=YdpnBI13u8g",
+          "signal": "I Banned the Letter &quot;E&quot; From ChatGPT and Gemini… 💀"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=o1vFUn3E8Fs",
+          "signal": "How to Make 2D Moral Story Animation Videos with Gemini (FREE) | Hindi Kahaniya Kaise Banaye"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wqFcBsrhjoA",
+          "signal": "Why Gemini is terrifying #ai"
         }
       ],
       "content_ideas": []
@@ -538,5 +581,5 @@
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "Chatgpt — strongest signal this cycle"
+  "tool_of_week_candidate": "Young viewers are losing interest in AI-made content — strongest signal this cycle"
 }
