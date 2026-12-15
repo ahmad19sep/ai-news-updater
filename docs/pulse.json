@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T14:14:53.150219+00:00",
+  "generated_at": "2026-12-15T13:59:03.434324+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 18,
+      "hackernews": 28,
       "youtube": 106
     },
     "llm_provider": null
@@ -41,6 +41,33 @@
       "content_ideas": []
     },
     {
+      "name": "Ask HN: How do you deal with AI anxiety?",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "explainer",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=50890747",
+          "signal": "Ask HN: How do you deal with AI anxiety?"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Chatgpt",
       "category": "tool_launch",
       "momentum": "hot",
@@ -51,7 +78,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
+      "pillar": "explainer",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -61,13 +88,23 @@
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=nvCYE1sCtRw",
-          "signal": "Try Not to Laugh Challenge 105 🤣 | ChatGPT Gone wrong 98 | #funny #viral #shorts"
+          "url": "https://www.youtube.com/watch?v=AeNXVo2jxEs",
+          "signal": "ChatGPT found his LOVE 😍 #roblox #rblx #fyp #trending"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=AeNXVo2jxEs",
-          "signal": "ChatGPT found his LOVE 😍 #roblox #rblx #fyp #trending"
+          "url": "https://www.youtube.com/watch?v=HchyMFXqvus",
+          "signal": "ChatGPT just dropped a nuke.."
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+          "signal": "Meet Skydive in ChatGPT"
         },
         {
           "platform": "youtube",
@@ -76,45 +113,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=4wldC25l3-k",
-          "signal": "ChatGPT 6.3 Astra is the GREATEST technology ever released"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
-          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://mlq.ai/news/ai-agent-cracks-hdcp-2x-hdmi-encryption-using-private-keys-from-303-monitor-models/",
-          "signal": "AI agent cracks HDMI's HDCP 2.x encryption with keys from 303 monitors"
+          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
         }
       ],
       "content_ideas": []
@@ -147,7 +147,34 @@
       "content_ideas": []
     },
     {
-      "name": "OpenAI reportedly sees major revenue slowdown",
+      "name": "Wait till AI turns its attention to papers in the humanities and socia",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://twitter.com/paulg/status/2132515722815316160",
+          "signal": "Wait till AI turns its attention to papers in the humanities and social sciences"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Algorithmic wage experiments destabilize nursing",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -167,8 +194,40 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.wsj.com/tech/ai/openai-financials-show-just-how-much-it-has-riding-on-new-model-launches-e6b6ac98",
-          "signal": "OpenAI reportedly sees major revenue slowdown"
+          "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
+          "signal": "Algorithmic wage experiments destabilize nursing"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Deepseek",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 9,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "signal": "DeepSeek v4.1 Flash 1214 after an hour of use"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "signal": "DeepSeek-v4.1-Flash-1214 weights are out"
         }
       ],
       "content_ideas": []
@@ -185,9 +244,9 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
+      "pillar": "explainer",
       "best_format": "short",
-      "video_worthy": 6,
+      "video_worthy": 7,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
@@ -207,12 +266,44 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=bvSwumLz-vo",
           "signal": "One Student + Claude AI Just Found a Hidden Dwarf Planet in 5 Hours!"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=xYR6AItHfFI",
+          "signal": "How to Make Viral 3D Roblox Shorts Using Claude (Free Skill)"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I",
+      "name": "Show HN: Grad – open-source post-training stack for developers",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "explainer",
+      "best_format": "short",
+      "video_worthy": 6,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://github.com/gradiated/grad",
+          "signal": "Show HN: Grad – open-source post-training stack for developers"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "How AI is impacting Math 55 at Harvard",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -232,8 +323,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://github.com/tuct/alpstuga-esphome",
-          "signal": "Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus"
+          "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
+          "signal": "How AI is impacting Math 55 at Harvard"
         }
       ],
       "content_ideas": []
@@ -251,7 +342,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 4,
+      "video_worthy": 5,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -293,8 +384,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=YdpnBI13u8g",
-          "signal": "I Banned the Letter &quot;E&quot; From ChatGPT and Gemini… 💀"
+          "url": "https://www.youtube.com/watch?v=C666gwM9kN4",
+          "signal": "I Pretended to Be ChatGPT and Gemini LOST IT 💀😂"
         },
         {
           "platform": "youtube",
@@ -303,108 +394,46 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=wqFcBsrhjoA",
-          "signal": "Why Gemini is terrifying #ai"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Nano Banana",
-      "category": "tool_launch",
-      "momentum": "cooling",
-      "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
-        "linkedin_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 3,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Lu8XtPFV2gw",
-          "signal": "I Tested the Craziest Use Cases for Nano Banana 3 (Insane Results!)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
-          "signal": "Nano Banana 3: Built for creative work"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ash4fgzWrQw",
-          "signal": "Nano Banana 3 just raised the bar for AI images"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Kaiser nurses set to strike over AI",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 3,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://fox40.com/news/california-connection/kaiser-permanente-nurses-strike-ai/",
-          "signal": "Kaiser nurses set to strike over AI"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "AI has cracked Russia's doomsday radio, the most famous numbers statio",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 3,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://100toolkit.com/blog/uvb-76/",
-          "signal": "AI has cracked Russia's doomsday radio, the most famous numbers station"
+          "url": "https://www.youtube.com/watch?v=x_dgVb9g-xg",
+          "signal": "Biggest AI Tools You NEED to Know! 🤯🔥 #AITools #FreeAI #Shorts #Ai#chatgpt #gemini #growth"
         }
       ],
       "content_ideas": []
     }
   ],
   "rising_tools": [
+    {
+      "name": "Deepseek",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 9,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "signal": "DeepSeek v4.1 Flash 1214 after an hour of use"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "signal": "DeepSeek-v4.1-Flash-1214 weights are out"
+        }
+      ],
+      "content_ideas": []
+    },
     {
       "name": "Chatgpt",
       "category": "tool_launch",
@@ -416,7 +445,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
+      "pillar": "explainer",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -426,13 +455,23 @@
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=nvCYE1sCtRw",
-          "signal": "Try Not to Laugh Challenge 105 🤣 | ChatGPT Gone wrong 98 | #funny #viral #shorts"
+          "url": "https://www.youtube.com/watch?v=AeNXVo2jxEs",
+          "signal": "ChatGPT found his LOVE 😍 #roblox #rblx #fyp #trending"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=AeNXVo2jxEs",
-          "signal": "ChatGPT found his LOVE 😍 #roblox #rblx #fyp #trending"
+          "url": "https://www.youtube.com/watch?v=HchyMFXqvus",
+          "signal": "ChatGPT just dropped a nuke.."
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+          "signal": "Meet Skydive in ChatGPT"
         },
         {
           "platform": "youtube",
@@ -441,18 +480,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=4wldC25l3-k",
-          "signal": "ChatGPT 6.3 Astra is the GREATEST technology ever released"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=cRMrJmW7IuU",
-          "signal": "ChatGPT’s New Update Changes EVERYTHING! Turn on These Settings Now"
+          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
         }
       ],
       "content_ideas": []
@@ -469,9 +498,9 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
+      "pillar": "explainer",
       "best_format": "short",
-      "video_worthy": 6,
+      "video_worthy": 7,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
@@ -491,6 +520,11 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=bvSwumLz-vo",
           "signal": "One Student + Claude AI Just Found a Hidden Dwarf Planet in 5 Hours!"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=xYR6AItHfFI",
+          "signal": "How to Make Viral 3D Roblox Shorts Using Claude (Free Skill)"
         }
       ],
       "content_ideas": []
@@ -523,8 +557,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=YdpnBI13u8g",
-          "signal": "I Banned the Letter &quot;E&quot; From ChatGPT and Gemini… 💀"
+          "url": "https://www.youtube.com/watch?v=C666gwM9kN4",
+          "signal": "I Pretended to Be ChatGPT and Gemini LOST IT 💀😂"
         },
         {
           "platform": "youtube",
@@ -533,48 +567,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=wqFcBsrhjoA",
-          "signal": "Why Gemini is terrifying #ai"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Nano Banana",
-      "category": "tool_launch",
-      "momentum": "cooling",
-      "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
-        "linkedin_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 3,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Lu8XtPFV2gw",
-          "signal": "I Tested the Craziest Use Cases for Nano Banana 3 (Insane Results!)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Np09kWcQXzU",
-          "signal": "Nano Banana 3: Built for creative work"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ash4fgzWrQw",
-          "signal": "Nano Banana 3 just raised the bar for AI images"
+          "url": "https://www.youtube.com/watch?v=x_dgVb9g-xg",
+          "signal": "Biggest AI Tools You NEED to Know! 🤯🔥 #AITools #FreeAI #Shorts #Ai#chatgpt #gemini #growth"
         }
       ],
       "content_ideas": []
