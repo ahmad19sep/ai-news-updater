@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T08:37:29.258018+00:00",
+  "generated_at": "2026-12-16T21:07:31.709787+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,41 +7,69 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 33,
+      "hackernews": 28,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
     {
-      "name": "Ask HN: How do you deal with AI anxiety?",
-      "category": "use_case",
+      "name": "Gemini",
+      "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
-        "hackernews"
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred",
+        "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
+      "local_relevance": 4,
+      "pillar": "discovery",
+      "best_format": "reel",
       "video_worthy": 10,
       "monetization": {
-        "affiliate_likely": false,
+        "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50890747",
-          "signal": "Ask HN: How do you deal with AI anxiety?"
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "signal": "Gemini Titanium"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "signal": "Gemini Decision 2"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "signal": "Gemini Live 1 and Gemini Live Duplex 1"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=x_dgVb9g-xg",
+          "signal": "Biggest AI Tools You NEED to Know! 🤯🔥 #AITools #FreeAI #Shorts #Ai#chatgpt #gemini #growth"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=o1vFUn3E8Fs",
+          "signal": "How to Make 2D Moral Story Animation Videos with Gemini (FREE) | Hindi Kahaniya Kaise Banaye"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
+          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "OpenPilot 1.0",
+      "name": "openpilot 1.0",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -62,7 +90,34 @@
         {
           "platform": "hackernews",
           "url": "https://blog.comma.ai/openpilot1.0/",
-          "signal": "OpenPilot 1.0"
+          "signal": "openpilot 1.0"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Ask HN: How do I stop getting dumber",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "explainer",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=50906074",
+          "signal": "Ask HN: How do I stop getting dumber"
         }
       ],
       "content_ideas": []
@@ -98,56 +153,29 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
-          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
-          "signal": "Meet Skydive in ChatGPT"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LWGo6K3vrM0",
-          "signal": "ChatGPT Skydive Is Truly Insane (How I’m Using It)"
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
         },
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
           "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Ask HN: How do I stop getting dumber",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
+        },
         {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50906074",
-          "signal": "Ask HN: How do I stop getting dumber"
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Wait till AI turns its attention to papers in the humanities and socia",
+      "name": "10 years after \"stop training radiologists\", AI fails 81-93% of full C",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -167,58 +195,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://twitter.com/paulg/status/2132515722815316160",
-          "signal": "Wait till AI turns its attention to papers in the humanities and social sciences"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Gemini",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 4,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-          "signal": "Gemini Decision 2"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
-          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=o1vFUn3E8Fs",
-          "signal": "How to Make 2D Moral Story Animation Videos with Gemini (FREE) | Hindi Kahaniya Kaise Banaye"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=x_dgVb9g-xg",
-          "signal": "Biggest AI Tools You NEED to Know! 🤯🔥 #AITools #FreeAI #Shorts #Ai#chatgpt #gemini #growth"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=wqFcBsrhjoA",
-          "signal": "Why Gemini is terrifying #ai"
+          "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+          "signal": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports"
         }
       ],
       "content_ideas": []
@@ -252,7 +230,7 @@
       "content_ideas": []
     },
     {
-      "name": "Algorithmic wage experiments destabilize nursing",
+      "name": "AI attack tools are making margin calls on tech debt",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -272,16 +250,16 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://ainowinstitute.org/publications/research/same-gig-different-pay",
-          "signal": "Algorithmic wage experiments destabilize nursing"
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+          "signal": "AI attack tools are making margin calls on tech debt"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Deepseek",
-      "category": "tool_launch",
-      "momentum": "hot",
+      "name": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
+      "category": "use_case",
+      "momentum": "rising",
       "platforms": [
         "hackernews"
       ],
@@ -291,21 +269,43 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 9,
+      "video_worthy": 10,
       "monetization": {
-        "affiliate_likely": true,
+        "affiliate_likely": false,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-          "signal": "DeepSeek v4.1 Flash 1214 after an hour of use"
-        },
+          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+          "signal": "Google to pay $1B, let schools opt out of AI mode in FTC settlement"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Allstate has been attacked almost continuously by AI tools",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
         {
           "platform": "hackernews",
-          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-          "signal": "DeepSeek-v4.1-Flash-1214 weights are out"
+          "url": "https://www.allstate.com/serviceupdate",
+          "signal": "Allstate has been attacked almost continuously by AI tools"
         }
       ],
       "content_ideas": []
@@ -338,7 +338,34 @@
       "content_ideas": []
     },
     {
-      "name": "AI attack tools are making margin calls on tech debt",
+      "name": "$799-a-month water heater uses two RTX 4090s to heat your shower and r",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "explainer",
+      "best_format": "short",
+      "video_worthy": 8,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+          "signal": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "AI undermines decades of research on effective problem solving",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -358,35 +385,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-          "signal": "AI attack tools are making margin calls on tech debt"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Show HN: Grad – open-source post-training stack for developers",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
-      "video_worthy": 6,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://github.com/gradiated/grad",
-          "signal": "Show HN: Grad – open-source post-training stack for developers"
+          "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
+          "signal": "AI undermines decades of research on effective problem solving"
         }
       ],
       "content_ideas": []
@@ -417,18 +417,18 @@
       "sources": [
         {
           "platform": "hackernews",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
+          "signal": "Gemini Titanium"
+        },
+        {
+          "platform": "hackernews",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
           "signal": "Gemini Decision 2"
         },
         {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
-          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=o1vFUn3E8Fs",
-          "signal": "How to Make 2D Moral Story Animation Videos with Gemini (FREE) | Hindi Kahaniya Kaise Banaye"
+          "platform": "hackernews",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+          "signal": "Gemini Live 1 and Gemini Live Duplex 1"
         },
         {
           "platform": "youtube",
@@ -437,8 +437,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=wqFcBsrhjoA",
-          "signal": "Why Gemini is terrifying #ai"
+          "url": "https://www.youtube.com/watch?v=o1vFUn3E8Fs",
+          "signal": "How to Make 2D Moral Story Animation Videos with Gemini (FREE) | Hindi Kahaniya Kaise Banaye"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
+          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
         }
       ],
       "content_ideas": []
@@ -474,60 +479,28 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
-          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
-          "signal": "Meet Skydive in ChatGPT"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LWGo6K3vrM0",
-          "signal": "ChatGPT Skydive Is Truly Insane (How I’m Using It)"
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
         },
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
           "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Deepseek",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 9,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-          "signal": "DeepSeek v4.1 Flash 1214 after an hour of use"
         },
         {
-          "platform": "hackernews",
-          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-          "signal": "DeepSeek-v4.1-Flash-1214 weights are out"
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
         }
       ],
       "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "Ask HN: How do you deal with AI anxiety? — strongest signal this cycle"
+  "tool_of_week_candidate": "Gemini — strongest signal this cycle"
 }
