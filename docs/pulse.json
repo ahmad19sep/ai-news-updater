@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T13:59:03.434324+00:00",
+  "generated_at": "2026-12-16T08:37:29.258018+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,39 +7,12 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 28,
+      "hackernews": 33,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
-    {
-      "name": "Young viewers are losing interest in AI-made content",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/",
-          "signal": "Young viewers are losing interest in AI-made content"
-        }
-      ],
-      "content_ideas": []
-    },
     {
       "name": "Ask HN: How do you deal with AI anxiety?",
       "category": "use_case",
@@ -63,6 +36,33 @@
           "platform": "hackernews",
           "url": "https://news.ycombinator.com/item?id=50890747",
           "signal": "Ask HN: How do you deal with AI anxiety?"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "OpenPilot 1.0",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://blog.comma.ai/openpilot1.0/",
+          "signal": "OpenPilot 1.0"
         }
       ],
       "content_ideas": []
@@ -108,19 +108,19 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+          "url": "https://www.youtube.com/watch?v=LWGo6K3vrM0",
+          "signal": "ChatGPT Skydive Is Truly Insane (How I’m Using It)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "AI is writing the equivalent of the public internet every 15 days",
+      "name": "Ask HN: How do I stop getting dumber",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -130,7 +130,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
+      "pillar": "explainer",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -140,8 +140,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.sid.ai/research/llm-output-vs-human-text",
-          "signal": "AI is writing the equivalent of the public internet every 15 days"
+          "url": "https://news.ycombinator.com/item?id=50906074",
+          "signal": "Ask HN: How do I stop getting dumber"
         }
       ],
       "content_ideas": []
@@ -174,6 +174,84 @@
       "content_ideas": []
     },
     {
+      "name": "Gemini",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 4,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "signal": "Gemini Decision 2"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
+          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=o1vFUn3E8Fs",
+          "signal": "How to Make 2D Moral Story Animation Videos with Gemini (FREE) | Hindi Kahaniya Kaise Banaye"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=x_dgVb9g-xg",
+          "signal": "Biggest AI Tools You NEED to Know! 🤯🔥 #AITools #FreeAI #Shorts #Ai#chatgpt #gemini #growth"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wqFcBsrhjoA",
+          "signal": "Why Gemini is terrifying #ai"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "AI was cheap until we couldn't work without it",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "linkedin_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
+          "signal": "AI was cheap until we couldn't work without it"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Algorithmic wage experiments destabilize nursing",
       "category": "use_case",
       "momentum": "rising",
@@ -186,7 +264,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 9,
+      "video_worthy": 10,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -203,7 +281,7 @@
     {
       "name": "Deepseek",
       "category": "tool_launch",
-      "momentum": "rising",
+      "momentum": "hot",
       "platforms": [
         "hackernews"
       ],
@@ -233,44 +311,55 @@
       "content_ideas": []
     },
     {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "cooling",
+      "name": "Ask HN: Is Hacker News getting slower?",
+      "category": "use_case",
+      "momentum": "rising",
       "platforms": [
-        "hackernews",
-        "youtube"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "explainer",
+      "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 7,
+      "video_worthy": 9,
       "monetization": {
-        "affiliate_likely": true,
+        "affiliate_likely": false,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50876719",
-          "signal": "Ask HN: Has anyone written a complex software system with Claude?"
-        },
+          "url": "https://news.ycombinator.com/item?id=50910683",
+          "signal": "Ask HN: Is Hacker News getting slower?"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "AI attack tools are making margin calls on tech debt",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 7,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
         {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=GE-dmGEKe8g",
-          "signal": "AI Has A Secret Language We Can&#39;t Decipher #AI #claude #openai"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=bvSwumLz-vo",
-          "signal": "One Student + Claude AI Just Found a Hidden Dwarf Planet in 5 Hours!"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=xYR6AItHfFI",
-          "signal": "How to Make Viral 3D Roblox Shorts Using Claude (Free Skill)"
+          "platform": "hackernews",
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+          "signal": "AI attack tools are making margin calls on tech debt"
         }
       ],
       "content_ideas": []
@@ -301,67 +390,16 @@
         }
       ],
       "content_ideas": []
-    },
-    {
-      "name": "How AI is impacting Math 55 at Harvard",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
-      "video_worthy": 5,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.wsj.com/tech/ai/harvard-math-class-ai-future-34aa87fa",
-          "signal": "How AI is impacting Math 55 at Harvard"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 5,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.air.security/blog-posts/ai-hulud",
-          "signal": "AI Hulud: A Live Malicious Campaign Targeting AI Agents Is Spreading"
-        }
-      ],
-      "content_ideas": []
-    },
+    }
+  ],
+  "rising_tools": [
     {
       "name": "Gemini",
       "category": "tool_launch",
-      "momentum": "cooling",
+      "momentum": "rising",
       "platforms": [
         "facebook_inferred",
+        "hackernews",
         "instagram_inferred",
         "youtube"
       ],
@@ -371,21 +409,21 @@
       "local_relevance": 4,
       "pillar": "discovery",
       "best_format": "reel",
-      "video_worthy": 4,
+      "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
-          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
+          "platform": "hackernews",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
+          "signal": "Gemini Decision 2"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=C666gwM9kN4",
-          "signal": "I Pretended to Be ChatGPT and Gemini LOST IT 💀😂"
+          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
+          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
         },
         {
           "platform": "youtube",
@@ -396,40 +434,11 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=x_dgVb9g-xg",
           "signal": "Biggest AI Tools You NEED to Know! 🤯🔥 #AITools #FreeAI #Shorts #Ai#chatgpt #gemini #growth"
-        }
-      ],
-      "content_ideas": []
-    }
-  ],
-  "rising_tools": [
-    {
-      "name": "Deepseek",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 9,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
-          "signal": "DeepSeek v4.1 Flash 1214 after an hour of use"
         },
         {
-          "platform": "hackernews",
-          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
-          "signal": "DeepSeek-v4.1-Flash-1214 weights are out"
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=wqFcBsrhjoA",
+          "signal": "Why Gemini is terrifying #ai"
         }
       ],
       "content_ideas": []
@@ -475,32 +484,31 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+          "url": "https://www.youtube.com/watch?v=LWGo6K3vrM0",
+          "signal": "ChatGPT Skydive Is Truly Insane (How I’m Using It)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Claude",
+      "name": "Deepseek",
       "category": "tool_launch",
-      "momentum": "cooling",
+      "momentum": "hot",
       "platforms": [
-        "hackernews",
-        "youtube"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "explainer",
+      "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 7,
+      "video_worthy": 9,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
@@ -508,72 +516,18 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50876719",
-          "signal": "Ask HN: Has anyone written a complex software system with Claude?"
+          "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+          "signal": "DeepSeek v4.1 Flash 1214 after an hour of use"
         },
         {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=GE-dmGEKe8g",
-          "signal": "AI Has A Secret Language We Can&#39;t Decipher #AI #claude #openai"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=bvSwumLz-vo",
-          "signal": "One Student + Claude AI Just Found a Hidden Dwarf Planet in 5 Hours!"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=xYR6AItHfFI",
-          "signal": "How to Make Viral 3D Roblox Shorts Using Claude (Free Skill)"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Gemini",
-      "category": "tool_launch",
-      "momentum": "cooling",
-      "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 4,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 4,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
-          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=C666gwM9kN4",
-          "signal": "I Pretended to Be ChatGPT and Gemini LOST IT 💀😂"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=o1vFUn3E8Fs",
-          "signal": "How to Make 2D Moral Story Animation Videos with Gemini (FREE) | Hindi Kahaniya Kaise Banaye"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=x_dgVb9g-xg",
-          "signal": "Biggest AI Tools You NEED to Know! 🤯🔥 #AITools #FreeAI #Shorts #Ai#chatgpt #gemini #growth"
+          "platform": "hackernews",
+          "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+          "signal": "DeepSeek-v4.1-Flash-1214 weights are out"
         }
       ],
       "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "Young viewers are losing interest in AI-made content — strongest signal this cycle"
+  "tool_of_week_candidate": "Ask HN: How do you deal with AI anxiety? — strongest signal this cycle"
 }
