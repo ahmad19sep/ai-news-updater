@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T13:12:23.285431+00:00",
+  "generated_at": "2026-12-17T22:08:54.340632+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 31,
+      "hackernews": 29,
       "youtube": 106
     },
     "llm_provider": null
@@ -45,7 +45,9 @@
       "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
+        "facebook_inferred",
         "hackernews",
+        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
@@ -53,7 +55,7 @@
       "linkedin_angle": "",
       "local_relevance": 4,
       "pillar": "discovery",
-      "best_format": "short",
+      "best_format": "reel",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -64,11 +66,6 @@
           "platform": "hackernews",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
           "signal": "Gemini Titanium"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-          "signal": "Gemini Decision 2"
         },
         {
           "platform": "hackernews",
@@ -84,12 +81,54 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
           "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
+          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "openpilot 1.0",
+      "name": "Mistral",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "signal": "Mistral 5 Nano and Flash"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+          "signal": "Mistral 5 Flash and Nano"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://docs.mistral.ai/models/mistral-5-flash",
+          "signal": "Mistral 5 Flash"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Goodbye Electron: Native desktop and web on Rune",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -109,35 +148,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://blog.comma.ai/openpilot1.0/",
-          "signal": "openpilot 1.0"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Ask HN: How do I stop getting dumber",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50906074",
-          "signal": "Ask HN: How do I stop getting dumber"
+          "url": "https://opencode.ai/changelog/v2.6.0",
+          "signal": "Goodbye Electron: Native desktop and web on Rune"
         }
       ],
       "content_ideas": []
@@ -173,6 +185,11 @@
         },
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
           "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
         },
@@ -183,19 +200,14 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HchyMFXqvus",
-          "signal": "ChatGPT just dropped a nuke.."
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "10 years after \"stop training radiologists\", AI fails 81-93% of full C",
+      "name": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, loca",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -215,8 +227,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-          "signal": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports"
+          "url": "https://news.ycombinator.com/item?id=50933107",
+          "signal": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models"
         }
       ],
       "content_ideas": []
@@ -249,7 +261,7 @@
       "content_ideas": []
     },
     {
-      "name": "AI was cheap until we couldn't work without it",
+      "name": "Are radiologists out of a job? I tested 8 AI models to find out",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -260,8 +272,8 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
+      "pillar": "practical_earning",
+      "best_format": "long_form",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": false,
@@ -270,8 +282,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-          "signal": "AI was cheap until we couldn't work without it"
+          "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+          "signal": "Are radiologists out of a job? I tested 8 AI models to find out"
         }
       ],
       "content_ideas": []
@@ -304,33 +316,6 @@
       "content_ideas": []
     },
     {
-      "name": "AI attack tools are making margin calls on tech debt",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-          "signal": "AI attack tools are making margin calls on tech debt"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "AI undermines decades of research on effective problem solving",
       "category": "use_case",
       "momentum": "rising",
@@ -353,6 +338,33 @@
           "platform": "hackernews",
           "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
           "signal": "AI undermines decades of research on effective problem solving"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "AI attack tools are making margin calls on tech debt",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+          "signal": "AI attack tools are making margin calls on tech debt"
         }
       ],
       "content_ideas": []
@@ -391,7 +403,9 @@
       "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
+        "facebook_inferred",
         "hackernews",
+        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
@@ -399,7 +413,7 @@
       "linkedin_angle": "",
       "local_relevance": 4,
       "pillar": "discovery",
-      "best_format": "short",
+      "best_format": "reel",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -410,11 +424,6 @@
           "platform": "hackernews",
           "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/",
           "signal": "Gemini Titanium"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-          "signal": "Gemini Decision 2"
         },
         {
           "platform": "hackernews",
@@ -430,6 +439,48 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
           "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
+          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Mistral",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "signal": "Mistral 5 Nano and Flash"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+          "signal": "Mistral 5 Flash and Nano"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://docs.mistral.ai/models/mistral-5-flash",
+          "signal": "Mistral 5 Flash"
         }
       ],
       "content_ideas": []
@@ -465,6 +516,11 @@
         },
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
           "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
         },
@@ -475,13 +531,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HchyMFXqvus",
-          "signal": "ChatGPT just dropped a nuke.."
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
         }
       ],
       "content_ideas": []
