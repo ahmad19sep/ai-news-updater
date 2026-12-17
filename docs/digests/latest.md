@@ -1,4 +1,4 @@
-# 🗞️ AI THIS WEEK — 09 Dec 2026 to 16 Dec 2026
+# 🗞️ AI THIS WEEK — 10 Dec 2026 to 17 Dec 2026
 
 ## 🔥 Biggest Story of the Week
 **California Gov. Newsom, in his final days, orders fast-track of AI guardrails, emergency shutdown protocols**
@@ -35,16 +35,16 @@ All coverage: https://www.islandpacket.com/news/nation-world/national/article318
    https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmdqcEdjZDFydE01aW9JeElDNFdtVnBtbldOc3huaEN2cWpnZHdjQWpoUUkwZjZxTjUtdWN1aGpMTFh6eExwUG5YQWMtMmFiYXVRZ3A4OXFQRjdpVEIyLU9GMVlNM1lYc00zeThlcXpWcjVoUXRhUzY1a0pUckZ3Z2VyZ2xHS0VhWjJ2M1dBR1IyQzV0UHVNQVhLR3NoWlc2WThDZkRYak8wYnBIQmY3OGVkLVk?oc=5
 5. **Young viewers are losing interest in AI-made content** — Hacker News AI — Score 58.2
    https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/
-6. **Ask HN: How do you deal with AI anxiety?** — Hacker News AI — Score 53.1
+6. **Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp - Reuters** — AI Agents — Score 55
+   https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTk2U21zNTJ3MU9odTI4ZXBJVW1UTXlxU3NOZjJ1Z0cxZHZyVzVoOHRYNGRiVDZvNkNFblFlUHVHZERtQmozLXB5ZUZhQlVCQm5qR0lMMDM0TDRvb1d0ck0zZzd5QXRsZjJRUWdUZElHUXdtQWFSZ0xmdmkzZTlCQmdBeFJaUDYyZFR4SHVDTkU0X2p0VEt5RmFPaVBlSU84ajVlc1JnS3NjaXNpWnZabGlHbjBwbFNQYUVndnNYTWttQzB3?oc=5
+7. **Ask HN: How do you deal with AI anxiety?** — Hacker News AI — Score 53.1
    https://news.ycombinator.com/item?id=50890747
-7. **Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’ - The Guardian** — Dario Amodei News — Score 53
+8. **Time magazine names Anthropic CEO Dario Amodei ‘Person of the Year’ - The Guardian** — Dario Amodei News — Score 53
    https://news.google.com/rss/articles/CBMingFBVV95cUxQQTlqbFFQay1VSVY4eWtuY1NNdlZNVkFnV2o2YXpjR2Z2cldXeXFMOWM0RENUbnlXSW55ekZsOXNGX3phOXZWY0ZGZlEydzlPeGNiTkpZM1B2MDNSVk45V3JDajhqR1lYRzZPTnlwRWdWcDZLOWRyanQ5QTRRVTFGSkNzV0FvQXlLR0ZfSEdMMVFKTFBLNFVIZ043QmhFZw?oc=5
-8. **GPT-6.3 Astra** — Hacker News AI — Score 53.0
+9. **GPT-6.3 Astra** — Hacker News AI — Score 53.0
    https://openai.com/index/introducing-gpt-6-3-astra/
-9. **Microsoft’s AI Copilot Passes 80 Million Active Weekly Users - Bloomberg** — Microsoft AI — Score 53
+10. **Microsoft’s AI Copilot Passes 80 Million Active Weekly Users - Bloomberg** — Microsoft AI — Score 53
    https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3RSbl9FRThlMGNvcnNmTUd5YnVuckpNU055SlFYQXRGMi1iWHBRYW11S2hOejgzc2xMMVVOWElPZzRNdUtTeDI2UzMxRzhvajNoamdQY2JHd0FuOE15YlRVZXFGbGo0SGxaZXVScm01aW9xTVlob19kNzZORWlyOW1Vc3NuTHNjSHlCWFNZOGJFQ3o2YXJXVzhUdWVrV0VRS2JGaE90X0ZMUTUwSUxMMw?oc=5
-10. **Lakshadweep students to get Kerala's AI-enabled entrance coaching programme** — thehawk_in — Score 51
-   https://www.thehawk.in/news/education-and-literature/lakshadweep-students-to-get-keralas-ai-enabled-entrance-coaching-programme
 
 ## 🧪 AI in Science Highlights
 - **AI doctor? Startups shelling out thousands to have doctors ‘cloned’ - NewsNation** — https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkI0bV9fQ1lsQ21YYU53emp0WUFBemY5cG9DT01sNV9EalVORGNWUDV4SWFSQXl3dkpxdVVLTjNORFBJTHloR3pkc2NaWWt2d21aY3JvVWI4Y2lnbWNSY1oxQ3E0TDB3MjFxR0JpSXFEcmNfVmJRUTZoY1g2eGRlVENIVzlVMHpOQ29mU1ZUd3FEOGPSAZgBQVVfeXFMTXBhZWVlTTdXd1dHUHNMaU04anBWUmhmaDAxN0hjWkYtUnYxWllPdVlfYVVvd1oyRGhCdklac3k3NTVfbFI3RDM3LTZWNTU3MXVsV2lVT182WGs2OWQ4d0RUd0dPWmF5WUVaTTBCUlhIdWpiVmI1Tlo0X3BlaVBHdS0zdEJpejBST2V2UFFJOGdlUlhLRjlQRGE?oc=5
@@ -54,7 +54,7 @@ All coverage: https://www.islandpacket.com/news/nation-world/national/article318
 - **‘Alien genius’: OpenAI’s latest maths claims stun researchers** — https://www.nature.com/articles/d41586-026-04079-8
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2259
+- Total stories tracked: 2348
 - Most active topic: agent
 - Busiest category: Research Papers
 
