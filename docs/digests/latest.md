@@ -7,22 +7,22 @@ Best source link: https://www.islandpacket.com/news/nation-world/national/articl
 All coverage: https://www.islandpacket.com/news/nation-world/national/article318515932.html · https://www.myrtlebeachonline.com/news/nation-world/national/article318515932.html · https://www.kansas.com/news/nation-world/national/article318515932.html · https://www.star-telegram.com/news/nation-world/national/article318515932.html · https://www.kansascity.com/news/nation-world/national/article318515932.html · https://www.idahostatesman.com/news/nation-world/national/article318515932.html · https://www.theolympian.com/news/nation-world/national/article318515932.html · https://www.thenewstribune.com/news/nation-world/national/article318515932.html · https://www.centredaily.com/news/nation-world/national/article318515932.html
 
 ## 🤯 Most Interesting / Real-World AI Uses
-1. **AI doctor? Startups shelling out thousands to have doctors ‘cloned’ - NewsNation** — science angle
+1. **AI is changing life on college campuses, adding to concerns about student mental health - Phys.org** — science angle
+   https://news.google.com/rss/articles/CBMidEFVX3lxTFBvM0swZFlFMHJjcTljRnV4UU9GRWdBWVNTTkNvWm80TGlCajYzQTFYdXBBWnRuVjhKS3BXMzVtbkV3bEJzbVRBZk9zNzRDck4wQU40NmE3YmNjVmpkN0xDdFB4eE5WN0h4NlNXRWZiU2VQblEt?oc=5
+2. **AI doctor? Startups shelling out thousands to have doctors ‘cloned’ - NewsNation** — science angle
    https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkI0bV9fQ1lsQ21YYU53emp0WUFBemY5cG9DT01sNV9EalVORGNWUDV4SWFSQXl3dkpxdVVLTjNORFBJTHloR3pkc2NaWWt2d21aY3JvVWI4Y2lnbWNSY1oxQ3E0TDB3MjFxR0JpSXFEcmNfVmJRUTZoY1g2eGRlVENIVzlVMHpOQ29mU1ZUd3FEOGPSAZgBQVVfeXFMTXBhZWVlTTdXd1dHUHNMaU04anBWUmhmaDAxN0hjWkYtUnYxWllPdVlfYVVvd1oyRGhCdklac3k3NTVfbFI3RDM3LTZWNTU3MXVsV2lVT182WGs2OWQ4d0RUd0dPWmF5WUVaTTBCUlhIdWpiVmI1Tlo0X3BlaVBHdS0zdEJpejBST2V2UFFJOGdlUlhLRjlQRGE?oc=5
-2. **Can AI models think creatively? Scientists fed them fake universes to find out** — 77 upvotes on Reddit/HN
+3. **Can AI models think creatively? Scientists fed them fake universes to find out** — 77 upvotes on Reddit/HN
    https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/
-3. **Scientists give robots glowing skin that lights up with every move** — science angle
+4. **Scientists give robots glowing skin that lights up with every move** — science angle
    https://www.sciencedaily.com/releases/2026/12/261211205618.htm
-4. **AI researchers’ big fear: being responsible for a technology they do not control** — science angle
+5. **AI researchers’ big fear: being responsible for a technology they do not control** — science angle
    https://www.nature.com/articles/d41586-026-04063-2
-5. **Opinion | AI Will Help Your Doctor Sort His Faxes - WSJ** — science angle
+6. **Opinion | AI Will Help Your Doctor Sort His Faxes - WSJ** — science angle
    https://news.google.com/rss/articles/CBMiggFBVV95cUxPVUhmZ2ZPVGlFcV9NZlVCMGhlZjlkWVNwTkdoenFzODItSVVPZVVla2g0bndWaWU3UnlRYjBRMW1BTFFXS0JjV0FtbmdvVk41UE5GZ0haV3RMQVRLX28wMFhodEhTSmltbG5VOGw4V0NJSmFodkZRX3B3M0NiSG5oUXd3?oc=5
-6. **‘Alien genius’: OpenAI’s latest maths claims stun researchers** — science angle
+7. **‘Alien genius’: OpenAI’s latest maths claims stun researchers** — science angle
    https://www.nature.com/articles/d41586-026-04079-8
-7. **Doctors are getting paid $500 an hour to create AI clones of themselves** — science angle
+8. **Doctors are getting paid $500 an hour to create AI clones of themselves** — science angle
    https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/
-8. **Doctors Say AI Tools Can Reduce Burnout, Improve Outcomes — But Barriers to Access Remain - WTTW News** — science angle
-   https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ1NoY1VYaW5ySjJQWVF3LXRTMXBSVHd1ZjZ4eTViNjVLdUV1a3FhNlU5cmFBT2FFYjgyV09yTUEtdGdUNk9mOEwyVjlxaWNJVUYxci01dlFwLWlFNHVVejVsWERWbFc2S0ZaQ1A1WHpZVkJsSF82c01iRjFJN24tSTJkOHNkZktxa2x0RTJpU0tLTkhyczlTTFplQ2M4N0JCQUwtam4zM1otc2dOTTJ1Wm5n?oc=5
 
 ## 📊 Top 10 Stories This Week (ranked)
 1. **California Gov. Newsom, in his final days, orders fast-track of AI guardrails, emergency shutdown protocols** — islandpacket — Score 93
@@ -47,14 +47,14 @@ All coverage: https://www.islandpacket.com/news/nation-world/national/article318
    https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3RSbl9FRThlMGNvcnNmTUd5YnVuckpNU055SlFYQXRGMi1iWHBRYW11S2hOejgzc2xMMVVOWElPZzRNdUtTeDI2UzMxRzhvajNoamdQY2JHd0FuOE15YlRVZXFGbGo0SGxaZXVScm01aW9xTVlob19kNzZORWlyOW1Vc3NuTHNjSHlCWFNZOGJFQ3o2YXJXVzhUdWVrV0VRS2JGaE90X0ZMUTUwSUxMMw?oc=5
 
 ## 🧪 AI in Science Highlights
+- **AI is changing life on college campuses, adding to concerns about student mental health - Phys.org** — https://news.google.com/rss/articles/CBMidEFVX3lxTFBvM0swZFlFMHJjcTljRnV4UU9GRWdBWVNTTkNvWm80TGlCajYzQTFYdXBBWnRuVjhKS3BXMzVtbkV3bEJzbVRBZk9zNzRDck4wQU40NmE3YmNjVmpkN0xDdFB4eE5WN0h4NlNXRWZiU2VQblEt?oc=5
 - **AI doctor? Startups shelling out thousands to have doctors ‘cloned’ - NewsNation** — https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkI0bV9fQ1lsQ21YYU53emp0WUFBemY5cG9DT01sNV9EalVORGNWUDV4SWFSQXl3dkpxdVVLTjNORFBJTHloR3pkc2NaWWt2d21aY3JvVWI4Y2lnbWNSY1oxQ3E0TDB3MjFxR0JpSXFEcmNfVmJRUTZoY1g2eGRlVENIVzlVMHpOQ29mU1ZUd3FEOGPSAZgBQVVfeXFMTXBhZWVlTTdXd1dHUHNMaU04anBWUmhmaDAxN0hjWkYtUnYxWllPdVlfYVVvd1oyRGhCdklac3k3NTVfbFI3RDM3LTZWNTU3MXVsV2lVT182WGs2OWQ4d0RUd0dPWmF5WUVaTTBCUlhIdWpiVmI1Tlo0X3BlaVBHdS0zdEJpejBST2V2UFFJOGdlUlhLRjlQRGE?oc=5
 - **Scientists give robots glowing skin that lights up with every move** — https://www.sciencedaily.com/releases/2026/12/261211205618.htm
 - **AI researchers’ big fear: being responsible for a technology they do not control** — https://www.nature.com/articles/d41586-026-04063-2
 - **Opinion | AI Will Help Your Doctor Sort His Faxes - WSJ** — https://news.google.com/rss/articles/CBMiggFBVV95cUxPVUhmZ2ZPVGlFcV9NZlVCMGhlZjlkWVNwTkdoenFzODItSVVPZVVla2g0bndWaWU3UnlRYjBRMW1BTFFXS0JjV0FtbmdvVk41UE5GZ0haV3RMQVRLX28wMFhodEhTSmltbG5VOGw4V0NJSmFodkZRX3B3M0NiSG5oUXd3?oc=5
-- **‘Alien genius’: OpenAI’s latest maths claims stun researchers** — https://www.nature.com/articles/d41586-026-04079-8
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2348
+- Total stories tracked: 2303
 - Most active topic: agent
 - Busiest category: Research Papers
 
