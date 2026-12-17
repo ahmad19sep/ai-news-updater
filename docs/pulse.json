@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T21:07:31.709787+00:00",
+  "generated_at": "2026-12-17T05:57:06.019358+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 28,
+      "hackernews": 30,
       "youtube": 106
     },
     "llm_provider": null
@@ -57,13 +57,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=o1vFUn3E8Fs",
-          "signal": "How to Make 2D Moral Story Animation Videos with Gemini (FREE) | Hindi Kahaniya Kaise Banaye"
+          "url": "https://www.youtube.com/watch?v=Kdr1KsoKkW0",
+          "signal": "I Banned the Letter &quot;A&quot; From ChatGPT &amp; Gemini… Both Failed in 1 Second! 😂"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
-          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
+          "url": "https://www.youtube.com/watch?v=JpGXf5Hzkuk",
+          "signal": "I Asked Gemini for a &quot;Cute&quot; Image of ChatGPT… 💀"
         }
       ],
       "content_ideas": []
@@ -91,6 +91,33 @@
           "platform": "hackernews",
           "url": "https://blog.comma.ai/openpilot1.0/",
           "signal": "openpilot 1.0"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies ar",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=50927980",
+          "signal": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving"
         }
       ],
       "content_ideas": []
@@ -127,14 +154,16 @@
       "category": "tool_launch",
       "momentum": "hot",
       "platforms": [
+        "facebook_inferred",
+        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
+      "pillar": "discovery",
+      "best_format": "reel",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -143,33 +172,33 @@
       "sources": [
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=1LE4Se3nt_Q",
+          "signal": "ChatGPT can put shredded documents back together??"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=AeNXVo2jxEs",
           "signal": "ChatGPT found his LOVE 😍 #roblox #rblx #fyp #trending"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HchyMFXqvus",
-          "signal": "ChatGPT just dropped a nuke.."
+          "url": "https://www.youtube.com/watch?v=m-rrJG0hk_Y",
+          "signal": "ChatGPT Dots 新手教學，15 分鐘學會！"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+          "url": "https://www.youtube.com/watch?v=DUj7L-wGtFM",
+          "signal": "Chatgpt Account Kaise Banaye | Chatgpt Login Kaise Kare | Chatgpt Account Open Kaise Kare"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+          "url": "https://www.youtube.com/watch?v=C1nRSERU9TM",
+          "signal": "I Came Back After 100 Years… ChatGPT Remembered Me?💀"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
-          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
+          "url": "https://www.youtube.com/watch?v=6fe0Mket-hY",
+          "signal": "ChatGPT দিয়ে Realistic ছবি বানানোর ৪টা Trick  | AI Photo Prompt বাংলা #chatgpt"
         }
       ],
       "content_ideas": []
@@ -230,7 +259,7 @@
       "content_ideas": []
     },
     {
-      "name": "AI attack tools are making margin calls on tech debt",
+      "name": "Allstate has been attacked almost continuously by AI tools",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -250,8 +279,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-          "signal": "AI attack tools are making margin calls on tech debt"
+          "url": "https://www.allstate.com/serviceupdate",
+          "signal": "Allstate has been attacked almost continuously by AI tools"
         }
       ],
       "content_ideas": []
@@ -284,7 +313,7 @@
       "content_ideas": []
     },
     {
-      "name": "Allstate has been attacked almost continuously by AI tools",
+      "name": "AI attack tools are making margin calls on tech debt",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -304,62 +333,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.allstate.com/serviceupdate",
-          "signal": "Allstate has been attacked almost continuously by AI tools"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Ask HN: Is Hacker News getting slower?",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 9,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50910683",
-          "signal": "Ask HN: Is Hacker News getting slower?"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "$799-a-month water heater uses two RTX 4090s to heat your shower and r",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
-      "video_worthy": 8,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
-          "signal": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI"
+          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+          "signal": "AI attack tools are making margin calls on tech debt"
         }
       ],
       "content_ideas": []
@@ -377,7 +352,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 7,
+      "video_worthy": 10,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -387,6 +362,33 @@
           "platform": "hackernews",
           "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/",
           "signal": "AI undermines decades of research on effective problem solving"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Ask HN: Is Hacker News getting slower?",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=50910683",
+          "signal": "Ask HN: Is Hacker News getting slower?"
         }
       ],
       "content_ideas": []
@@ -437,13 +439,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=o1vFUn3E8Fs",
-          "signal": "How to Make 2D Moral Story Animation Videos with Gemini (FREE) | Hindi Kahaniya Kaise Banaye"
+          "url": "https://www.youtube.com/watch?v=Kdr1KsoKkW0",
+          "signal": "I Banned the Letter &quot;A&quot; From ChatGPT &amp; Gemini… Both Failed in 1 Second! 😂"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
-          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
+          "url": "https://www.youtube.com/watch?v=JpGXf5Hzkuk",
+          "signal": "I Asked Gemini for a &quot;Cute&quot; Image of ChatGPT… 💀"
         }
       ],
       "content_ideas": []
@@ -453,14 +455,16 @@
       "category": "tool_launch",
       "momentum": "hot",
       "platforms": [
+        "facebook_inferred",
+        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
+      "pillar": "discovery",
+      "best_format": "reel",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -469,33 +473,33 @@
       "sources": [
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=1LE4Se3nt_Q",
+          "signal": "ChatGPT can put shredded documents back together??"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=AeNXVo2jxEs",
           "signal": "ChatGPT found his LOVE 😍 #roblox #rblx #fyp #trending"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HchyMFXqvus",
-          "signal": "ChatGPT just dropped a nuke.."
+          "url": "https://www.youtube.com/watch?v=m-rrJG0hk_Y",
+          "signal": "ChatGPT Dots 新手教學，15 分鐘學會！"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+          "url": "https://www.youtube.com/watch?v=DUj7L-wGtFM",
+          "signal": "Chatgpt Account Kaise Banaye | Chatgpt Login Kaise Kare | Chatgpt Account Open Kaise Kare"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+          "url": "https://www.youtube.com/watch?v=C1nRSERU9TM",
+          "signal": "I Came Back After 100 Years… ChatGPT Remembered Me?💀"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
-          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
+          "url": "https://www.youtube.com/watch?v=6fe0Mket-hY",
+          "signal": "ChatGPT দিয়ে Realistic ছবি বানানোর ৪টা Trick  | AI Photo Prompt বাংলা #chatgpt"
         }
       ],
       "content_ideas": []
