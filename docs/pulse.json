@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T05:57:06.019358+00:00",
+  "generated_at": "2026-12-17T13:12:23.285431+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,20 +7,45 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 30,
+      "hackernews": 31,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
     {
+      "name": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies ar",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=50927980",
+          "signal": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Gemini",
       "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
-        "facebook_inferred",
         "hackernews",
-        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
@@ -28,7 +53,7 @@
       "linkedin_angle": "",
       "local_relevance": 4,
       "pillar": "discovery",
-      "best_format": "reel",
+      "best_format": "short",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -57,13 +82,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Kdr1KsoKkW0",
-          "signal": "I Banned the Letter &quot;A&quot; From ChatGPT &amp; Gemini… Both Failed in 1 Second! 😂"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=JpGXf5Hzkuk",
-          "signal": "I Asked Gemini for a &quot;Cute&quot; Image of ChatGPT… 💀"
+          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
+          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
         }
       ],
       "content_ideas": []
@@ -91,33 +111,6 @@
           "platform": "hackernews",
           "url": "https://blog.comma.ai/openpilot1.0/",
           "signal": "openpilot 1.0"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies ar",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50927980",
-          "signal": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving"
         }
       ],
       "content_ideas": []
@@ -154,8 +147,6 @@
       "category": "tool_launch",
       "momentum": "hot",
       "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
@@ -163,7 +154,7 @@
       "linkedin_angle": "",
       "local_relevance": 0,
       "pillar": "discovery",
-      "best_format": "reel",
+      "best_format": "short",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -182,23 +173,23 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=m-rrJG0hk_Y",
-          "signal": "ChatGPT Dots 新手教學，15 分鐘學會！"
+          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=DUj7L-wGtFM",
-          "signal": "Chatgpt Account Kaise Banaye | Chatgpt Login Kaise Kare | Chatgpt Account Open Kaise Kare"
+          "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+          "signal": "Meet Skydive in ChatGPT"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=C1nRSERU9TM",
-          "signal": "I Came Back After 100 Years… ChatGPT Remembered Me?💀"
+          "url": "https://www.youtube.com/watch?v=HchyMFXqvus",
+          "signal": "ChatGPT just dropped a nuke.."
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=6fe0Mket-hY",
-          "signal": "ChatGPT দিয়ে Realistic ছবি বানানোর ৪টা Trick  | AI Photo Prompt বাংলা #chatgpt"
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
         }
       ],
       "content_ideas": []
@@ -231,6 +222,33 @@
       "content_ideas": []
     },
     {
+      "name": "Allstate has been attacked almost continuously by AI tools",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.allstate.com/serviceupdate",
+          "signal": "Allstate has been attacked almost continuously by AI tools"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "AI was cheap until we couldn't work without it",
       "category": "use_case",
       "momentum": "rising",
@@ -254,33 +272,6 @@
           "platform": "hackernews",
           "url": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
           "signal": "AI was cheap until we couldn't work without it"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Allstate has been attacked almost continuously by AI tools",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.allstate.com/serviceupdate",
-          "signal": "Allstate has been attacked almost continuously by AI tools"
         }
       ],
       "content_ideas": []
@@ -367,7 +358,7 @@
       "content_ideas": []
     },
     {
-      "name": "Ask HN: Is Hacker News getting slower?",
+      "name": "Show HN: I'm 80 and built a wisdom playground with AI",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -377,7 +368,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
+      "pillar": "explainer",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -387,8 +378,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50910683",
-          "signal": "Ask HN: Is Hacker News getting slower?"
+          "url": "https://wisdomtable.ai/",
+          "signal": "Show HN: I'm 80 and built a wisdom playground with AI"
         }
       ],
       "content_ideas": []
@@ -400,9 +391,7 @@
       "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
-        "facebook_inferred",
         "hackernews",
-        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
@@ -410,7 +399,7 @@
       "linkedin_angle": "",
       "local_relevance": 4,
       "pillar": "discovery",
-      "best_format": "reel",
+      "best_format": "short",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -439,13 +428,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Kdr1KsoKkW0",
-          "signal": "I Banned the Letter &quot;A&quot; From ChatGPT &amp; Gemini… Both Failed in 1 Second! 😂"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=JpGXf5Hzkuk",
-          "signal": "I Asked Gemini for a &quot;Cute&quot; Image of ChatGPT… 💀"
+          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
+          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
         }
       ],
       "content_ideas": []
@@ -455,8 +439,6 @@
       "category": "tool_launch",
       "momentum": "hot",
       "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
@@ -464,7 +446,7 @@
       "linkedin_angle": "",
       "local_relevance": 0,
       "pillar": "discovery",
-      "best_format": "reel",
+      "best_format": "short",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -483,28 +465,28 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=m-rrJG0hk_Y",
-          "signal": "ChatGPT Dots 新手教學，15 分鐘學會！"
+          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=DUj7L-wGtFM",
-          "signal": "Chatgpt Account Kaise Banaye | Chatgpt Login Kaise Kare | Chatgpt Account Open Kaise Kare"
+          "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+          "signal": "Meet Skydive in ChatGPT"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=C1nRSERU9TM",
-          "signal": "I Came Back After 100 Years… ChatGPT Remembered Me?💀"
+          "url": "https://www.youtube.com/watch?v=HchyMFXqvus",
+          "signal": "ChatGPT just dropped a nuke.."
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=6fe0Mket-hY",
-          "signal": "ChatGPT দিয়ে Realistic ছবি বানানোর ৪টা Trick  | AI Photo Prompt বাংলা #chatgpt"
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
         }
       ],
       "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "Gemini — strongest signal this cycle"
+  "tool_of_week_candidate": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies ar — strongest signal this cycle"
 }
