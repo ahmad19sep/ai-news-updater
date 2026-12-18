@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T05:28:37.818617+00:00",
+  "generated_at": "2026-12-18T12:52:25.591504+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 28,
+      "hackernews": 29,
       "youtube": 106
     },
     "llm_provider": null
@@ -159,8 +159,6 @@
       "category": "tool_launch",
       "momentum": "hot",
       "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
@@ -168,7 +166,7 @@
       "linkedin_angle": "",
       "local_relevance": 4,
       "pillar": "discovery",
-      "best_format": "reel",
+      "best_format": "short",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -187,23 +185,23 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HchyMFXqvus",
-          "signal": "ChatGPT just dropped a nuke.."
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=8Xv79Mss3q8",
           "signal": "ChatGPT update is SCARY 😭"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=WaHulMewrvo",
-          "signal": "chatgpt CANNOT be real bro 😭😭🙏🙏🙏(recipe in desc)#funny  #fyp #chatgpt #jokes  #memes #steak #comedy"
+          "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+          "signal": "Meet Skydive in ChatGPT"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Hlfu1VWDl74",
-          "signal": "ChatGPT vs Claude: One Dart Through San Francisco 1967 🎯"
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
         }
       ],
       "content_ideas": []
@@ -258,34 +256,6 @@
           "platform": "hackernews",
           "url": "https://www.allstate.com/serviceupdate",
           "signal": "Allstate has been attacked almost continuously by AI tools"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Are radiologists out of a job? I tested 8 AI models to find out",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews",
-        "linkedin_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
-          "signal": "Are radiologists out of a job? I tested 8 AI models to find out"
         }
       ],
       "content_ideas": []
@@ -398,6 +368,33 @@
         }
       ],
       "content_ideas": []
+    },
+    {
+      "name": "$799-a-month water heater uses two RTX 4090s to heat your shower and r",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "explainer",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.techspot.com/news/114988-799-month-water-heater-uses-two-rtx-4090s.html",
+          "signal": "$799-a-month water heater uses two RTX 4090s to heat your shower and run AI"
+        }
+      ],
+      "content_ideas": []
     }
   ],
   "rising_tools": [
@@ -493,8 +490,6 @@
       "category": "tool_launch",
       "momentum": "hot",
       "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
@@ -502,7 +497,7 @@
       "linkedin_angle": "",
       "local_relevance": 4,
       "pillar": "discovery",
-      "best_format": "reel",
+      "best_format": "short",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -521,23 +516,23 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HchyMFXqvus",
-          "signal": "ChatGPT just dropped a nuke.."
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=8Xv79Mss3q8",
           "signal": "ChatGPT update is SCARY 😭"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=WaHulMewrvo",
-          "signal": "chatgpt CANNOT be real bro 😭😭🙏🙏🙏(recipe in desc)#funny  #fyp #chatgpt #jokes  #memes #steak #comedy"
+          "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+          "signal": "Meet Skydive in ChatGPT"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Hlfu1VWDl74",
-          "signal": "ChatGPT vs Claude: One Dart Through San Francisco 1967 🎯"
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
         }
       ],
       "content_ideas": []
