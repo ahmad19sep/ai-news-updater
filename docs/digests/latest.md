@@ -33,18 +33,18 @@ All coverage: https://www.islandpacket.com/news/nation-world/national/article318
    https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmdqcEdjZDFydE01aW9JeElDNFdtVnBtbldOc3huaEN2cWpnZHdjQWpoUUkwZjZxTjUtdWN1aGpMTFh6eExwUG5YQWMtMmFiYXVRZ3A4OXFQRjdpVEIyLU9GMVlNM1lYc00zeThlcXpWcjVoUXRhUzY1a0pUckZ3Z2VyZ2xHS0VhWjJ2M1dBR1IyQzV0UHVNQVhLR3NoWlc2WThDZkRYak8wYnBIQmY3OGVkLVk?oc=5
 4. **Young viewers are losing interest in AI-made content** — Hacker News AI — Score 58.2
    https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/
-5. **Microsoft's Satya Nadella Just Poked a Hole in Wall Street's Trillion-Dollar AI Spending Spree - 24/7 Wall St.** — Satya Nadella News — Score 56
-   https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFlSc3ZhQXNGZ0VnanB5a0dFWjJuWl9TQ19SeDhLMFhfQkM1b2hfWWhDX1g5TXFENGtUSGdGVkhYR2d4VGlTbVZvTFZqQXJoM1hTcmo0VVo4b2NzMmJNS1lQdy1vZWhWbjNyNjlvRzczWkI2QXNBMGx3dEF2ZFA5SlBLQS1mbTVybl9IVTZINzlqTGVvMHFCNHc4c3h4WHVBdG5PSHZXMnJNcDlUOU1aX2YtbzJ5T3N0c0N2OVBla19QZDg1MmZRaTBOWGVsTjZIVUE?oc=5
-6. **Ask HN: How do you deal with AI anxiety?** — Hacker News AI — Score 53.1
+5. **Ask HN: How do you deal with AI anxiety?** — Hacker News AI — Score 53.1
    https://news.ycombinator.com/item?id=50890747
-7. **GPT-6.3 Astra** — Hacker News AI — Score 53.0
-   https://openai.com/index/introducing-gpt-6-3-astra/
-8. **Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp - Reuters** — AI Agents — Score 52
+6. **Microsoft's Satya Nadella Just Poked a Hole in Wall Street's Trillion-Dollar AI Spending Spree - 24/7 Wall St.** — Satya Nadella News — Score 53
+   https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFlSc3ZhQXNGZ0VnanB5a0dFWjJuWl9TQ19SeDhLMFhfQkM1b2hfWWhDX1g5TXFENGtUSGdGVkhYR2d4VGlTbVZvTFZqQXJoM1hTcmo0VVo4b2NzMmJNS1lQdy1vZWhWbjNyNjlvRzczWkI2QXNBMGx3dEF2ZFA5SlBLQS1mbTVybl9IVTZINzlqTGVvMHFCNHc4c3h4WHVBdG5PSHZXMnJNcDlUOU1aX2YtbzJ5T3N0c0N2OVBla19QZDg1MmZRaTBOWGVsTjZIVUE?oc=5
+7. **Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp - Reuters** — AI Agents — Score 52
    https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTk2U21zNTJ3MU9odTI4ZXBJVW1UTXlxU3NOZjJ1Z0cxZHZyVzVoOHRYNGRiVDZvNkNFblFlUHVHZERtQmozLXB5ZUZhQlVCQm5qR0lMMDM0TDRvb1d0ck0zZzd5QXRsZjJRUWdUZElHUXdtQWFSZ0xmdmkzZTlCQmdBeFJaUDYyZFR4SHVDTkU0X2p0VEt5RmFPaVBlSU84ajVlc1JnS3NjaXNpWnZabGlHbjBwbFNQYUVndnNYTWttQzB3?oc=5
-9. **Microsoft’s AI Copilot Passes 80 Million Active Weekly Users - Bloomberg** — Microsoft AI — Score 50
+8. **Microsoft’s AI Copilot Passes 80 Million Active Weekly Users - Bloomberg** — Microsoft AI — Score 50
    https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3RSbl9FRThlMGNvcnNmTUd5YnVuckpNU055SlFYQXRGMi1iWHBRYW11S2hOejgzc2xMMVVOWElPZzRNdUtTeDI2UzMxRzhvajNoamdQY2JHd0FuOE15YlRVZXFGbGo0SGxaZXVScm01aW9xTVlob19kNzZORWlyOW1Vc3NuTHNjSHlCWFNZOGJFQ3o2YXJXVzhUdWVrV0VRS2JGaE90X0ZMUTUwSUxMMw?oc=5
-10. **Lakshadweep students to get Kerala's AI-enabled entrance coaching programme** — thehawk_in — Score 48
+9. **Lakshadweep students to get Kerala's AI-enabled entrance coaching programme** — thehawk_in — Score 48
    https://www.thehawk.in/news/education-and-literature/lakshadweep-students-to-get-keralas-ai-enabled-entrance-coaching-programme
+10. **Commerce Secretary Lutnick shifts blame over Nvidia AI chip sales in combative Senate hearing - 6abc Philadelphia** — Jensen Huang News — Score 46
+   https://news.google.com/rss/articles/CBMiywFBVV95cUxNVHpZTWlybVg4N01RMXFNdE1hdkhSc09ibWt1ck9TN1B4blY2Y3ZDeUVXSktPcm1rcldIMDQxX1U3dXBZenQxZi00QWNwWUtnSkNnMElQUkJRMktHYWxial9kRGZXdTRiLUk2REJXbXVaUXpnTUZTaENBazhUZDVlS2Y3ai1lanFxTkxzUlQzUDRmTmtEN3NmbWZuaGxXUnFrLTNxY0FSMzl2LWtLMC0xTm05ZS1KdjlsZ3UxaWRHZW1XX1VKaTRLaWpNdw?oc=5
 
 ## 🧪 AI in Science Highlights
 - **Anthropic Wants to Solve Biology. It Needs Scientists’ Help** — https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/
@@ -54,7 +54,7 @@ All coverage: https://www.islandpacket.com/news/nation-world/national/article318
 - **‘Alien genius’: OpenAI’s latest maths claims stun researchers** — https://www.nature.com/articles/d41586-026-04079-8
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2728
+- Total stories tracked: 2480
 - Most active topic: models
 - Busiest category: Research Papers
 
