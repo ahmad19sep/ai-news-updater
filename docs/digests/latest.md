@@ -1,4 +1,4 @@
-# 🗞️ AI THIS WEEK — 10 Dec 2026 to 17 Dec 2026
+# 🗞️ AI THIS WEEK — 11 Dec 2026 to 18 Dec 2026
 
 ## 🔥 Biggest Story of the Week
 **California Gov. Newsom, in his final days, orders fast-track of AI guardrails, emergency shutdown protocols**
@@ -31,7 +31,7 @@ All coverage: https://www.islandpacket.com/news/nation-world/national/article318
    https://news.google.com/rss/articles/CBMirgFBVV95cUxQMjV6WG1BUDY5eGE1SWFZX1NwTV9WRDVLNEd1b0U5NFZ6UTdZaWVLMEQ2OExRQ2xiLUxmUFlZSVl4V1hRWHF5dkZ3ZzNmUElocXBXWXVmcERvdUFDWnB2ZVVuUlVCN3ZPZWtacEpVd1FVa3JySmRLbkZORGthVUdpekpQaU41YXJFUFlCanFaVE1hUF9IUE1LSTJWWkVQQzF5ejBIVHlTZkpab0ZTX2c?oc=5
 3. **Adobe launches AI agent to help brands sell via personal shopping agents - Reuters** — AI Agents — Score 75
    https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmdqcEdjZDFydE01aW9JeElDNFdtVnBtbldOc3huaEN2cWpnZHdjQWpoUUkwZjZxTjUtdWN1aGpMTFh6eExwUG5YQWMtMmFiYXVRZ3A4OXFQRjdpVEIyLU9GMVlNM1lYc00zeThlcXpWcjVoUXRhUzY1a0pUckZ3Z2VyZ2xHS0VhWjJ2M1dBR1IyQzV0UHVNQVhLR3NoWlc2WThDZkRYak8wYnBIQmY3OGVkLVk?oc=5
-4. **OpenAI’s Leaders Are Pushing for a New Federal Agency to Regulate AI Tech - Broadband Breakfast** — Sam Altman News — Score 63
+4. **OpenAI’s Leaders Are Pushing for a New Federal Agency to Regulate AI Tech - Broadband Breakfast** — Sam Altman News — Score 73
    https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFQya3E1OXN0TzBQSjRNTWRlRFlnWFFUaF8wY2RmN2tkT2JjZkhqN3U0aEQtQktlbmFfaE9ncnJLZ3pCWXVuaWZDWU1EaWJ5QnZ5a1pjZjlQcU9qMzRHdkNZVUN4bU50QXdlcmE4dDdKY2E3aEVUejNJTDQySF9hbmFjVE5qTkZOVE9jWTRFcGpWbGhkd3NqdTFTMFdHbVc1Ym5VN2ZPdw?oc=5
 5. **Young viewers are losing interest in AI-made content** — Hacker News AI — Score 58.2
    https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/
@@ -54,7 +54,7 @@ All coverage: https://www.islandpacket.com/news/nation-world/national/article318
 - **Opinion | AI Will Help Your Doctor Sort His Faxes - WSJ** — https://news.google.com/rss/articles/CBMiggFBVV95cUxPVUhmZ2ZPVGlFcV9NZlVCMGhlZjlkWVNwTkdoenFzODItSVVPZVVla2g0bndWaWU3UnlRYjBRMW1BTFFXS0JjV0FtbmdvVk41UE5GZ0haV3RMQVRLX28wMFhodEhTSmltbG5VOGw4V0NJSmFodkZRX3B3M0NiSG5oUXd3?oc=5
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2553
+- Total stories tracked: 2598
 - Most active topic: agent
 - Busiest category: New Tools & Models
 
