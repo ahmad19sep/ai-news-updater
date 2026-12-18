@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T22:08:54.340632+00:00",
+  "generated_at": "2026-12-18T05:28:37.818617+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 29,
+      "hackernews": 28,
       "youtube": 106
     },
     "llm_provider": null
@@ -36,6 +36,43 @@
           "platform": "hackernews",
           "url": "https://news.ycombinator.com/item?id=50927980",
           "signal": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Mistral",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "signal": "Mistral 5 Nano and Flash"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+          "signal": "Mistral 5 Flash and Nano"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://docs.mistral.ai/models/mistral-5-flash",
+          "signal": "Mistral 5 Flash"
         }
       ],
       "content_ideas": []
@@ -79,50 +116,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
-          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
+          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
+          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
-          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Mistral",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://mistral.ai/news/mistral-5/",
-          "signal": "Mistral 5 Nano and Flash"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-          "signal": "Mistral 5 Flash and Nano"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://docs.mistral.ai/models/mistral-5-flash",
-          "signal": "Mistral 5 Flash"
+          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
+          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
         }
       ],
       "content_ideas": []
@@ -159,14 +159,16 @@
       "category": "tool_launch",
       "momentum": "hot",
       "platforms": [
+        "facebook_inferred",
+        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
-      "local_relevance": 0,
+      "local_relevance": 4,
       "pillar": "discovery",
-      "best_format": "short",
+      "best_format": "reel",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -175,33 +177,33 @@
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=1LE4Se3nt_Q",
-          "signal": "ChatGPT can put shredded documents back together??"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=AeNXVo2jxEs",
-          "signal": "ChatGPT found his LOVE 😍 #roblox #rblx #fyp #trending"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
           "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
-          "signal": "Meet Skydive in ChatGPT"
+          "url": "https://www.youtube.com/watch?v=1LE4Se3nt_Q",
+          "signal": "ChatGPT can put shredded documents back together??"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+          "url": "https://www.youtube.com/watch?v=HchyMFXqvus",
+          "signal": "ChatGPT just dropped a nuke.."
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=8Xv79Mss3q8",
+          "signal": "ChatGPT update is SCARY 😭"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=WaHulMewrvo",
+          "signal": "chatgpt CANNOT be real bro 😭😭🙏🙏🙏(recipe in desc)#funny  #fyp #chatgpt #jokes  #memes #steak #comedy"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Hlfu1VWDl74",
+          "signal": "ChatGPT vs Claude: One Dart Through San Francisco 1967 🎯"
         }
       ],
       "content_ideas": []
@@ -289,33 +291,6 @@
       "content_ideas": []
     },
     {
-      "name": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
-          "signal": "Google to pay $1B, let schools opt out of AI mode in FTC settlement"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "AI undermines decades of research on effective problem solving",
       "category": "use_case",
       "momentum": "rising",
@@ -343,7 +318,7 @@
       "content_ideas": []
     },
     {
-      "name": "AI attack tools are making margin calls on tech debt",
+      "name": "Google to pay $1B, let schools opt out of AI mode in FTC settlement",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -363,8 +338,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
-          "signal": "AI attack tools are making margin calls on tech debt"
+          "url": "https://www.reuters.com/business/google-pay-1-billion-let-schools-opt-out-ai-mode-ftc-settlement-2026-12-16/",
+          "signal": "Google to pay $1B, let schools opt out of AI mode in FTC settlement"
         }
       ],
       "content_ideas": []
@@ -395,9 +370,74 @@
         }
       ],
       "content_ideas": []
+    },
+    {
+      "name": "If AI takes all the jobs, what will people do all day?",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "linkedin_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 4,
+      "pillar": "practical_earning",
+      "best_format": "long_form",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
+          "signal": "If AI takes all the jobs, what will people do all day?"
+        }
+      ],
+      "content_ideas": []
     }
   ],
   "rising_tools": [
+    {
+      "name": "Mistral",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "signal": "Mistral 5 Nano and Flash"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
+          "signal": "Mistral 5 Flash and Nano"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://docs.mistral.ai/models/mistral-5-flash",
+          "signal": "Mistral 5 Flash"
+        }
+      ],
+      "content_ideas": []
+    },
     {
       "name": "Gemini",
       "category": "tool_launch",
@@ -437,50 +477,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
-          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
+          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
+          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
-          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Mistral",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://mistral.ai/news/mistral-5/",
-          "signal": "Mistral 5 Nano and Flash"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-          "signal": "Mistral 5 Flash and Nano"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://docs.mistral.ai/models/mistral-5-flash",
-          "signal": "Mistral 5 Flash"
+          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
+          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
         }
       ],
       "content_ideas": []
@@ -490,14 +493,16 @@
       "category": "tool_launch",
       "momentum": "hot",
       "platforms": [
+        "facebook_inferred",
+        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
-      "local_relevance": 0,
+      "local_relevance": 4,
       "pillar": "discovery",
-      "best_format": "short",
+      "best_format": "reel",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -506,33 +511,33 @@
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=1LE4Se3nt_Q",
-          "signal": "ChatGPT can put shredded documents back together??"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=AeNXVo2jxEs",
-          "signal": "ChatGPT found his LOVE 😍 #roblox #rblx #fyp #trending"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
           "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
-          "signal": "Meet Skydive in ChatGPT"
+          "url": "https://www.youtube.com/watch?v=1LE4Se3nt_Q",
+          "signal": "ChatGPT can put shredded documents back together??"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+          "url": "https://www.youtube.com/watch?v=HchyMFXqvus",
+          "signal": "ChatGPT just dropped a nuke.."
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=8Xv79Mss3q8",
+          "signal": "ChatGPT update is SCARY 😭"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=WaHulMewrvo",
+          "signal": "chatgpt CANNOT be real bro 😭😭🙏🙏🙏(recipe in desc)#funny  #fyp #chatgpt #jokes  #memes #steak #comedy"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Hlfu1VWDl74",
+          "signal": "ChatGPT vs Claude: One Dart Through San Francisco 1967 🎯"
         }
       ],
       "content_ideas": []
