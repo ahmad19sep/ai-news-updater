@@ -1,4 +1,4 @@
-# 🗞️ AI THIS WEEK — 11 Dec 2026 to 18 Dec 2026
+# 🗞️ AI THIS WEEK — 12 Dec 2026 to 19 Dec 2026
 
 ## 🔥 Biggest Story of the Week
 **California Gov. Newsom, in his final days, orders fast-track of AI guardrails, emergency shutdown protocols**
@@ -54,7 +54,7 @@ All coverage: https://www.islandpacket.com/news/nation-world/national/article318
 - **‘Alien genius’: OpenAI’s latest maths claims stun researchers** — https://www.nature.com/articles/d41586-026-04079-8
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2480
+- Total stories tracked: 2508
 - Most active topic: models
 - Busiest category: Research Papers
 
