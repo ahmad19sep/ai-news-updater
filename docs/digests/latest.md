@@ -31,20 +31,20 @@ All coverage: https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFQya3E1OXN0T
    https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmdqcEdjZDFydE01aW9JeElDNFdtVnBtbldOc3huaEN2cWpnZHdjQWpoUUkwZjZxTjUtdWN1aGpMTFh6eExwUG5YQWMtMmFiYXVRZ3A4OXFQRjdpVEIyLU9GMVlNM1lYc00zeThlcXpWcjVoUXRhUzY1a0pUckZ3Z2VyZ2xHS0VhWjJ2M1dBR1IyQzV0UHVNQVhLR3NoWlc2WThDZkRYak8wYnBIQmY3OGVkLVk?oc=5
 3. **Young viewers are losing interest in AI-made content** — Hacker News AI — Score 58.2
    https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/
-4. **Ask HN: How do you deal with AI anxiety?** — Hacker News AI — Score 53.1
-   https://news.ycombinator.com/item?id=50890747
-5. **Microsoft's Satya Nadella Just Poked a Hole in Wall Street's Trillion-Dollar AI Spending Spree - 24/7 Wall St.** — Satya Nadella News — Score 53
-   https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFlSc3ZhQXNGZ0VnanB5a0dFWjJuWl9TQ19SeDhLMFhfQkM1b2hfWWhDX1g5TXFENGtUSGdGVkhYR2d4VGlTbVZvTFZqQXJoM1hTcmo0VVo4b2NzMmJNS1lQdy1vZWhWbjNyNjlvRzczWkI2QXNBMGx3dEF2ZFA5SlBLQS1mbTVybl9IVTZINzlqTGVvMHFCNHc4c3h4WHVBdG5PSHZXMnJNcDlUOU1aX2YtbzJ5T3N0c0N2OVBla19QZDg1MmZRaTBOWGVsTjZIVUE?oc=5
-6. **Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp - Reuters** — AI Agents — Score 52
-   https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTk2U21zNTJ3MU9odTI4ZXBJVW1UTXlxU3NOZjJ1Z0cxZHZyVzVoOHRYNGRiVDZvNkNFblFlUHVHZERtQmozLXB5ZUZhQlVCQm5qR0lMMDM0TDRvb1d0ck0zZzd5QXRsZjJRUWdUZElHUXdtQWFSZ0xmdmkzZTlCQmdBeFJaUDYyZFR4SHVDTkU0X2p0VEt5RmFPaVBlSU84ajVlc1JnS3NjaXNpWnZabGlHbjBwbFNQYUVndnNYTWttQzB3?oc=5
-7. **Microsoft’s AI Copilot Passes 80 Million Active Weekly Users - Bloomberg** — Microsoft AI — Score 50
-   https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3RSbl9FRThlMGNvcnNmTUd5YnVuckpNU055SlFYQXRGMi1iWHBRYW11S2hOejgzc2xMMVVOWElPZzRNdUtTeDI2UzMxRzhvajNoamdQY2JHd0FuOE15YlRVZXFGbGo0SGxaZXVScm01aW9xTVlob19kNzZORWlyOW1Vc3NuTHNjSHlCWFNZOGJFQ3o2YXJXVzhUdWVrV0VRS2JGaE90X0ZMUTUwSUxMMw?oc=5
-8. **Lakshadweep students to get Kerala's AI-enabled entrance coaching programme** — thehawk_in — Score 48
-   https://www.thehawk.in/news/education-and-literature/lakshadweep-students-to-get-keralas-ai-enabled-entrance-coaching-programme
-9. **Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice** — canoncitydailyrecord — Score 46
-   https://www.canoncitydailyrecord.com/2026/12/18/us-retailers-pull-ai-chatbot-toys/
-10. **Young people fear AI is taking their jobs. Evidence suggests they're right** — Hacker News new — Score 46.0
+4. **Young people fear AI is taking their jobs. Evidence suggests they're right** — Hacker News new — Score 56.0
    https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/
+5. **Ask HN: How do you deal with AI anxiety?** — Hacker News AI — Score 53.1
+   https://news.ycombinator.com/item?id=50890747
+6. **Microsoft's Satya Nadella Just Poked a Hole in Wall Street's Trillion-Dollar AI Spending Spree - 24/7 Wall St.** — Satya Nadella News — Score 53
+   https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFlSc3ZhQXNGZ0VnanB5a0dFWjJuWl9TQ19SeDhLMFhfQkM1b2hfWWhDX1g5TXFENGtUSGdGVkhYR2d4VGlTbVZvTFZqQXJoM1hTcmo0VVo4b2NzMmJNS1lQdy1vZWhWbjNyNjlvRzczWkI2QXNBMGx3dEF2ZFA5SlBLQS1mbTVybl9IVTZINzlqTGVvMHFCNHc4c3h4WHVBdG5PSHZXMnJNcDlUOU1aX2YtbzJ5T3N0c0N2OVBla19QZDg1MmZRaTBOWGVsTjZIVUE?oc=5
+7. **Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp - Reuters** — AI Agents — Score 52
+   https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTk2U21zNTJ3MU9odTI4ZXBJVW1UTXlxU3NOZjJ1Z0cxZHZyVzVoOHRYNGRiVDZvNkNFblFlUHVHZERtQmozLXB5ZUZhQlVCQm5qR0lMMDM0TDRvb1d0ck0zZzd5QXRsZjJRUWdUZElHUXdtQWFSZ0xmdmkzZTlCQmdBeFJaUDYyZFR4SHVDTkU0X2p0VEt5RmFPaVBlSU84ajVlc1JnS3NjaXNpWnZabGlHbjBwbFNQYUVndnNYTWttQzB3?oc=5
+8. **Microsoft’s AI Copilot Passes 80 Million Active Weekly Users - Bloomberg** — Microsoft AI — Score 50
+   https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3RSbl9FRThlMGNvcnNmTUd5YnVuckpNU055SlFYQXRGMi1iWHBRYW11S2hOejgzc2xMMVVOWElPZzRNdUtTeDI2UzMxRzhvajNoamdQY2JHd0FuOE15YlRVZXFGbGo0SGxaZXVScm01aW9xTVlob19kNzZORWlyOW1Vc3NuTHNjSHlCWFNZOGJFQ3o2YXJXVzhUdWVrV0VRS2JGaE90X0ZMUTUwSUxMMw?oc=5
+9. **Lakshadweep students to get Kerala's AI-enabled entrance coaching programme** — thehawk_in — Score 48
+   https://www.thehawk.in/news/education-and-literature/lakshadweep-students-to-get-keralas-ai-enabled-entrance-coaching-programme
+10. **Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice** — canoncitydailyrecord — Score 46
+   https://www.canoncitydailyrecord.com/2026/12/18/us-retailers-pull-ai-chatbot-toys/
 
 ## 🧪 AI in Science Highlights
 - **Anthropic Wants to Solve Biology. It Needs Scientists’ Help** — https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/
@@ -54,7 +54,7 @@ All coverage: https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFQya3E1OXN0T
 - **Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’** — https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2527
+- Total stories tracked: 2565
 - Most active topic: models
 - Busiest category: Research Papers
 
