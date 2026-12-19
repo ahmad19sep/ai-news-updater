@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T12:16:50.728937+00:00",
+  "generated_at": "2026-12-19T21:23:39.809713+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,76 +7,12 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 23,
+      "hackernews": 21,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
-    {
-      "name": "Mistral",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://mistral.ai/news/mistral-5/",
-          "signal": "Mistral 5 Nano and Flash"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-          "signal": "Mistral 5 Flash and Nano"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://docs.mistral.ai/models/mistral-5-flash",
-          "signal": "Mistral 5 Flash"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Goodbye Electron: Native desktop and web on Rune",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://opencode.ai/changelog/v2.6.0",
-          "signal": "Goodbye Electron: Native desktop and web on Rune"
-        }
-      ],
-      "content_ideas": []
-    },
     {
       "name": "Gemini",
       "category": "tool_launch",
@@ -90,7 +26,7 @@
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
-      "local_relevance": 4,
+      "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "reel",
       "video_worthy": 10,
@@ -111,8 +47,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
-          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
+          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
+          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
         },
         {
           "platform": "youtube",
@@ -121,68 +57,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
-          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=X6yOMQqyxbE",
           "signal": "Gemini Did Something TERRIFYING When Humans Disappeared! #ai  #gemini  #deepseek  #claude  #chatgpt"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Chatgpt",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
-        "linkedin_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 4,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
-          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PWPCC_Lrud0",
-          "signal": "The best AI tool for every job: Finding business ideas → ChatGPT Creating UGC ads → Higgsfield"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=n1AqGW8u_Lc",
-          "signal": "Average ChatGPT Experience 😭✌️ #memes #funny"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=1LE4Se3nt_Q",
-          "signal": "ChatGPT can put shredded documents back together??"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=8Xv79Mss3q8",
-          "signal": "ChatGPT update is SCARY 😭"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HchyMFXqvus",
-          "signal": "ChatGPT just dropped a nuke.."
         }
       ],
       "content_ideas": []
@@ -215,6 +91,60 @@
       "content_ideas": []
     },
     {
+      "name": "Chatgpt",
+      "category": "tool_launch",
+      "momentum": "hot",
+      "platforms": [
+        "facebook_inferred",
+        "instagram_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=eDxivJuAP6k",
+          "signal": "I Tested ChatGPT&#39;s Skydive. What You Need to Know."
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=n1AqGW8u_Lc",
+          "signal": "Average ChatGPT Experience 😭✌️ #memes #funny"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=1LE4Se3nt_Q",
+          "signal": "ChatGPT can put shredded documents back together??"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=8Xv79Mss3q8",
+          "signal": "ChatGPT update is SCARY 😭"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=HchyMFXqvus",
+          "signal": "ChatGPT just dropped a nuke.."
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Muse Glimmer 1.5",
       "category": "use_case",
       "momentum": "rising",
@@ -242,6 +172,34 @@
       "content_ideas": []
     },
     {
+      "name": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "linkedin_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=50968353",
+          "signal": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Lies, damned lies, and AI benchmarks",
       "category": "use_case",
       "momentum": "rising",
@@ -264,34 +222,6 @@
           "platform": "hackernews",
           "url": "https://hamel.dev/blog/posts/benchmarks/",
           "signal": "Lies, damned lies, and AI benchmarks"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "If AI takes all the jobs, what will people do all day?",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews",
-        "linkedin_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 4,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.economist.com/interactive/christmas-specials/2026/12/17/if-ai-takes-all-the-jobs-what-will-people-do-all-day",
-          "signal": "If AI takes all the jobs, what will people do all day?"
         }
       ],
       "content_ideas": []
@@ -336,7 +266,7 @@
       "local_relevance": 0,
       "pillar": "explainer",
       "best_format": "short",
-      "video_worthy": 9,
+      "video_worthy": 10,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -405,15 +335,43 @@
         }
       ],
       "content_ideas": []
-    }
-  ],
-  "rising_tools": [
+    },
     {
-      "name": "Mistral",
-      "category": "tool_launch",
+      "name": "Muse Video 2",
+      "category": "use_case",
       "momentum": "rising",
       "platforms": [
-        "hackernews"
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 5,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://dev.meta.ai/models/muse-video",
+          "signal": "Muse Video 2"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "cooling",
+      "platforms": [
+        "hackernews",
+        "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
@@ -421,7 +379,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 10,
+      "video_worthy": 5,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
@@ -429,22 +387,19 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://mistral.ai/news/mistral-5/",
-          "signal": "Mistral 5 Nano and Flash"
+          "url": "https://twitter.com/ylecun/status/2134295429923676256",
+          "signal": "It's Time to Declaude"
         },
         {
-          "platform": "hackernews",
-          "url": "https://huggingnews.com/ai/mistral-ai-releases-mistral-5-flash-and-nano-models-with-1m-context-wind-ad8fdff7",
-          "signal": "Mistral 5 Flash and Nano"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://docs.mistral.ai/models/mistral-5-flash",
-          "signal": "Mistral 5 Flash"
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=5deWLWADFDk",
+          "signal": "Препод нажал одну кнопку — и я запаниковал 💀 #Claude #Word #Нейросети #Shorts"
         }
       ],
       "content_ideas": []
-    },
+    }
+  ],
+  "rising_tools": [
     {
       "name": "Gemini",
       "category": "tool_launch",
@@ -458,7 +413,7 @@
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
-      "local_relevance": 4,
+      "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "reel",
       "video_worthy": 10,
@@ -479,18 +434,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
-          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
+          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
+          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
         },
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=s-eBsbzHglg",
           "signal": "Gemini can save your Life in an Apocalypse #gemini #google #ai #deepseek #claude #chatgpt"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
-          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
         },
         {
           "platform": "youtube",
@@ -507,15 +457,14 @@
       "platforms": [
         "facebook_inferred",
         "instagram_inferred",
-        "linkedin_inferred",
         "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
-      "local_relevance": 4,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -529,8 +478,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PWPCC_Lrud0",
-          "signal": "The best AI tool for every job: Finding business ideas → ChatGPT Creating UGC ads → Higgsfield"
+          "url": "https://www.youtube.com/watch?v=eDxivJuAP6k",
+          "signal": "I Tested ChatGPT&#39;s Skydive. What You Need to Know."
         },
         {
           "platform": "youtube",
@@ -554,8 +503,41 @@
         }
       ],
       "content_ideas": []
+    },
+    {
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "cooling",
+      "platforms": [
+        "hackernews",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 5,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://twitter.com/ylecun/status/2134295429923676256",
+          "signal": "It's Time to Declaude"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=5deWLWADFDk",
+          "signal": "Препод нажал одну кнопку — и я запаниковал 💀 #Claude #Word #Нейросети #Shorts"
+        }
+      ],
+      "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "Mistral — strongest signal this cycle"
+  "tool_of_week_candidate": "Gemini — strongest signal this cycle"
 }
