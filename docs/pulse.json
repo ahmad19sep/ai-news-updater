@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T22:03:03.879961+00:00",
+  "generated_at": "2026-12-19T05:18:28.984231+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -13,33 +13,6 @@
     "llm_provider": null
   },
   "trends": [
-    {
-      "name": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies ar",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50927980",
-          "signal": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving"
-        }
-      ],
-      "content_ideas": []
-    },
     {
       "name": "Mistral",
       "category": "tool_launch",
@@ -105,6 +78,61 @@
       "content_ideas": []
     },
     {
+      "name": "Gemini",
+      "category": "tool_launch",
+      "momentum": "hot",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 4,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "signal": "Gemini Helium"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=x_dgVb9g-xg",
+          "signal": "Biggest AI Tools You NEED to Know! 🤯🔥 #AITools #FreeAI #Shorts #Ai#chatgpt #gemini #growth"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
+          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
+          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=s-eBsbzHglg",
+          "signal": "Gemini can save your Life in an Apocalypse #gemini #google #ai #deepseek #claude #chatgpt"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=X6yOMQqyxbE",
+          "signal": "Gemini Did Something TERRIFYING When Humans Disappeared! #ai  #gemini  #deepseek  #claude  #chatgpt"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Chatgpt",
       "category": "tool_launch",
       "momentum": "hot",
@@ -147,63 +175,13 @@
         },
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
           "signal": "Meet Skydive in ChatGPT"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HchyMFXqvus",
-          "signal": "ChatGPT just dropped a nuke.."
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Gemini",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 4,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-          "signal": "Gemini Helium"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=x_dgVb9g-xg",
-          "signal": "Biggest AI Tools You NEED to Know! 🤯🔥 #AITools #FreeAI #Shorts #Ai#chatgpt #gemini #growth"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
-          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=C666gwM9kN4",
-          "signal": "I Pretended to Be ChatGPT and Gemini LOST IT 💀😂"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
-          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
         }
       ],
       "content_ideas": []
@@ -236,7 +214,7 @@
       "content_ideas": []
     },
     {
-      "name": "Show HN: I'm 80 and built a wisdom playground with AI",
+      "name": "Lies, damned lies, and AI benchmarks",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -246,7 +224,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "explainer",
+      "pillar": "discovery",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -256,8 +234,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://wisdomtable.ai/",
-          "signal": "Show HN: I'm 80 and built a wisdom playground with AI"
+          "url": "https://hamel.dev/blog/posts/benchmarks/",
+          "signal": "Lies, damned lies, and AI benchmarks"
         }
       ],
       "content_ideas": []
@@ -291,7 +269,7 @@
       "content_ideas": []
     },
     {
-      "name": "Lies, Damned Lies, and AI Benchmarks",
+      "name": "Muse Glimmer 1.5",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -311,8 +289,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://hamel.dev/blog/posts/benchmarks/",
-          "signal": "Lies, Damned Lies, and AI Benchmarks"
+          "url": "https://dev.meta.ai/models/muse-glimmer",
+          "signal": "Muse Glimmer 1.5"
         }
       ],
       "content_ideas": []
@@ -345,21 +323,19 @@
       "content_ideas": []
     },
     {
-      "name": "AI companies said the quiet part out loud",
+      "name": "Expanding our safeguards on AI research",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
       "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 8,
+      "best_format": "short",
+      "video_worthy": 9,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -367,8 +343,35 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-          "signal": "AI companies said the quiet part out loud"
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "signal": "Expanding our safeguards on AI research"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Ask HN: What is the point of LICENCE in the AI age?",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "explainer",
+      "best_format": "short",
+      "video_worthy": 9,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=50954030",
+          "signal": "Ask HN: What is the point of LICENCE in the AI age?"
         }
       ],
       "content_ideas": []
@@ -386,7 +389,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 7,
+      "video_worthy": 8,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -440,6 +443,61 @@
       "content_ideas": []
     },
     {
+      "name": "Gemini",
+      "category": "tool_launch",
+      "momentum": "hot",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 4,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
+          "signal": "Gemini Helium"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=x_dgVb9g-xg",
+          "signal": "Biggest AI Tools You NEED to Know! 🤯🔥 #AITools #FreeAI #Shorts #Ai#chatgpt #gemini #growth"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
+          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
+          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=s-eBsbzHglg",
+          "signal": "Gemini can save your Life in an Apocalypse #gemini #google #ai #deepseek #claude #chatgpt"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=X6yOMQqyxbE",
+          "signal": "Gemini Did Something TERRIFYING When Humans Disappeared! #ai  #gemini  #deepseek  #claude  #chatgpt"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Chatgpt",
       "category": "tool_launch",
       "momentum": "hot",
@@ -482,68 +540,18 @@
         },
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
           "signal": "Meet Skydive in ChatGPT"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HchyMFXqvus",
-          "signal": "ChatGPT just dropped a nuke.."
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Gemini",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 4,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-          "signal": "Gemini Helium"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=x_dgVb9g-xg",
-          "signal": "Biggest AI Tools You NEED to Know! 🤯🔥 #AITools #FreeAI #Shorts #Ai#chatgpt #gemini #growth"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=WSE3tP6SKRg",
-          "signal": "Learn AI Tools from Scratch in Hindi | Complete AI Masterclass 2027 (ChatGPT, Claude, Gemini)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=C666gwM9kN4",
-          "signal": "I Pretended to Be ChatGPT and Gemini LOST IT 💀😂"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
-          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
         }
       ],
       "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies ar — strongest signal this cycle"
+  "tool_of_week_candidate": "Mistral — strongest signal this cycle"
 }
