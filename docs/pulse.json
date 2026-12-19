@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T05:18:28.984231+00:00",
+  "generated_at": "2026-12-19T12:16:50.728937+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 24,
+      "hackernews": 23,
       "youtube": 106
     },
     "llm_provider": null
@@ -116,13 +116,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
-          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
+          "url": "https://www.youtube.com/watch?v=s-eBsbzHglg",
+          "signal": "Gemini can save your Life in an Apocalypse #gemini #google #ai #deepseek #claude #chatgpt"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=s-eBsbzHglg",
-          "signal": "Gemini can save your Life in an Apocalypse #gemini #google #ai #deepseek #claude #chatgpt"
+          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
+          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
         },
         {
           "platform": "youtube",
@@ -139,14 +139,15 @@
       "platforms": [
         "facebook_inferred",
         "instagram_inferred",
+        "linkedin_inferred",
         "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 4,
-      "pillar": "discovery",
-      "best_format": "reel",
+      "pillar": "practical_earning",
+      "best_format": "long_form",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -160,8 +161,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=1LE4Se3nt_Q",
-          "signal": "ChatGPT can put shredded documents back together??"
+          "url": "https://www.youtube.com/watch?v=PWPCC_Lrud0",
+          "signal": "The best AI tool for every job: Finding business ideas → ChatGPT Creating UGC ads → Higgsfield"
         },
         {
           "platform": "youtube",
@@ -170,24 +171,24 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=WRarB-E3Yyw",
-          "signal": "Meet Live Video in ChatGPT Voice"
+          "url": "https://www.youtube.com/watch?v=1LE4Se3nt_Q",
+          "signal": "ChatGPT can put shredded documents back together??"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+          "url": "https://www.youtube.com/watch?v=8Xv79Mss3q8",
+          "signal": "ChatGPT update is SCARY 😭"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
-          "signal": "Meet Skydive in ChatGPT"
+          "url": "https://www.youtube.com/watch?v=HchyMFXqvus",
+          "signal": "ChatGPT just dropped a nuke.."
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, loca",
+      "name": "Expanding our safeguards on AI research",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -207,8 +208,35 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50933107",
-          "signal": "Tell HN: Opus5.5 safeguards trigger when asking about Huawei GPU, local models"
+          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
+          "signal": "Expanding our safeguards on AI research"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Muse Glimmer 1.5",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://dev.meta.ai/models/muse-glimmer",
+          "signal": "Muse Glimmer 1.5"
         }
       ],
       "content_ideas": []
@@ -269,33 +297,6 @@
       "content_ideas": []
     },
     {
-      "name": "Muse Glimmer 1.5",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://dev.meta.ai/models/muse-glimmer",
-          "signal": "Muse Glimmer 1.5"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "Ask HN: Should HN have its own /meet page?",
       "category": "use_case",
       "momentum": "rising",
@@ -318,33 +319,6 @@
           "platform": "hackernews",
           "url": "https://news.ycombinator.com/item?id=50950472",
           "signal": "Ask HN: Should HN have its own /meet page?"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Expanding our safeguards on AI research",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 9,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "signal": "Expanding our safeguards on AI research"
         }
       ],
       "content_ideas": []
@@ -389,7 +363,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 8,
+      "video_worthy": 9,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -399,6 +373,35 @@
           "platform": "hackernews",
           "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
           "signal": "I resigned from Google today. I ran the AI interpretability team for 3 years"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "AI companies said the quiet part out loud",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 8,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
+          "signal": "AI companies said the quiet part out loud"
         }
       ],
       "content_ideas": []
@@ -481,13 +484,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
-          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
+          "url": "https://www.youtube.com/watch?v=s-eBsbzHglg",
+          "signal": "Gemini can save your Life in an Apocalypse #gemini #google #ai #deepseek #claude #chatgpt"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=s-eBsbzHglg",
-          "signal": "Gemini can save your Life in an Apocalypse #gemini #google #ai #deepseek #claude #chatgpt"
+          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
+          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
         },
         {
           "platform": "youtube",
@@ -504,14 +507,15 @@
       "platforms": [
         "facebook_inferred",
         "instagram_inferred",
+        "linkedin_inferred",
         "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 4,
-      "pillar": "discovery",
-      "best_format": "reel",
+      "pillar": "practical_earning",
+      "best_format": "long_form",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -525,8 +529,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=1LE4Se3nt_Q",
-          "signal": "ChatGPT can put shredded documents back together??"
+          "url": "https://www.youtube.com/watch?v=PWPCC_Lrud0",
+          "signal": "The best AI tool for every job: Finding business ideas → ChatGPT Creating UGC ads → Higgsfield"
         },
         {
           "platform": "youtube",
@@ -535,18 +539,18 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=WRarB-E3Yyw",
-          "signal": "Meet Live Video in ChatGPT Voice"
+          "url": "https://www.youtube.com/watch?v=1LE4Se3nt_Q",
+          "signal": "ChatGPT can put shredded documents back together??"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+          "url": "https://www.youtube.com/watch?v=8Xv79Mss3q8",
+          "signal": "ChatGPT update is SCARY 😭"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
-          "signal": "Meet Skydive in ChatGPT"
+          "url": "https://www.youtube.com/watch?v=HchyMFXqvus",
+          "signal": "ChatGPT just dropped a nuke.."
         }
       ],
       "content_ideas": []
