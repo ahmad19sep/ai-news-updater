@@ -13,16 +13,16 @@ All coverage: https://www.islandpacket.com/news/nation-world/national/article318
    https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkI0bV9fQ1lsQ21YYU53emp0WUFBemY5cG9DT01sNV9EalVORGNWUDV4SWFSQXl3dkpxdVVLTjNORFBJTHloR3pkc2NaWWt2d21aY3JvVWI4Y2lnbWNSY1oxQ3E0TDB3MjFxR0JpSXFEcmNfVmJRUTZoY1g2eGRlVENIVzlVMHpOQ29mU1ZUd3FEOGPSAZgBQVVfeXFMTXBhZWVlTTdXd1dHUHNMaU04anBWUmhmaDAxN0hjWkYtUnYxWllPdVlfYVVvd1oyRGhCdklac3k3NTVfbFI3RDM3LTZWNTU3MXVsV2lVT182WGs2OWQ4d0RUd0dPWmF5WUVaTTBCUlhIdWpiVmI1Tlo0X3BlaVBHdS0zdEJpejBST2V2UFFJOGdlUlhLRjlQRGE?oc=5
 3. **AI is changing life on college campuses, adding to concerns about student mental health - Phys.org** — science angle
    https://news.google.com/rss/articles/CBMidEFVX3lxTFBvM0swZFlFMHJjcTljRnV4UU9GRWdBWVNTTkNvWm80TGlCajYzQTFYdXBBWnRuVjhKS3BXMzVtbkV3bEJzbVRBZk9zNzRDck4wQU40NmE3YmNjVmpkN0xDdFB4eE5WN0h4NlNXRWZiU2VQblEt?oc=5
-4. **Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’** — science angle
+4. **Doctors fear AI could hurt patients, but they’re still training it - The Guardian** — science angle
+   https://news.google.com/rss/articles/CBMiekFVX3lxTE95NVhpLVhvX2RvdXpOSVp0cXZNS1hpNUhVTmVldHBTVnIwTFRNRl9WTVdxbEdDT3BGdXU1cmltM1VaRVhRSmxITUY2VVdsQVNXaFZtMHhMdWM2WncxSlNOV2RoSjd6LXFwQmhtd0NqeTRyQUlsZWhnTGN3?oc=5
+5. **Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’** — science angle
    https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses
-5. **Can AI models think creatively? Scientists fed them fake universes to find out** — 77 upvotes on Reddit/HN
+6. **Can AI models think creatively? Scientists fed them fake universes to find out** — 77 upvotes on Reddit/HN
    https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/
-6. **‘Alien genius’: OpenAI’s latest maths claims stun researchers** — science angle
+7. **‘Alien genius’: OpenAI’s latest maths claims stun researchers** — science angle
    https://www.nature.com/articles/d41586-026-04079-8
-7. **Doctors are getting paid $500 an hour to create AI clones of themselves** — science angle
+8. **Doctors are getting paid $500 an hour to create AI clones of themselves** — science angle
    https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/
-8. **Scientists give robots glowing skin that lights up with every move** — science angle
-   https://www.sciencedaily.com/releases/2026/12/261211205618.htm
 
 ## 📊 Top 10 Stories This Week (ranked)
 1. **California Gov. Newsom, in his final days, orders fast-track of AI guardrails, emergency shutdown protocols** — islandpacket — Score 93
@@ -50,11 +50,11 @@ All coverage: https://www.islandpacket.com/news/nation-world/national/article318
 - **Anthropic Wants to Solve Biology. It Needs Scientists’ Help** — https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/
 - **AI doctor? Startups shelling out thousands to have doctors ‘cloned’ - NewsNation** — https://news.google.com/rss/articles/CBMikwFBVV95cUxQYkI0bV9fQ1lsQ21YYU53emp0WUFBemY5cG9DT01sNV9EalVORGNWUDV4SWFSQXl3dkpxdVVLTjNORFBJTHloR3pkc2NaWWt2d21aY3JvVWI4Y2lnbWNSY1oxQ3E0TDB3MjFxR0JpSXFEcmNfVmJRUTZoY1g2eGRlVENIVzlVMHpOQ29mU1ZUd3FEOGPSAZgBQVVfeXFMTXBhZWVlTTdXd1dHUHNMaU04anBWUmhmaDAxN0hjWkYtUnYxWllPdVlfYVVvd1oyRGhCdklac3k3NTVfbFI3RDM3LTZWNTU3MXVsV2lVT182WGs2OWQ4d0RUd0dPWmF5WUVaTTBCUlhIdWpiVmI1Tlo0X3BlaVBHdS0zdEJpejBST2V2UFFJOGdlUlhLRjlQRGE?oc=5
 - **AI is changing life on college campuses, adding to concerns about student mental health - Phys.org** — https://news.google.com/rss/articles/CBMidEFVX3lxTFBvM0swZFlFMHJjcTljRnV4UU9GRWdBWVNTTkNvWm80TGlCajYzQTFYdXBBWnRuVjhKS3BXMzVtbkV3bEJzbVRBZk9zNzRDck4wQU40NmE3YmNjVmpkN0xDdFB4eE5WN0h4NlNXRWZiU2VQblEt?oc=5
+- **Doctors fear AI could hurt patients, but they’re still training it - The Guardian** — https://news.google.com/rss/articles/CBMiekFVX3lxTE95NVhpLVhvX2RvdXpOSVp0cXZNS1hpNUhVTmVldHBTVnIwTFRNRl9WTVdxbEdDT3BGdXU1cmltM1VaRVhRSmxITUY2VVdsQVNXaFZtMHhMdWM2WncxSlNOV2RoSjd6LXFwQmhtd0NqeTRyQUlsZWhnTGN3?oc=5
 - **Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’** — https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses
-- **‘Alien genius’: OpenAI’s latest maths claims stun researchers** — https://www.nature.com/articles/d41586-026-04079-8
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2508
+- Total stories tracked: 2564
 - Most active topic: models
 - Busiest category: Research Papers
 
