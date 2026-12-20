@@ -54,7 +54,7 @@ All coverage: https://www.reuters.com/business/world-at-work/young-people-fear-a
 - **‘Alien genius’: OpenAI’s latest maths claims stun researchers** — https://www.nature.com/articles/d41586-026-04079-8
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2640
+- Total stories tracked: 2687
 - Most active topic: models
 - Busiest category: AI General News
 
