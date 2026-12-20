@@ -1,10 +1,10 @@
 # 🗞️ AI THIS WEEK — 13 Dec 2026 to 20 Dec 2026
 
 ## 🔥 Biggest Story of the Week
-**OpenAI’s Leaders Are Pushing for a New Federal Agency to Regulate AI Tech - Broadband Breakfast**
-Covered by 7 source(s) · Score: 73
-Best source link: https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFQya3E1OXN0TzBQSjRNTWRlRFlnWFFUaF8wY2RmN2tkT2JjZkhqN3U0aEQtQktlbmFfaE9ncnJLZ3pCWXVuaWZDWU1EaWJ5QnZ5a1pjZjlQcU9qMzRHdkNZVUN4bU50QXdlcmE4dDdKY2E3aEVUejNJTDQySF9hbmFjVE5qTkZOVE9jWTRFcGpWbGhkd3NqdTFTMFdHbVc1Ym5VN2ZPdw?oc=5
-All coverage: https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFQya3E1OXN0TzBQSjRNTWRlRFlnWFFUaF8wY2RmN2tkT2JjZkhqN3U0aEQtQktlbmFfaE9ncnJLZ3pCWXVuaWZDWU1EaWJ5QnZ5a1pjZjlQcU9qMzRHdkNZVUN4bU50QXdlcmE4dDdKY2E3aEVUejNJTDQySF9hbmFjVE5qTkZOVE9jWTRFcGpWbGhkd3NqdTFTMFdHbVc1Ym5VN2ZPdw?oc=5 · https://news.google.com/rss/articles/CBMivAFBVV95cUxQeExVMWhISHZOYkNqaUw0b0t3Q3F5WGE5cDJzODZqRXphNllxYU55RGlPbVVuMUZ4b2gxVVZ2WXBneFItMnF0WHF1dkJWVnJDSHkxQzgwa1B0Ny1uaWFPRl8zejNrRGxFM2ZpbEp6NDVCb1R5ZHl4cnhjS3FvODBEdFdHMWs4bzRoR2VtYk5vZkV4ODVfT0U0MGhlZkhINlhqc09YSFpJaVpTS0pjLVdEMTg5OXcxamt4eG9zMw?oc=5 · https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTkttU0ZaQ2M4d2hUd21GYVZxRXdqME5JU3pMakNuaHhDRkR6c245ay0wck9PNkZGTnYzVkZKaVduNm80UmhNVW5ZcG80UDF3dDVQLWdWZWpCSGVnZXVSS2NPUC1FTW1OX3VyaTN3anJZdDhDazVGWm5xYlN5UGQtVkpGdzM0TTZjM2thZnBVN1lKWGNpY3RNQmdzMzRjX3dISGV0SHN5Y0NHN1hqNE5XOU1Qd2Yyc3VSNnQwTFJObnY?oc=5 · https://news.google.com/rss/articles/CBMiqAFBVV95cUxOVXV1OUZSd0VlMXJ6eWdMTUYtV0lPaFlBaTZvd1YtMHB1N0Rrc0NOSjhlbThBTzVlUHdUWGdTSHR6Q3lxSDBPcTd3T1JaZUhsSU5HZnVibENmdGg5R29ucmN6QUY0dDdYa2tjZkdQMktHaGx1US1wWlAxLWFIdVJ1MWIzQ0pVREMycW0xcnoyU3NYU3ZySXo2RXh3Wmo0UHFfUnFacG1ybFfSAa4BQVVfeXFMTjFOR1BBMWJnNGVJTWMzT3ZsR01GWmUxZERSSlB0UzJTdDAwQkZnMkFZZFZNeE9QQ1JSYWI4SEwzcGxJNzhWbGx3LUVtN3l5VVlmN2ppdWdheHlSb1N0UFZzMTlOdzdLV0l2QXhNeW9oU3hvY1dCZGxjeWF2ei1TejdFNWFYa1A4b1N1LU44b05rQURZWUhPNzhxQ0tqbUgzVmRzeExvNy1DYnBreFNR?oc=5 · https://news.google.com/rss/articles/CBMipwFBVV95cUxQZEVSdkFXVzRWbE1feWJGQnFGY3d2NVVzcVBmX25QbTNpcGktczNNMW5KY2VCZ2xwaks0dFIwZTI2NUFCeFQwWXREWFJzRm9WaGttTHpWOFgzWGFTU2VXTG5JRUdScmZDUE54UHRYcHRBMDdpZS1GMkVRYllLSVNPSFVrdTU3LUJqUTd0ZlMtMjQtaTNvVVBGUXhQWmZ6SUZBSngxZkN2NA?oc=5 · https://news.google.com/rss/articles/CBMivwFBVV95cUxPUnEzX0txOGtsUkpVTFdlRzBCN3dmSi1oNTNlcVlJOUN1ejUwaWp5YVZGUVJtZURfSW9TY2dXMC0yYVg2bU5PeHNYUmFkRHFtZ2F1R3B6S1M2RHhoREgtVTU0ZE53ckZsS3NLU3piam1jTkdEcUNQTkRPcjZmQUkwa0p4bDgzb1phWEFrU3dNWXp6ckhNRHhieTJfcDR3bnI2NFpyemtVX3VwU1A1Z29pblU5bzVmSC0tQWh4ZW1RYw?oc=5 · https://news.google.com/rss/articles/CBMimwFBVV95cUxPODlrZF9hTHl0ZGJPSGVaR2lmaWZMU3U3OHpfZmcxdVRSbXFJLTMtQjNHLVM0dDlBTWRxUVFiQ0hGLThHX1pBS3k4UVBQcUNUX0x5cVZPUU9vcFg1VTlCczQ0c1VSR2FyMmxvOE9sZGNBSWs3TmJXM01BVWJDbHJ5Q2ozdHpQNkZ2MWlLYU5rS2dBZUdMSE8tSEZmaw?oc=5
+**Young people fear AI is taking their jobs. Evidence suggests they're right**
+Covered by 7 source(s) · Score: 76.0
+Best source link: https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/
+All coverage: https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/ · https://news.google.com/rss/articles/CBMizwFBVV95cUxQS3U5U2U0TmN1ZXVMVjNOZHBrbEE3dWY3SDNaSHUwSGlSN2JrQkFPWFBtbURjZ0UtSUp5TVh6QlplZk92SnFGZHNubHJ2eE04WHl6aWRaZm9TeUVsVkhjQ1ptUXJwN2trcDR3QVJSXzljdDltV2xDdmFZSkYzcmkwa1I0TTNMc1FIOFVwZjY5U3U5S0ZkOTFrM1h3aS01N3BqRTB5T182VERqQi1uckNYaXZLU2VMejVXNmNFd1FWOE5sSG90RmM0emEyWW1IQ00?oc=5 · https://news.google.com/rss/articles/CBMitwFBVV95cUxPVy1MdHZITDRVbDI3UGo2YWVRZl9MT3ZzZ1hSdjlwRE1aZ200MTMxT1ptSkdwOFVKMTFfdjFUT21vMXE5WXkxUFpTWGk3b2VsWlZIUkZCRFZ5cWtTZlYtNDJuSE9HNUNPVWstT3M1Ukl3a0NnaFM1OGZBXzdGR2RCSnBIWFhjMUZRNVJEOXFyUkp2TS1YRTVycGhsS0d3UGZWaUp0TExwZ3FQa1piVE9kOVhBTnJlUkU?oc=5 · http://www.streetinsider.com/Reuters/Young+people+fear+AI+is+taking+their+jobs.+Mounting+evidence+suggests+theyre+right/27497720.html · https://news.google.com/rss/articles/CBMiO0FVX3lxTFBrNjRCWXdheTVLQ3ZkenpEcllMT0VRNi16cXg1bXhpN2Fjdy15anFTRE1zaHVpX0NQU1dV?oc=5 · https://www.dawn.com/news/2052357/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-right · https://news.google.com/rss/articles/CBMid0FVX3lxTE5oUHlYT2NuYU1vMVBOSHlEM211ZG85NDQyazAtbjlVX0dZU1pWUzVUdEcwVjMtUHE1R2NTcWxGRmRtN1l1Mno1V0gtREFmc0pjemt5ZzRVdzhpVjVXRnM1bENlVFg4OVdmZUE1dXptanFQdTUwV1Z3?oc=5
 
 ## 🤯 Most Interesting / Real-World AI Uses
 1. **Anthropic Wants to Solve Biology. It Needs Scientists’ Help** — science angle
@@ -25,12 +25,12 @@ All coverage: https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFQya3E1OXN0T
    https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/
 
 ## 📊 Top 10 Stories This Week (ranked)
-1. **OpenAI’s Leaders Are Pushing for a New Federal Agency to Regulate AI Tech - Broadband Breakfast** — Sam Altman News — Score 73
-   https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFQya3E1OXN0TzBQSjRNTWRlRFlnWFFUaF8wY2RmN2tkT2JjZkhqN3U0aEQtQktlbmFfaE9ncnJLZ3pCWXVuaWZDWU1EaWJ5QnZ5a1pjZjlQcU9qMzRHdkNZVUN4bU50QXdlcmE4dDdKY2E3aEVUejNJTDQySF9hbmFjVE5qTkZOVE9jWTRFcGpWbGhkd3NqdTFTMFdHbVc1Ym5VN2ZPdw?oc=5
-2. **Adobe launches AI agent to help brands sell via personal shopping agents - Reuters** — AI Agents — Score 72
-   https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmdqcEdjZDFydE01aW9JeElDNFdtVnBtbldOc3huaEN2cWpnZHdjQWpoUUkwZjZxTjUtdWN1aGpMTFh6eExwUG5YQWMtMmFiYXVRZ3A4OXFQRjdpVEIyLU9GMVlNM1lYc00zeThlcXpWcjVoUXRhUzY1a0pUckZ3Z2VyZ2xHS0VhWjJ2M1dBR1IyQzV0UHVNQVhLR3NoWlc2WThDZkRYak8wYnBIQmY3OGVkLVk?oc=5
-3. **Young people fear AI is taking their jobs. Evidence suggests they're right** — Hacker News new — Score 66.0
+1. **Young people fear AI is taking their jobs. Evidence suggests they're right** — Hacker News new — Score 76.0
    https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/
+2. **OpenAI’s Leaders Are Pushing for a New Federal Agency to Regulate AI Tech - Broadband Breakfast** — Sam Altman News — Score 73
+   https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFQya3E1OXN0TzBQSjRNTWRlRFlnWFFUaF8wY2RmN2tkT2JjZkhqN3U0aEQtQktlbmFfaE9ncnJLZ3pCWXVuaWZDWU1EaWJ5QnZ5a1pjZjlQcU9qMzRHdkNZVUN4bU50QXdlcmE4dDdKY2E3aEVUejNJTDQySF9hbmFjVE5qTkZOVE9jWTRFcGpWbGhkd3NqdTFTMFdHbVc1Ym5VN2ZPdw?oc=5
+3. **Adobe launches AI agent to help brands sell via personal shopping agents - Reuters** — AI Agents — Score 72
+   https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmdqcEdjZDFydE01aW9JeElDNFdtVnBtbldOc3huaEN2cWpnZHdjQWpoUUkwZjZxTjUtdWN1aGpMTFh6eExwUG5YQWMtMmFiYXVRZ3A4OXFQRjdpVEIyLU9GMVlNM1lYc00zeThlcXpWcjVoUXRhUzY1a0pUckZ3Z2VyZ2xHS0VhWjJ2M1dBR1IyQzV0UHVNQVhLR3NoWlc2WThDZkRYak8wYnBIQmY3OGVkLVk?oc=5
 4. **Young viewers are losing interest in AI-made content** — Hacker News AI — Score 58.2
    https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/
 5. **Ask HN: How do you deal with AI anxiety?** — Hacker News AI — Score 53.1
@@ -54,7 +54,7 @@ All coverage: https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFQya3E1OXN0T
 - **Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’** — https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2643
+- Total stories tracked: 2600
 - Most active topic: models
 - Busiest category: AI General News
 
