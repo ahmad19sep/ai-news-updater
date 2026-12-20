@@ -33,18 +33,18 @@ All coverage: https://www.reuters.com/business/world-at-work/young-people-fear-a
    https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmdqcEdjZDFydE01aW9JeElDNFdtVnBtbldOc3huaEN2cWpnZHdjQWpoUUkwZjZxTjUtdWN1aGpMTFh6eExwUG5YQWMtMmFiYXVRZ3A4OXFQRjdpVEIyLU9GMVlNM1lYc00zeThlcXpWcjVoUXRhUzY1a0pUckZ3Z2VyZ2xHS0VhWjJ2M1dBR1IyQzV0UHVNQVhLR3NoWlc2WThDZkRYak8wYnBIQmY3OGVkLVk?oc=5
 4. **Young viewers are losing interest in AI-made content** — Hacker News AI — Score 58.2
    https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/
-5. **Ask HN: How do you deal with AI anxiety?** — Hacker News AI — Score 53.1
+5. **Satya Nadella AI - WV News** — Satya Nadella News — Score 56
+   https://news.google.com/rss/articles/CBMioAFBVV95cUxPREZmekFjWXdrZVZfQW9maTV5Z1ROUnJidDJabnJPS0VFQkQ5c09wSHNLUWY1S1doWkxHSExHdUVhaDRoNVZ2c3RJMks1M0JLLVpmVVlWcG1ZSjl1M1d0cWlBaERTbXk5WmxJUGpUYTViYzFEbUFyMjMwMzhrRFRTZFN1UVEwUW9zdlZaZmtRekxOUHA0dWc2Ykh3QmpMMFFX?oc=5
+6. **Ask HN: How do you deal with AI anxiety?** — Hacker News AI — Score 53.1
    https://news.ycombinator.com/item?id=50890747
-6. **Microsoft's Satya Nadella Just Poked a Hole in Wall Street's Trillion-Dollar AI Spending Spree - 24/7 Wall St.** — Satya Nadella News — Score 53
+7. **Microsoft's Satya Nadella Just Poked a Hole in Wall Street's Trillion-Dollar AI Spending Spree - 24/7 Wall St.** — Satya Nadella News — Score 53
    https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFlSc3ZhQXNGZ0VnanB5a0dFWjJuWl9TQ19SeDhLMFhfQkM1b2hfWWhDX1g5TXFENGtUSGdGVkhYR2d4VGlTbVZvTFZqQXJoM1hTcmo0VVo4b2NzMmJNS1lQdy1vZWhWbjNyNjlvRzczWkI2QXNBMGx3dEF2ZFA5SlBLQS1mbTVybl9IVTZINzlqTGVvMHFCNHc4c3h4WHVBdG5PSHZXMnJNcDlUOU1aX2YtbzJ5T3N0c0N2OVBla19QZDg1MmZRaTBOWGVsTjZIVUE?oc=5
-7. **Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp - Reuters** — AI Agents — Score 52
+8. **Meta launches Muse AI agent in India, days after booting rival agents off WhatsApp - Reuters** — AI Agents — Score 52
    https://news.google.com/rss/articles/CBMixAFBVV95cUxNUTk2U21zNTJ3MU9odTI4ZXBJVW1UTXlxU3NOZjJ1Z0cxZHZyVzVoOHRYNGRiVDZvNkNFblFlUHVHZERtQmozLXB5ZUZhQlVCQm5qR0lMMDM0TDRvb1d0ck0zZzd5QXRsZjJRUWdUZElHUXdtQWFSZ0xmdmkzZTlCQmdBeFJaUDYyZFR4SHVDTkU0X2p0VEt5RmFPaVBlSU84ajVlc1JnS3NjaXNpWnZabGlHbjBwbFNQYUVndnNYTWttQzB3?oc=5
-8. **Using AI to study bee hairs? 'Big-Bee' project seeks to help scientists fight pollinator's decline - East Bay Times** — Using AI To... — Score 51
+9. **Using AI to study bee hairs? 'Big-Bee' project seeks to help scientists fight pollinator's decline - East Bay Times** — Using AI To... — Score 51
    https://news.google.com/rss/articles/CBMiogFBVV95cUxNTmhYS25TNDE1WWhlOGo0M01YV3dWWDYwMnN1YVVwZFdzZEg4aU1ZOGJJcFFMRzNfb2VEZzVmU1pLemxtYnNQUVhhUGFwZHJnUF92dDNibUhIb01HZHRJUmJBQWZ4X1dmQ1VMdVRUVDhHYXF4TmR4SndwZGRsckROLW5GbHhyMXBrOTJmMkV3d0I0bnRHc1BTMHRFQm9ieGZwa1E?oc=5
-9. **Microsoft’s AI Copilot Passes 80 Million Active Weekly Users - Bloomberg** — Microsoft AI — Score 50
+10. **Microsoft’s AI Copilot Passes 80 Million Active Weekly Users - Bloomberg** — Microsoft AI — Score 50
    https://news.google.com/rss/articles/CBMisAFBVV95cUxQT3RSbl9FRThlMGNvcnNmTUd5YnVuckpNU055SlFYQXRGMi1iWHBRYW11S2hOejgzc2xMMVVOWElPZzRNdUtTeDI2UzMxRzhvajNoamdQY2JHd0FuOE15YlRVZXFGbGo0SGxaZXVScm01aW9xTVlob19kNzZORWlyOW1Vc3NuTHNjSHlCWFNZOGJFQ3o2YXJXVzhUdWVrV0VRS2JGaE90X0ZMUTUwSUxMMw?oc=5
-10. **Lakshadweep students to get Kerala's AI-enabled entrance coaching programme** — thehawk_in — Score 48
-   https://www.thehawk.in/news/education-and-literature/lakshadweep-students-to-get-keralas-ai-enabled-entrance-coaching-programme
 
 ## 🧪 AI in Science Highlights
 - **Anthropic Wants to Solve Biology. It Needs Scientists’ Help** — https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/
@@ -54,7 +54,7 @@ All coverage: https://www.reuters.com/business/world-at-work/young-people-fear-a
 - **‘Alien genius’: OpenAI’s latest maths claims stun researchers** — https://www.nature.com/articles/d41586-026-04079-8
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2687
+- Total stories tracked: 2754
 - Most active topic: models
 - Busiest category: AI General News
 
