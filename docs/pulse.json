@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T21:23:39.809713+00:00",
+  "generated_at": "2026-12-20T05:07:56.439343+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 21,
+      "hackernews": 26,
       "youtube": 106
     },
     "llm_provider": null
@@ -47,11 +47,6 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
-          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=s-eBsbzHglg",
           "signal": "Gemini can save your Life in an Apocalypse #gemini #google #ai #deepseek #claude #chatgpt"
         },
@@ -59,6 +54,39 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=X6yOMQqyxbE",
           "signal": "Gemini Did Something TERRIFYING When Humans Disappeared! #ai  #gemini  #deepseek  #claude  #chatgpt"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
+          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "linkedin_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=50968353",
+          "signal": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code"
         }
       ],
       "content_ideas": []
@@ -138,8 +166,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HchyMFXqvus",
-          "signal": "ChatGPT just dropped a nuke.."
+          "url": "https://www.youtube.com/watch?v=WaHulMewrvo",
+          "signal": "chatgpt CANNOT be real bro 😭😭🙏🙏🙏(recipe in desc)#funny  #fyp #chatgpt #jokes  #memes #steak #comedy"
         }
       ],
       "content_ideas": []
@@ -172,34 +200,6 @@
       "content_ideas": []
     },
     {
-      "name": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews",
-        "linkedin_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50968353",
-          "signal": "Tell HN: Opus 5.5 refuses to work on any \"biology-adjacent\" code"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "Lies, damned lies, and AI benchmarks",
       "category": "use_case",
       "momentum": "rising",
@@ -222,6 +222,77 @@
           "platform": "hackernews",
           "url": "https://hamel.dev/blog/posts/benchmarks/",
           "signal": "Lies, damned lies, and AI benchmarks"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://dumpclaude.com/",
+          "signal": "Cancel Claude and Keep AI Research Open"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://twitter.com/ylecun/status/2134295429923676256",
+          "signal": "It's Time to Declaude"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=DJRuhT66wek",
+          "signal": "Paid AI Tools Bhool Jao! Google Ke Ye 5 Tools Dekho 🔥#velifloxai#canva #claude"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=mMGeqz0qcWo",
+          "signal": "This Is the BEST FREE Claude Feature Ever Released (Duet and $500 Every Week)"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Tell HN: LinkedIn is resorting to fraud to sell premium",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "linkedin_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=50968901",
+          "signal": "Tell HN: LinkedIn is resorting to fraud to sell premium"
         }
       ],
       "content_ideas": []
@@ -308,21 +379,19 @@
       "content_ideas": []
     },
     {
-      "name": "AI companies said the quiet part out loud",
+      "name": "Notes from atop the A.I. summit",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
       "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 8,
+      "best_format": "short",
+      "video_worthy": 9,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -330,45 +399,23 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://coryalthoff.com/essays/ai-companies-finally-said-the-quiet-part-out-loud",
-          "signal": "AI companies said the quiet part out loud"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Muse Video 2",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 5,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
+          "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+          "signal": "Notes from atop the A.I. summit"
+        },
         {
           "platform": "hackernews",
-          "url": "https://dev.meta.ai/models/muse-video",
-          "signal": "Muse Video 2"
+          "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
+          "signal": "Notes from Atop the AI Summit"
         }
       ],
       "content_ideas": []
-    },
+    }
+  ],
+  "rising_tools": [
     {
       "name": "Claude",
       "category": "tool_launch",
-      "momentum": "cooling",
+      "momentum": "rising",
       "platforms": [
         "hackernews",
         "youtube"
@@ -379,7 +426,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 5,
+      "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
@@ -387,19 +434,27 @@
       "sources": [
         {
           "platform": "hackernews",
+          "url": "https://dumpclaude.com/",
+          "signal": "Cancel Claude and Keep AI Research Open"
+        },
+        {
+          "platform": "hackernews",
           "url": "https://twitter.com/ylecun/status/2134295429923676256",
           "signal": "It's Time to Declaude"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=5deWLWADFDk",
-          "signal": "Препод нажал одну кнопку — и я запаниковал 💀 #Claude #Word #Нейросети #Shorts"
+          "url": "https://www.youtube.com/watch?v=DJRuhT66wek",
+          "signal": "Paid AI Tools Bhool Jao! Google Ke Ye 5 Tools Dekho 🔥#velifloxai#canva #claude"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=mMGeqz0qcWo",
+          "signal": "This Is the BEST FREE Claude Feature Ever Released (Duet and $500 Every Week)"
         }
       ],
       "content_ideas": []
-    }
-  ],
-  "rising_tools": [
+    },
     {
       "name": "Gemini",
       "category": "tool_launch",
@@ -434,11 +489,6 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
-          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=s-eBsbzHglg",
           "signal": "Gemini can save your Life in an Apocalypse #gemini #google #ai #deepseek #claude #chatgpt"
         },
@@ -446,6 +496,11 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=X6yOMQqyxbE",
           "signal": "Gemini Did Something TERRIFYING When Humans Disappeared! #ai  #gemini  #deepseek  #claude  #chatgpt"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
+          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
         }
       ],
       "content_ideas": []
@@ -498,41 +553,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HchyMFXqvus",
-          "signal": "ChatGPT just dropped a nuke.."
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "cooling",
-      "platforms": [
-        "hackernews",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 5,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://twitter.com/ylecun/status/2134295429923676256",
-          "signal": "It's Time to Declaude"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=5deWLWADFDk",
-          "signal": "Препод нажал одну кнопку — и я запаниковал 💀 #Claude #Word #Нейросети #Shorts"
+          "url": "https://www.youtube.com/watch?v=WaHulMewrvo",
+          "signal": "chatgpt CANNOT be real bro 😭😭🙏🙏🙏(recipe in desc)#funny  #fyp #chatgpt #jokes  #memes #steak #comedy"
         }
       ],
       "content_ideas": []
