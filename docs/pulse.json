@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:25:21.085237+00:00",
+  "generated_at": "2026-12-20T21:39:44.782165+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 24,
+      "hackernews": 19,
       "youtube": 106
     },
     "llm_provider": null
@@ -37,56 +37,6 @@
           "platform": "hackernews",
           "url": "https://news.ycombinator.com/item?id=50968353",
           "signal": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Gemini",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-          "signal": "Gemini Helium"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=x_dgVb9g-xg",
-          "signal": "Biggest AI Tools You NEED to Know! 🤯🔥 #AITools #FreeAI #Shorts #Ai#chatgpt #gemini #growth"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=s-eBsbzHglg",
-          "signal": "Gemini can save your Life in an Apocalypse #gemini #google #ai #deepseek #claude #chatgpt"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=X6yOMQqyxbE",
-          "signal": "Gemini Did Something TERRIFYING When Humans Disappeared! #ai  #gemini  #deepseek  #claude  #chatgpt"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
-          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
         }
       ],
       "content_ideas": []
@@ -161,40 +111,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=5k_-NL3LLDM",
-          "signal": "This ChatGPT 6.3 Astra hack feels illegal"
+          "url": "https://www.youtube.com/watch?v=HnElLzWLKyU",
+          "signal": "ChatGPT 更新太快跟不上？2026 年底 7 大新功能，20 分鐘保姆級教學一次補齊"
         },
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
           "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Muse Glimmer 1.5",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://dev.meta.ai/models/muse-glimmer",
-          "signal": "Muse Glimmer 1.5"
         }
       ],
       "content_ideas": []
@@ -239,7 +162,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
+      "pillar": "explainer",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -261,98 +184,17 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=qzQT1K8Z0yM",
           "signal": "Someone Built Claude Code, but for Hacking"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Notes from atop the A.I. summit",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-          "signal": "Notes from atop the A.I. summit"
         },
         {
-          "platform": "hackernews",
-          "url": "https://idlewords.com/2026/12/notes_from_atop_the_ai_summit.htm",
-          "signal": "Notes from Atop the AI Summit"
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=lLGg7tiZ6dY",
+          "signal": "Claude Can Now Watch YouTube Tutorials For You (Free Tool)"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Ask HN: Should HN have its own /meet page?",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50950472",
-          "signal": "Ask HN: Should HN have its own /meet page?"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Ask HN: What is the point of LICENCE in the AI age?",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50954030",
-          "signal": "Ask HN: What is the point of LICENCE in the AI age?"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "I resigned from Google today. I ran the AI interpretability team for 3",
+      "name": "Ask HN: Future of AI?",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -372,8 +214,35 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://twitter.com/NeelNanda5/status/2134011578966216936",
-          "signal": "I resigned from Google today. I ran the AI interpretability team for 3 years"
+          "url": "https://news.ycombinator.com/item?id=50977135",
+          "signal": "Ask HN: Future of AI?"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "3FS: High Performance Distributed Filesystem",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 6,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://github.com/deepseek-ai/3fs",
+          "signal": "3FS: High Performance Distributed Filesystem"
         }
       ],
       "content_ideas": []
@@ -406,6 +275,132 @@
         }
       ],
       "content_ideas": []
+    },
+    {
+      "name": "Gemini",
+      "category": "tool_launch",
+      "momentum": "cooling",
+      "platforms": [
+        "facebook_inferred",
+        "instagram_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 4,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=x_dgVb9g-xg",
+          "signal": "Biggest AI Tools You NEED to Know! 🤯🔥 #AITools #FreeAI #Shorts #Ai#chatgpt #gemini #growth"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=s-eBsbzHglg",
+          "signal": "Gemini can save your Life in an Apocalypse #gemini #google #ai #deepseek #claude #chatgpt"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=X6yOMQqyxbE",
+          "signal": "Gemini Did Something TERRIFYING When Humans Disappeared! #ai  #gemini  #deepseek  #claude  #chatgpt"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
+          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Google releases an open-source tool that reduces coding agent token us",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 4,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
+          "signal": "Google releases an open-source tool that reduces coding agent token usage"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Young people fear AI taking their jobs. Mounting evidence suggests the",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "linkedin_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 4,
+      "pillar": "practical_earning",
+      "best_format": "long_form",
+      "video_worthy": 3,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
+          "signal": "Young people fear AI taking their jobs. Mounting evidence suggests they're right"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attack",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 3,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
+          "signal": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks"
+        }
+      ],
+      "content_ideas": []
     }
   ],
   "rising_tools": [
@@ -421,7 +416,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
+      "pillar": "explainer",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -443,56 +438,11 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=qzQT1K8Z0yM",
           "signal": "Someone Built Claude Code, but for Hacking"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Gemini",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-          "signal": "Gemini Helium"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=x_dgVb9g-xg",
-          "signal": "Biggest AI Tools You NEED to Know! 🤯🔥 #AITools #FreeAI #Shorts #Ai#chatgpt #gemini #growth"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=s-eBsbzHglg",
-          "signal": "Gemini can save your Life in an Apocalypse #gemini #google #ai #deepseek #claude #chatgpt"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=X6yOMQqyxbE",
-          "signal": "Gemini Did Something TERRIFYING When Humans Disappeared! #ai  #gemini  #deepseek  #claude  #chatgpt"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
-          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
+          "url": "https://www.youtube.com/watch?v=lLGg7tiZ6dY",
+          "signal": "Claude Can Now Watch YouTube Tutorials For You (Free Tool)"
         }
       ],
       "content_ideas": []
@@ -540,13 +490,57 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=5k_-NL3LLDM",
-          "signal": "This ChatGPT 6.3 Astra hack feels illegal"
+          "url": "https://www.youtube.com/watch?v=HnElLzWLKyU",
+          "signal": "ChatGPT 更新太快跟不上？2026 年底 7 大新功能，20 分鐘保姆級教學一次補齊"
         },
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
           "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Gemini",
+      "category": "tool_launch",
+      "momentum": "cooling",
+      "platforms": [
+        "facebook_inferred",
+        "instagram_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 4,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=x_dgVb9g-xg",
+          "signal": "Biggest AI Tools You NEED to Know! 🤯🔥 #AITools #FreeAI #Shorts #Ai#chatgpt #gemini #growth"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=s-eBsbzHglg",
+          "signal": "Gemini can save your Life in an Apocalypse #gemini #google #ai #deepseek #claude #chatgpt"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=X6yOMQqyxbE",
+          "signal": "Gemini Did Something TERRIFYING When Humans Disappeared! #ai  #gemini  #deepseek  #claude  #chatgpt"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zKg110g9D1w",
+          "signal": "Make 7+ Minute Long AI Videos Using Gemini (100% FREE) 🔥"
         }
       ],
       "content_ideas": []
