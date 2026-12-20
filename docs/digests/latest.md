@@ -1,4 +1,4 @@
-# 🗞️ AI THIS WEEK — 12 Dec 2026 to 19 Dec 2026
+# 🗞️ AI THIS WEEK — 13 Dec 2026 to 20 Dec 2026
 
 ## 🔥 Biggest Story of the Week
 **OpenAI’s Leaders Are Pushing for a New Federal Agency to Regulate AI Tech - Broadband Breakfast**
@@ -29,10 +29,10 @@ All coverage: https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFQya3E1OXN0T
    https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFQya3E1OXN0TzBQSjRNTWRlRFlnWFFUaF8wY2RmN2tkT2JjZkhqN3U0aEQtQktlbmFfaE9ncnJLZ3pCWXVuaWZDWU1EaWJ5QnZ5a1pjZjlQcU9qMzRHdkNZVUN4bU50QXdlcmE4dDdKY2E3aEVUejNJTDQySF9hbmFjVE5qTkZOVE9jWTRFcGpWbGhkd3NqdTFTMFdHbVc1Ym5VN2ZPdw?oc=5
 2. **Adobe launches AI agent to help brands sell via personal shopping agents - Reuters** — AI Agents — Score 72
    https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmdqcEdjZDFydE01aW9JeElDNFdtVnBtbldOc3huaEN2cWpnZHdjQWpoUUkwZjZxTjUtdWN1aGpMTFh6eExwUG5YQWMtMmFiYXVRZ3A4OXFQRjdpVEIyLU9GMVlNM1lYc00zeThlcXpWcjVoUXRhUzY1a0pUckZ3Z2VyZ2xHS0VhWjJ2M1dBR1IyQzV0UHVNQVhLR3NoWlc2WThDZkRYak8wYnBIQmY3OGVkLVk?oc=5
-3. **Young viewers are losing interest in AI-made content** — Hacker News AI — Score 58.2
-   https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/
-4. **Young people fear AI is taking their jobs. Evidence suggests they're right** — Hacker News new — Score 56.0
+3. **Young people fear AI is taking their jobs. Evidence suggests they're right** — Hacker News new — Score 66.0
    https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/
+4. **Young viewers are losing interest in AI-made content** — Hacker News AI — Score 58.2
+   https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/
 5. **Ask HN: How do you deal with AI anxiety?** — Hacker News AI — Score 53.1
    https://news.ycombinator.com/item?id=50890747
 6. **Microsoft's Satya Nadella Just Poked a Hole in Wall Street's Trillion-Dollar AI Spending Spree - 24/7 Wall St.** — Satya Nadella News — Score 53
@@ -54,7 +54,7 @@ All coverage: https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFQya3E1OXN0T
 - **Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’** — https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2625
+- Total stories tracked: 2643
 - Most active topic: models
 - Busiest category: AI General News
 
