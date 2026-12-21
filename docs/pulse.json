@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T21:39:44.782165+00:00",
+  "generated_at": "2026-12-21T05:45:31.793220+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 19,
+      "hackernews": 20,
       "youtube": 106
     },
     "llm_provider": null
@@ -37,33 +37,6 @@
           "platform": "hackernews",
           "url": "https://news.ycombinator.com/item?id=50968353",
           "signal": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Expanding our safeguards on AI research",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research",
-          "signal": "Expanding our safeguards on AI research"
         }
       ],
       "content_ideas": []
@@ -111,13 +84,50 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HnElLzWLKyU",
-          "signal": "ChatGPT 更新太快跟不上？2026 年底 7 大新功能，20 分鐘保姆級教學一次補齊"
+          "url": "https://www.youtube.com/watch?v=boht2U-7DXk",
+          "signal": "Prank with ChatGPT 😬 | #shorts #prank"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+          "url": "https://www.youtube.com/watch?v=WaHulMewrvo",
+          "signal": "chatgpt CANNOT be real bro 😭😭🙏🙏🙏(recipe in desc)#funny  #fyp #chatgpt #jokes  #memes #steak #comedy"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "signal": "Anthropic to block Claude from being used to pretrain new AI models"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://dumpclaude.com/",
+          "signal": "Cancel Claude and Keep AI Research Open"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://twitter.com/ylecun/status/2134295429923676256",
+          "signal": "It's Time to Declaude"
         }
       ],
       "content_ideas": []
@@ -151,44 +161,28 @@
       "content_ideas": []
     },
     {
-      "name": "Claude",
-      "category": "tool_launch",
+      "name": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Crypto",
+      "category": "use_case",
       "momentum": "rising",
       "platforms": [
-        "hackernews",
-        "youtube"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "explainer",
+      "pillar": "discovery",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
-        "affiliate_likely": true,
+        "affiliate_likely": false,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://dumpclaude.com/",
-          "signal": "Cancel Claude and Keep AI Research Open"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://twitter.com/ylecun/status/2134295429923676256",
-          "signal": "It's Time to Declaude"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=qzQT1K8Z0yM",
-          "signal": "Someone Built Claude Code, but for Hacking"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=lLGg7tiZ6dY",
-          "signal": "Claude Can Now Watch YouTube Tutorials For You (Free Tool)"
+          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
+          "signal": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"
         }
       ],
       "content_ideas": []
@@ -206,7 +200,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 9,
+      "video_worthy": 10,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -233,7 +227,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 6,
+      "video_worthy": 8,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -248,20 +242,18 @@
       "content_ideas": []
     },
     {
-      "name": "Muse Video 2",
+      "name": "EY study: 58% employees say checking the output of AI agents takes mor",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
       "pillar": "discovery",
-      "best_format": "reel",
+      "best_format": "short",
       "video_worthy": 5,
       "monetization": {
         "affiliate_likely": false,
@@ -270,8 +262,35 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://dev.meta.ai/models/muse-video",
-          "signal": "Muse Video 2"
+          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+          "signal": "EY study: 58% employees say checking the output of AI agents takes more effort"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "OpenAI halts AI experiment after agents begin pursuing own goals",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 5,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
+          "signal": "OpenAI halts AI experiment after agents begin pursuing own goals"
         }
       ],
       "content_ideas": []
@@ -374,10 +393,12 @@
         }
       ],
       "content_ideas": []
-    },
+    }
+  ],
+  "rising_tools": [
     {
-      "name": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attack",
-      "category": "use_case",
+      "name": "Claude",
+      "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
         "hackernews"
@@ -388,42 +409,17 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 3,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.manifold.security/blog/chicane-open-source-web-decoy",
-          "signal": "Manifold Open-Sources Chicane to Help Defend Against AI-Powered Attacks"
-        }
-      ],
-      "content_ideas": []
-    }
-  ],
-  "rising_tools": [
-    {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
       },
       "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "signal": "Anthropic to block Claude from being used to pretrain new AI models"
+        },
         {
           "platform": "hackernews",
           "url": "https://dumpclaude.com/",
@@ -433,16 +429,6 @@
           "platform": "hackernews",
           "url": "https://twitter.com/ylecun/status/2134295429923676256",
           "signal": "It's Time to Declaude"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=qzQT1K8Z0yM",
-          "signal": "Someone Built Claude Code, but for Hacking"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=lLGg7tiZ6dY",
-          "signal": "Claude Can Now Watch YouTube Tutorials For You (Free Tool)"
         }
       ],
       "content_ideas": []
@@ -490,13 +476,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HnElLzWLKyU",
-          "signal": "ChatGPT 更新太快跟不上？2026 年底 7 大新功能，20 分鐘保姆級教學一次補齊"
+          "url": "https://www.youtube.com/watch?v=boht2U-7DXk",
+          "signal": "Prank with ChatGPT 😬 | #shorts #prank"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+          "url": "https://www.youtube.com/watch?v=WaHulMewrvo",
+          "signal": "chatgpt CANNOT be real bro 😭😭🙏🙏🙏(recipe in desc)#funny  #fyp #chatgpt #jokes  #memes #steak #comedy"
         }
       ],
       "content_ideas": []
