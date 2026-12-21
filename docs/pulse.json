@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T05:45:31.793220+00:00",
+  "generated_at": "2026-12-21T15:31:05.647059+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 20,
+      "hackernews": 26,
       "youtube": 106
     },
     "llm_provider": null
@@ -37,6 +37,43 @@
           "platform": "hackernews",
           "url": "https://news.ycombinator.com/item?id=50968353",
           "signal": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "signal": "Anthropic to block Claude from being used to pretrain new AI models"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://dumpclaude.com/",
+          "signal": "Cancel Claude and Keep AI Research Open"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://twitter.com/ylecun/status/2134295429923676256",
+          "signal": "It's Time to Declaude"
         }
       ],
       "content_ideas": []
@@ -84,50 +121,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=boht2U-7DXk",
-          "signal": "Prank with ChatGPT 😬 | #shorts #prank"
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=WaHulMewrvo",
-          "signal": "chatgpt CANNOT be real bro 😭😭🙏🙏🙏(recipe in desc)#funny  #fyp #chatgpt #jokes  #memes #steak #comedy"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "signal": "Anthropic to block Claude from being used to pretrain new AI models"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://dumpclaude.com/",
-          "signal": "Cancel Claude and Keep AI Research Open"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://twitter.com/ylecun/status/2134295429923676256",
-          "signal": "It's Time to Declaude"
+          "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+          "signal": "Meet Skydive in ChatGPT"
         }
       ],
       "content_ideas": []
@@ -156,6 +156,33 @@
           "platform": "hackernews",
           "url": "https://news.ycombinator.com/item?id=50968901",
           "signal": "Tell HN: LinkedIn is resorting to fraud to sell premium"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Unexpected goal drift during use of an internal model",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+          "signal": "Unexpected goal drift during use of an internal model"
         }
       ],
       "content_ideas": []
@@ -215,6 +242,36 @@
       "content_ideas": []
     },
     {
+      "name": "EY study finds AI value is lost where work hasn’t been redesigned",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred",
+        "linkedin_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 4,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
+          "signal": "EY study finds AI value is lost where work hasn’t been redesigned"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "3FS: High Performance Distributed Filesystem",
       "category": "use_case",
       "momentum": "rising",
@@ -242,33 +299,6 @@
       "content_ideas": []
     },
     {
-      "name": "EY study: 58% employees say checking the output of AI agents takes mor",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 5,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-          "signal": "EY study: 58% employees say checking the output of AI agents takes more effort"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "OpenAI halts AI experiment after agents begin pursuing own goals",
       "category": "use_case",
       "momentum": "rising",
@@ -281,7 +311,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 5,
+      "video_worthy": 7,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -318,11 +348,6 @@
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=x_dgVb9g-xg",
-          "signal": "Biggest AI Tools You NEED to Know! 🤯🔥 #AITools #FreeAI #Shorts #Ai#chatgpt #gemini #growth"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=s-eBsbzHglg",
           "signal": "Gemini can save your Life in an Apocalypse #gemini #google #ai #deepseek #claude #chatgpt"
         },
@@ -330,6 +355,11 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=X6yOMQqyxbE",
           "signal": "Gemini Did Something TERRIFYING When Humans Disappeared! #ai  #gemini  #deepseek  #claude  #chatgpt"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ne98MuoA4T4",
+          "signal": "Gemini’s Free Personal Agent Just Launched (100% Free)"
         },
         {
           "platform": "youtube",
@@ -362,34 +392,6 @@
           "platform": "hackernews",
           "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
           "signal": "Google releases an open-source tool that reduces coding agent token usage"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Young people fear AI taking their jobs. Mounting evidence suggests the",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews",
-        "linkedin_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 4,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
-      "video_worthy": 3,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/",
-          "signal": "Young people fear AI taking their jobs. Mounting evidence suggests they're right"
         }
       ],
       "content_ideas": []
@@ -476,13 +478,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=boht2U-7DXk",
-          "signal": "Prank with ChatGPT 😬 | #shorts #prank"
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=WaHulMewrvo",
-          "signal": "chatgpt CANNOT be real bro 😭😭🙏🙏🙏(recipe in desc)#funny  #fyp #chatgpt #jokes  #memes #steak #comedy"
+          "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+          "signal": "Meet Skydive in ChatGPT"
         }
       ],
       "content_ideas": []
@@ -510,11 +512,6 @@
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=x_dgVb9g-xg",
-          "signal": "Biggest AI Tools You NEED to Know! 🤯🔥 #AITools #FreeAI #Shorts #Ai#chatgpt #gemini #growth"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=s-eBsbzHglg",
           "signal": "Gemini can save your Life in an Apocalypse #gemini #google #ai #deepseek #claude #chatgpt"
         },
@@ -522,6 +519,11 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=X6yOMQqyxbE",
           "signal": "Gemini Did Something TERRIFYING When Humans Disappeared! #ai  #gemini  #deepseek  #claude  #chatgpt"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ne98MuoA4T4",
+          "signal": "Gemini’s Free Personal Agent Just Launched (100% Free)"
         },
         {
           "platform": "youtube",
