@@ -1,4 +1,4 @@
-# 🗞️ AI THIS WEEK — 14 Dec 2026 to 21 Dec 2026
+# 🗞️ AI THIS WEEK — 15 Dec 2026 to 22 Dec 2026
 
 ## 🔥 Biggest Story of the Week
 **Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense - AP News**
@@ -41,10 +41,10 @@ All coverage: https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxW
    https://www.anthropic.com/news/expanding-safeguards-ai-research
 8. **Young viewers are losing interest in AI-made content** — Hacker News AI — Score 58.2
    https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/
-9. **Ask HN: How do you deal with AI anxiety?** — Hacker News AI — Score 53.1
+9. **Sam Altman spends $30 million on a doomsday prep compound - WJLA** — Sam Altman News — Score 56
+   https://news.google.com/rss/articles/CBMizwFBVV95cUxORmw4V2tXemlZdWRKZ0g5N2lCWGg5WVVReG9hM0tJVHFkb2ZqSU42UE1qZzUxWmczMUxRWUJvSFJFSVJ6Z1pVRGUtUlFEaWJ5VDNiaUk5bVlBNFgxYWlvcTRDNFh1cHB6S1Nnd2hXQmg5WlBWN3N2NVdjUWg3T3JmQlZtRXZXdU80bHkyLU9lVDJ0UHRXTjhFclRhZHFSZXhFTUwxajVfamwyeDJVY0haTFpSVXlHYS1IcDczcVZfT0VLX2pZWVVVamcxNHlwc0U?oc=5
+10. **Ask HN: How do you deal with AI anxiety?** — Hacker News AI — Score 53.1
    https://news.ycombinator.com/item?id=50890747
-10. **Microsoft's Satya Nadella Just Poked a Hole in Wall Street's Trillion-Dollar AI Spending Spree - 24/7 Wall St.** — Satya Nadella News — Score 53
-   https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFlSc3ZhQXNGZ0VnanB5a0dFWjJuWl9TQ19SeDhLMFhfQkM1b2hfWWhDX1g5TXFENGtUSGdGVkhYR2d4VGlTbVZvTFZqQXJoM1hTcmo0VVo4b2NzMmJNS1lQdy1vZWhWbjNyNjlvRzczWkI2QXNBMGx3dEF2ZFA5SlBLQS1mbTVybl9IVTZINzlqTGVvMHFCNHc4c3h4WHVBdG5PSHZXMnJNcDlUOU1aX2YtbzJ5T3N0c0N2OVBla19QZDg1MmZRaTBOWGVsTjZIVUE?oc=5
 
 ## 🧪 AI in Science Highlights
 - **Anthropic Wants to Solve Biology. It Needs Scientists’ Help** — https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/
@@ -54,7 +54,7 @@ All coverage: https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxW
 - **Doctors fear AI could hurt patients, but they’re still training it - The Guardian** — https://news.google.com/rss/articles/CBMiekFVX3lxTE95NVhpLVhvX2RvdXpOSVp0cXZNS1hpNUhVTmVldHBTVnIwTFRNRl9WTVdxbEdDT3BGdXU1cmltM1VaRVhRSmxITUY2VVdsQVNXaFZtMHhMdWM2WncxSlNOV2RoSjd6LXFwQmhtd0NqeTRyQUlsZWhnTGN3?oc=5
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2963
+- Total stories tracked: 3096
 - Most active topic: models
 - Busiest category: AI General News
 
