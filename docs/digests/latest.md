@@ -27,14 +27,14 @@ All coverage: https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxW
 ## 📊 Top 10 Stories This Week (ranked)
 1. **Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense - AP News** — Satya Nadella News — Score 166
    https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxWlI0MnpHaTVGcFBBckpfNy1FS3JObDl5M3ZVeWJ5b2xEVHM5Z1ZGMTRvTzl3a0tSUWJiY19oa1QyOWd2anlnOHZDa3FOdHdKZGcwcU1iUU82Tmx5UzhlTGVPanQ0NTZGNGNVdkg0aU5ERk5Jc1I3TzVEUk1uOHJGckNoRkwzOWo0OGRXdko2N2NWMUo?oc=5
-2. **Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - WSLS** — Jensen Huang News — Score 116
+2. **Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - WSLS** — Jensen Huang News — Score 113
    https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOFBHMlc3N3Q2MDlicVpxbjdLbTNBRHZBVEdQeExqa3FsNUVQbXNIWkhFUW5XSXpfN0huZTJKY29fM3MxZGIyLVVHU2ZSN2EwSVZ2VDZJUFA1djI4ZjhQRlc5aE1xOXh0OHFKdW9zSWNTWHZBbkF4eF95VjlybWNBQWphdVg5azhIMklLd2RyVFlFalJYRVZESFFUUDVudGN5UFdFTWpGT1cxVkZTZHNlcWRuS0ZqSHBncEF3NUQ1YnlzWTQ?oc=5
-3. **Satya Nadella AI - WV News** — Satya Nadella News — Score 76
-   https://news.google.com/rss/articles/CBMioAFBVV95cUxPREZmekFjWXdrZVZfQW9maTV5Z1ROUnJidDJabnJPS0VFQkQ5c09wSHNLUWY1S1doWkxHSExHdUVhaDRoNVZ2c3RJMks1M0JLLVpmVVlWcG1ZSjl1M1d0cWlBaERTbXk5WmxJUGpUYTViYzFEbUFyMjMwMzhrRFRTZFN1UVEwUW9zdlZaZmtRekxOUHA0dWc2Ykh3QmpMMFFX?oc=5
-4. **OpenAI’s Leaders Are Pushing for a New Federal Agency to Regulate AI Tech - Broadband Breakfast** — Sam Altman News — Score 73
+3. **OpenAI’s Leaders Are Pushing for a New Federal Agency to Regulate AI Tech - Broadband Breakfast** — Sam Altman News — Score 73
    https://news.google.com/rss/articles/CBMipwFBVV95cUxPcFQya3E1OXN0TzBQSjRNTWRlRFlnWFFUaF8wY2RmN2tkT2JjZkhqN3U0aEQtQktlbmFfaE9ncnJLZ3pCWXVuaWZDWU1EaWJ5QnZ5a1pjZjlQcU9qMzRHdkNZVUN4bU50QXdlcmE4dDdKY2E3aEVUejNJTDQySF9hbmFjVE5qTkZOVE9jWTRFcGpWbGhkd3NqdTFTMFdHbVc1Ym5VN2ZPdw?oc=5
-5. **Young people fear AI is taking their jobs. Evidence suggests they're right** — Hacker News new — Score 73.0
+4. **Young people fear AI is taking their jobs. Evidence suggests they're right** — Hacker News new — Score 73.0
    https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/
+5. **Satya Nadella AI - WV News** — Satya Nadella News — Score 73
+   https://news.google.com/rss/articles/CBMioAFBVV95cUxPREZmekFjWXdrZVZfQW9maTV5Z1ROUnJidDJabnJPS0VFQkQ5c09wSHNLUWY1S1doWkxHSExHdUVhaDRoNVZ2c3RJMks1M0JLLVpmVVlWcG1ZSjl1M1d0cWlBaERTbXk5WmxJUGpUYTViYzFEbUFyMjMwMzhrRFRTZFN1UVEwUW9zdlZaZmtRekxOUHA0dWc2Ykh3QmpMMFFX?oc=5
 6. **Adobe launches AI agent to help brands sell via personal shopping agents - Reuters** — AI Agents — Score 72
    https://news.google.com/rss/articles/CBMitAFBVV95cUxQUmdqcEdjZDFydE01aW9JeElDNFdtVnBtbldOc3huaEN2cWpnZHdjQWpoUUkwZjZxTjUtdWN1aGpMTFh6eExwUG5YQWMtMmFiYXVRZ3A4OXFQRjdpVEIyLU9GMVlNM1lYc00zeThlcXpWcjVoUXRhUzY1a0pUckZ3Z2VyZ2xHS0VhWjJ2M1dBR1IyQzV0UHVNQVhLR3NoWlc2WThDZkRYak8wYnBIQmY3OGVkLVk?oc=5
 7. **Sam Altman spends $30 million on a doomsday prep compound - WJLA** — Sam Altman News — Score 66
@@ -54,7 +54,7 @@ All coverage: https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxW
 - **Doctors fear AI could hurt patients, but they’re still training it - The Guardian** — https://news.google.com/rss/articles/CBMiekFVX3lxTE95NVhpLVhvX2RvdXpOSVp0cXZNS1hpNUhVTmVldHBTVnIwTFRNRl9WTVdxbEdDT3BGdXU1cmltM1VaRVhRSmxITUY2VVdsQVNXaFZtMHhMdWM2WncxSlNOV2RoSjd6LXFwQmhtd0NqeTRyQUlsZWhnTGN3?oc=5
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 3194
+- Total stories tracked: 3305
 - Most active topic: models
 - Busiest category: AI General News
 
