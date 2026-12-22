@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T00:40:18.675353+00:00",
+  "generated_at": "2026-12-22T14:08:44.568802+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,14 +7,14 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 24,
+      "hackernews": 30,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
     {
-      "name": "Unexpected goal drift during use of an internal model",
+      "name": "\"I can't give you that tokenizer\"",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -34,8 +34,53 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-          "signal": "Unexpected goal drift during use of an internal model"
+          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
+          "signal": "\"I can't give you that tokenizer\""
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+          "signal": "Claude won't finish an XSS audit on my own website without “Defense Access”"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "signal": "Anthropic to block Claude from being used to pretrain new AI models"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+          "signal": "Future of Coding, AI &amp; Claude with Anthropic Engineering Team | Lex Fridman Podcast #507"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=g-K97ySUKlk",
+          "signal": "Make FREE 2D Animation AI Video with Claude✅ 2D Animation Video Kaise Banaye🔥Claude Video Generation"
         }
       ],
       "content_ideas": []
@@ -78,18 +123,99 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=boht2U-7DXk",
-          "signal": "Prank with ChatGPT 😬 | #shorts #prank"
+          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=8Xv79Mss3q8",
-          "signal": "ChatGPT update is SCARY 😭"
+          "url": "https://www.youtube.com/watch?v=mFv7qfcNtaw",
+          "signal": "ChatGPT Tutorial for Beginners in 2027 (Step by Step)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=bVdc5NxhKDc",
-          "signal": "ChatGPT Scared Grok 😨💊 #usa"
+          "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+          "signal": "Meet Skydive in ChatGPT"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Unexpected goal drift during use of an internal model",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+          "signal": "Unexpected goal drift during use of an internal model"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Ask HN: Any way we could have an additional, non-AI frontpage?",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=51004044",
+          "signal": "Ask HN: Any way we could have an additional, non-AI frontpage?"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Kimi K3.2 Flash",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+          "signal": "Kimi K3.2 Flash"
         }
       ],
       "content_ideas": []
@@ -117,46 +243,6 @@
           "platform": "hackernews",
           "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
           "signal": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "signal": "Anthropic to block Claude from being used to pretrain new AI models"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-          "signal": "Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=g-K97ySUKlk",
-          "signal": "Make FREE 2D Animation AI Video with Claude✅ 2D Animation Video Kaise Banaye🔥Claude Video Generation"
         }
       ],
       "content_ideas": []
@@ -246,7 +332,7 @@
       "content_ideas": []
     },
     {
-      "name": "Opus 5.6 can't write a tokenizer",
+      "name": "I am not afraid for the future of mathematics",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -266,8 +352,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-          "signal": "Opus 5.6 can't write a tokenizer"
+          "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
+          "signal": "I am not afraid for the future of mathematics"
         }
       ],
       "content_ideas": []
@@ -298,90 +384,54 @@
         }
       ],
       "content_ideas": []
-    },
-    {
-      "name": "I am not afraid for the future of mathematics",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 8,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
-          "signal": "I am not afraid for the future of mathematics"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "OpenAI halts AI experiment after agents begin pursuing own goals",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 8,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.reuters.com/business/openai-halts-ai-experiment-after-agents-begin-pursuing-own-goals-2026-12-21/",
-          "signal": "OpenAI halts AI experiment after agents begin pursuing own goals"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Japan favoured by AI models when tested on open-ended cultural questio",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 4,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.cardiff.ac.uk/news/view/3127077-japan-favoured-by-ai-models-when-tested-on-thousands-of-open-ended-cultural-questions,-study-finds",
-          "signal": "Japan favoured by AI models when tested on open-ended cultural questions"
-        }
-      ],
-      "content_ideas": []
     }
   ],
   "rising_tools": [
+    {
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+          "signal": "Claude won't finish an XSS audit on my own website without “Defense Access”"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
+          "signal": "Anthropic to block Claude from being used to pretrain new AI models"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+          "signal": "Future of Coding, AI &amp; Claude with Anthropic Engineering Team | Lex Fridman Podcast #507"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=g-K97ySUKlk",
+          "signal": "Make FREE 2D Animation AI Video with Claude✅ 2D Animation Video Kaise Banaye🔥Claude Video Generation"
+        }
+      ],
+      "content_ideas": []
+    },
     {
       "name": "Chatgpt",
       "category": "tool_launch",
@@ -420,63 +470,23 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=boht2U-7DXk",
-          "signal": "Prank with ChatGPT 😬 | #shorts #prank"
+          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=8Xv79Mss3q8",
-          "signal": "ChatGPT update is SCARY 😭"
+          "url": "https://www.youtube.com/watch?v=mFv7qfcNtaw",
+          "signal": "ChatGPT Tutorial for Beginners in 2027 (Step by Step)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=bVdc5NxhKDc",
-          "signal": "ChatGPT Scared Grok 😨💊 #usa"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "signal": "Anthropic to block Claude from being used to pretrain new AI models"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-          "signal": "Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=g-K97ySUKlk",
-          "signal": "Make FREE 2D Animation AI Video with Claude✅ 2D Animation Video Kaise Banaye🔥Claude Video Generation"
+          "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
+          "signal": "Meet Skydive in ChatGPT"
         }
       ],
       "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "Unexpected goal drift during use of an internal model — strongest signal this cycle"
+  "tool_of_week_candidate": "\"I can't give you that tokenizer\" — strongest signal this cycle"
 }
