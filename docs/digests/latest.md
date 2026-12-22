@@ -13,16 +13,16 @@ All coverage: https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxW
    https://news.google.com/rss/articles/CBMidEFVX3lxTFBvM0swZFlFMHJjcTljRnV4UU9GRWdBWVNTTkNvWm80TGlCajYzQTFYdXBBWnRuVjhKS3BXMzVtbkV3bEJzbVRBZk9zNzRDck4wQU40NmE3YmNjVmpkN0xDdFB4eE5WN0h4NlNXRWZiU2VQblEt?oc=5
 3. **AI-Powered Health Advice Before Doctor Visits? ChatGPT Launches New Medical Features, Sparking Netizen Discussions That Clinicians Will Face New Pressure - 36Kr** — science angle
    https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yQ3N2ODV5OHNlN3BHMTNuVzdxVkpvNDZyS3lsVmJaU09SanVjNW15WjN0X2FlakdUUEJsZlhOWmFTSnhpNW84V1JabXlQQ2lpZHlZ?oc=5
-4. **Doctors fear AI could hurt patients, but they’re still training it - The Guardian** — science angle
+4. **Banned Doctor Licensed in Florida; GLP-1s Meet Cannabis Cravings; Nurses' AI Strike - MedPage Today** — science angle
+   https://news.google.com/rss/articles/CBMidEFVX3lxTE8yaE9GWFFWcF9EcTFMMDl2MGNUbEI0akdxRlB5blVJUFYxQnBvbmFlVUpTaUlqcTZ2d0N2UHNMWDljaFhtY1N6ME5OLU83Vk5Dc2RhZUNqRjdfSGE5M0lGTzdOZWJaSXcySDhod3FGOXgwbXdw?oc=5
+5. **Doctors fear AI could hurt patients, but they’re still training it - The Guardian** — science angle
    https://news.google.com/rss/articles/CBMiekFVX3lxTE95NVhpLVhvX2RvdXpOSVp0cXZNS1hpNUhVTmVldHBTVnIwTFRNRl9WTVdxbEdDT3BGdXU1cmltM1VaRVhRSmxITUY2VVdsQVNXaFZtMHhMdWM2WncxSlNOV2RoSjd6LXFwQmhtd0NqeTRyQUlsZWhnTGN3?oc=5
-5. **Can AI models think creatively? Scientists fed them fake universes to find out** — 77 upvotes on Reddit/HN
+6. **Can AI models think creatively? Scientists fed them fake universes to find out** — 77 upvotes on Reddit/HN
    https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/
-6. **Scientists give robots glowing skin that lights up with every move** — science angle
+7. **Scientists give robots glowing skin that lights up with every move** — science angle
    https://www.sciencedaily.com/releases/2026/12/261211205618.htm
-7. **Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’** — science angle
+8. **Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’** — science angle
    https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses
-8. **Chinese scientists grow human brain cells on silicon wafers in AI hardware bid** — 2 upvotes on Reddit/HN
-   https://www.scmp.com/news/china/science/article/3378177/chinese-scientists-grow-human-brain-cells-silicon-wafers-ai-hardware-bid
 
 ## 📊 Top 10 Stories This Week (ranked)
 1. **Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense - AP News** — Satya Nadella News — Score 166
@@ -50,11 +50,11 @@ All coverage: https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxW
 - **Anthropic Wants to Solve Biology. It Needs Scientists’ Help** — https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/
 - **AI is changing life on college campuses, adding to concerns about student mental health - Phys.org** — https://news.google.com/rss/articles/CBMidEFVX3lxTFBvM0swZFlFMHJjcTljRnV4UU9GRWdBWVNTTkNvWm80TGlCajYzQTFYdXBBWnRuVjhKS3BXMzVtbkV3bEJzbVRBZk9zNzRDck4wQU40NmE3YmNjVmpkN0xDdFB4eE5WN0h4NlNXRWZiU2VQblEt?oc=5
 - **AI-Powered Health Advice Before Doctor Visits? ChatGPT Launches New Medical Features, Sparking Netizen Discussions That Clinicians Will Face New Pressure - 36Kr** — https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yQ3N2ODV5OHNlN3BHMTNuVzdxVkpvNDZyS3lsVmJaU09SanVjNW15WjN0X2FlakdUUEJsZlhOWmFTSnhpNW84V1JabXlQQ2lpZHlZ?oc=5
+- **Banned Doctor Licensed in Florida; GLP-1s Meet Cannabis Cravings; Nurses' AI Strike - MedPage Today** — https://news.google.com/rss/articles/CBMidEFVX3lxTE8yaE9GWFFWcF9EcTFMMDl2MGNUbEI0akdxRlB5blVJUFYxQnBvbmFlVUpTaUlqcTZ2d0N2UHNMWDljaFhtY1N6ME5OLU83Vk5Dc2RhZUNqRjdfSGE5M0lGTzdOZWJaSXcySDhod3FGOXgwbXdw?oc=5
 - **Doctors fear AI could hurt patients, but they’re still training it - The Guardian** — https://news.google.com/rss/articles/CBMiekFVX3lxTE95NVhpLVhvX2RvdXpOSVp0cXZNS1hpNUhVTmVldHBTVnIwTFRNRl9WTVdxbEdDT3BGdXU1cmltM1VaRVhRSmxITUY2VVdsQVNXaFZtMHhMdWM2WncxSlNOV2RoSjd6LXFwQmhtd0NqeTRyQUlsZWhnTGN3?oc=5
-- **Scientists give robots glowing skin that lights up with every move** — https://www.sciencedaily.com/releases/2026/12/261211205618.htm
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2952
+- Total stories tracked: 3194
 - Most active topic: models
 - Busiest category: AI General News
 
