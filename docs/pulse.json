@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:11:20.965108+00:00",
+  "generated_at": "2026-12-23T06:06:01.231688+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 38,
+      "hackernews": 39,
       "youtube": 106
     },
     "llm_provider": null
@@ -68,19 +68,46 @@
           "signal": "Claude won't finish an XSS audit on my own website without “Defense Access”"
         },
         {
-          "platform": "hackernews",
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "signal": "Anthropic to block Claude from being used to pretrain new AI models"
-        },
-        {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-          "signal": "Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507"
+          "signal": "Anthropic &amp; the Future of AI: Claude, Claude Code, Programming &amp; Agents | Lex Fridman Podcast #507"
         },
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=g-K97ySUKlk",
           "signal": "Make FREE 2D Animation AI Video with Claude✅ 2D Animation Video Kaise Banaye🔥Claude Video Generation"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Mistral",
+      "category": "tool_launch",
+      "momentum": "hot",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://mistral.ai/news/mistral-discovery/",
+          "signal": "Mistral Discovery: Frontier AI in the hands of scientists"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://mistral.ai/pricing/",
+          "signal": "Mistral launching new Max-Tier: $1.8k in Vibe usage"
         }
       ],
       "content_ideas": []
@@ -113,9 +140,9 @@
       "content_ideas": []
     },
     {
-      "name": "Mistral",
-      "category": "tool_launch",
-      "momentum": "cooling",
+      "name": "Kimi K3.2 Flash",
+      "category": "use_case",
+      "momentum": "rising",
       "platforms": [
         "hackernews"
       ],
@@ -127,19 +154,14 @@
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
-        "affiliate_likely": true,
+        "affiliate_likely": false,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://mistral.ai/news/mistral-discovery/",
-          "signal": "Mistral Discovery: Frontier AI in the hands of scientists"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://mistral.ai/pricing/",
-          "signal": "Mistral launching new Max-Tier: $1.8k in Vibe usage"
+          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
+          "signal": "Kimi K3.2 Flash"
         }
       ],
       "content_ideas": []
@@ -172,82 +194,28 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=zIiqkG7vaNQ",
-          "signal": "first time use ai | brother and sister | first time use chatgpt | chatgpt | #chatgpt #funny #shorts"
+          "url": "https://www.youtube.com/watch?v=1LE4Se3nt_Q",
+          "signal": "ChatGPT can put shredded documents back together??"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
-          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
+          "url": "https://www.youtube.com/watch?v=boht2U-7DXk",
+          "signal": "Prank with ChatGPT 😬 | #shorts #prank"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+          "url": "https://www.youtube.com/watch?v=bVdc5NxhKDc",
+          "signal": "ChatGPT Scared Grok 😨💊 #usa"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
-          "signal": "Meet Skydive in ChatGPT"
+          "url": "https://www.youtube.com/watch?v=qL8W2cHw7Gw",
+          "signal": "Can ChatGPT reconstruct a shredder picture??"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Kimi K3.2 Flash",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-          "signal": "Kimi K3.2 Flash"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Crypto",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://danclark.org/blog/anthropic-verified-ai-guardrails",
-          "signal": "Anthropic's Endgame: AI Guardrails Enforced by Law, Verified by Cryptography"
+          "url": "https://www.youtube.com/watch?v=8Xv79Mss3q8",
+          "signal": "ChatGPT update is SCARY 😭"
         }
       ],
       "content_ideas": []
@@ -280,21 +248,18 @@
       "content_ideas": []
     },
     {
-      "name": "EY study finds AI value is lost where work hasn’t been redesigned",
+      "name": "I do not consent to be governed by AI corporations",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred",
-        "linkedin_inferred"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
-      "local_relevance": 4,
+      "local_relevance": 0,
       "pillar": "discovery",
-      "best_format": "reel",
+      "best_format": "short",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": false,
@@ -303,8 +268,95 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.ey.com/en_gl/newsroom/2026/12/ey-study-finds-ai-is-everywhere-but-value-is-lost-where-work-hasnt-been-redesigned",
-          "signal": "EY study finds AI value is lost where work hasn’t been redesigned"
+          "url": "https://humanparadox.org/i-do-not-consent-to-be-governed-by-ai-corporations/",
+          "signal": "I do not consent to be governed by AI corporations"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "OpenRouter Introduces \"Verified ZDR\"",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+          "signal": "OpenRouter Introduces \"Verified ZDR\""
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Gemini",
+      "category": "tool_launch",
+      "momentum": "cooling",
+      "platforms": [
+        "hackernews",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+          "signal": "Google got Gemini back to the frontier"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=X6yOMQqyxbE",
+          "signal": "Gemini Did Something TERRIFYING When Humans Disappeared! #ai  #gemini  #deepseek  #claude  #chatgpt"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Anthropic is speedrunning the \"trust\" problem",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=51010557",
+          "signal": "Anthropic is speedrunning the \"trust\" problem"
         }
       ],
       "content_ideas": []
@@ -332,60 +384,6 @@
           "platform": "hackernews",
           "url": "https://terrytao.wordpress.com/2026/12/20/ai-and-the-infinite-beach-of-mathematics/",
           "signal": "I am not afraid for the future of mathematics"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Anthropic is speedrunning the \"trust\" problem",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 8,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=51010557",
-          "signal": "Anthropic is speedrunning the \"trust\" problem"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "OpenRouter Introduces \"Verified ZDR\"",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 8,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-          "signal": "OpenRouter Introduces \"Verified ZDR\""
         }
       ],
       "content_ideas": []
@@ -420,14 +418,9 @@
           "signal": "Claude won't finish an XSS audit on my own website without “Defense Access”"
         },
         {
-          "platform": "hackernews",
-          "url": "https://www.cnbc.com/2026/12/20/anthropic-ai-claude.html",
-          "signal": "Anthropic to block Claude from being used to pretrain new AI models"
-        },
-        {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-          "signal": "Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507"
+          "signal": "Anthropic &amp; the Future of AI: Claude, Claude Code, Programming &amp; Agents | Lex Fridman Podcast #507"
         },
         {
           "platform": "youtube",
@@ -440,7 +433,7 @@
     {
       "name": "Mistral",
       "category": "tool_launch",
-      "momentum": "cooling",
+      "momentum": "hot",
       "platforms": [
         "hackernews"
       ],
@@ -497,28 +490,61 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=zIiqkG7vaNQ",
-          "signal": "first time use ai | brother and sister | first time use chatgpt | chatgpt | #chatgpt #funny #shorts"
+          "url": "https://www.youtube.com/watch?v=1LE4Se3nt_Q",
+          "signal": "ChatGPT can put shredded documents back together??"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
-          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
+          "url": "https://www.youtube.com/watch?v=boht2U-7DXk",
+          "signal": "Prank with ChatGPT 😬 | #shorts #prank"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+          "url": "https://www.youtube.com/watch?v=bVdc5NxhKDc",
+          "signal": "ChatGPT Scared Grok 😨💊 #usa"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PTuBIC_1tmc",
-          "signal": "Meet Skydive in ChatGPT"
+          "url": "https://www.youtube.com/watch?v=qL8W2cHw7Gw",
+          "signal": "Can ChatGPT reconstruct a shredder picture??"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+          "url": "https://www.youtube.com/watch?v=8Xv79Mss3q8",
+          "signal": "ChatGPT update is SCARY 😭"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Gemini",
+      "category": "tool_launch",
+      "momentum": "cooling",
+      "platforms": [
+        "hackernews",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+          "signal": "Google got Gemini back to the frontier"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=X6yOMQqyxbE",
+          "signal": "Gemini Did Something TERRIFYING When Humans Disappeared! #ai  #gemini  #deepseek  #claude  #chatgpt"
         }
       ],
       "content_ideas": []
