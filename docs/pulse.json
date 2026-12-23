@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T13:54:16.820473+00:00",
+  "generated_at": "2026-12-23T23:01:19.377084+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 44,
+      "hackernews": 47,
       "youtube": 106
     },
     "llm_provider": null
@@ -41,6 +41,56 @@
       "content_ideas": []
     },
     {
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
+          "signal": "Claude won't finish an XSS audit on my own website without “Defense Access”"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=0a8OtRjZJyg",
+          "signal": "Claude learns skills from YouTube tutorials #AI #ClaudeAI #AITools"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+          "signal": "Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=g-K97ySUKlk",
+          "signal": "Make FREE 2D Animation AI Video with Claude✅ 2D Animation Video Kaise Banaye🔥Claude Video Generation"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ceWbWQUYKZc",
+          "signal": "$67,392 in 30 days with 1 AI faceless channel using Claude AI"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Mistral",
       "category": "tool_launch",
       "momentum": "hot",
@@ -68,44 +118,6 @@
           "platform": "hackernews",
           "url": "https://mistral.ai/pricing/",
           "signal": "Mistral launching new Max-Tier: $1.8k in Vibe usage"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-          "signal": "Claude won't finish an XSS audit on my own website without “Defense Access”"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=0a8OtRjZJyg",
-          "signal": "Claude learns skills from YouTube tutorials #AI #ClaudeAI #AITools"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-          "signal": "Anthropic &amp; the Future of AI: Claude, Claude Code, Programming &amp; Agents | Lex Fridman Podcast #507"
         }
       ],
       "content_ideas": []
@@ -167,7 +179,7 @@
     {
       "name": "Chatgpt",
       "category": "tool_launch",
-      "momentum": "cooling",
+      "momentum": "hot",
       "platforms": [
         "facebook_inferred",
         "instagram_inferred",
@@ -197,29 +209,29 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=boht2U-7DXk",
-          "signal": "Prank with ChatGPT 😬 | #shorts #prank"
+          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PKS6Q0OghCY",
-          "signal": "Suma Makes Mamitha Download ChatGPT! 🤣"
+          "url": "https://www.youtube.com/watch?v=_f5vAq9ZimA",
+          "signal": "ChatGPT’s New Updates Are INSANE (Here’s How to Use Them)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=bVdc5NxhKDc",
-          "signal": "ChatGPT Scared Grok 😨💊 #usa"
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=qL8W2cHw7Gw",
-          "signal": "Can ChatGPT reconstruct a shredder picture??"
+          "url": "https://www.youtube.com/watch?v=LBb3owawvbY",
+          "signal": "I Banned A and E From ChatGPT… It Couldn&#39;t Say Its Own Name 😭💀"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Ask HN: So, where is all the improvement?",
+      "name": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystop",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -239,8 +251,35 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=50993690",
-          "signal": "Ask HN: So, where is all the improvement?"
+          "url": "https://news.ycombinator.com/item?id=51020354",
+          "signal": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Cloudflare's Responsible AI page stops saying they don't train LLMs on",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=51016411",
+          "signal": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
         }
       ],
       "content_ideas": []
@@ -306,33 +345,6 @@
       "content_ideas": []
     },
     {
-      "name": "Cloudflare's Responsible AI page stops saying they don't train LLMs on",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=51016411",
-          "signal": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "I do not consent to be governed by AI corporations",
       "category": "use_case",
       "momentum": "rising",
@@ -360,7 +372,7 @@
       "content_ideas": []
     },
     {
-      "name": "Anthropic is speedrunning the \"trust\" problem",
+      "name": "Moonshot Kimi 3.2 Flash",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -380,8 +392,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=51010557",
-          "signal": "Anthropic is speedrunning the \"trust\" problem"
+          "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+          "signal": "Moonshot Kimi 3.2 Flash"
         }
       ],
       "content_ideas": []
@@ -393,15 +405,17 @@
       "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
+        "facebook_inferred",
         "hackernews",
+        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
+      "pillar": "discovery",
+      "best_format": "reel",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -421,7 +435,17 @@
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-          "signal": "Anthropic &amp; the Future of AI: Claude, Claude Code, Programming &amp; Agents | Lex Fridman Podcast #507"
+          "signal": "Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=g-K97ySUKlk",
+          "signal": "Make FREE 2D Animation AI Video with Claude✅ 2D Animation Video Kaise Banaye🔥Claude Video Generation"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=ceWbWQUYKZc",
+          "signal": "$67,392 in 30 days with 1 AI faceless channel using Claude AI"
         }
       ],
       "content_ideas": []
@@ -461,7 +485,7 @@
     {
       "name": "Chatgpt",
       "category": "tool_launch",
-      "momentum": "cooling",
+      "momentum": "hot",
       "platforms": [
         "facebook_inferred",
         "instagram_inferred",
@@ -491,23 +515,23 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=boht2U-7DXk",
-          "signal": "Prank with ChatGPT 😬 | #shorts #prank"
+          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PKS6Q0OghCY",
-          "signal": "Suma Makes Mamitha Download ChatGPT! 🤣"
+          "url": "https://www.youtube.com/watch?v=_f5vAq9ZimA",
+          "signal": "ChatGPT’s New Updates Are INSANE (Here’s How to Use Them)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=bVdc5NxhKDc",
-          "signal": "ChatGPT Scared Grok 😨💊 #usa"
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=qL8W2cHw7Gw",
-          "signal": "Can ChatGPT reconstruct a shredder picture??"
+          "url": "https://www.youtube.com/watch?v=LBb3owawvbY",
+          "signal": "I Banned A and E From ChatGPT… It Couldn&#39;t Say Its Own Name 😭💀"
         }
       ],
       "content_ideas": []
