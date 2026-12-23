@@ -9,20 +9,20 @@ All coverage: https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxW
 ## 🤯 Most Interesting / Real-World AI Uses
 1. **Anthropic Wants to Solve Biology. It Needs Scientists’ Help** — science angle
    https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/
-2. **AI is changing life on college campuses, adding to concerns about student mental health - Phys.org** — science angle
-   https://news.google.com/rss/articles/CBMidEFVX3lxTFBvM0swZFlFMHJjcTljRnV4UU9GRWdBWVNTTkNvWm80TGlCajYzQTFYdXBBWnRuVjhKS3BXMzVtbkV3bEJzbVRBZk9zNzRDck4wQU40NmE3YmNjVmpkN0xDdFB4eE5WN0h4NlNXRWZiU2VQblEt?oc=5
-3. **Banned Doctor Licensed in Florida; GLP-1s Meet Cannabis Cravings; Nurses' AI Strike - MedPage Today** — science angle
+2. **Banned Doctor Licensed in Florida; GLP-1s Meet Cannabis Cravings; Nurses' AI Strike - MedPage Today** — science angle
    https://news.google.com/rss/articles/CBMidEFVX3lxTE8yaE9GWFFWcF9EcTFMMDl2MGNUbEI0akdxRlB5blVJUFYxQnBvbmFlVUpTaUlqcTZ2d0N2UHNMWDljaFhtY1N6ME5OLU83Vk5Dc2RhZUNqRjdfSGE5M0lGTzdOZWJaSXcySDhod3FGOXgwbXdw?oc=5
-4. **Doctors fear AI could hurt patients, but they’re still training it - The Guardian** — science angle
+3. **Doctors fear AI could hurt patients, but they’re still training it - The Guardian** — science angle
    https://news.google.com/rss/articles/CBMiekFVX3lxTE95NVhpLVhvX2RvdXpOSVp0cXZNS1hpNUhVTmVldHBTVnIwTFRNRl9WTVdxbEdDT3BGdXU1cmltM1VaRVhRSmxITUY2VVdsQVNXaFZtMHhMdWM2WncxSlNOV2RoSjd6LXFwQmhtd0NqeTRyQUlsZWhnTGN3?oc=5
-5. **Can AI models think creatively? Scientists fed them fake universes to find out** — 77 upvotes on Reddit/HN
-   https://www.simonsfoundation.org/news/can-ai-models-think-creatively-scientists-fed-them-fake-universes-to-find-out/
-6. **AI-Powered Health Advice Before Doctor Visits? ChatGPT Launches New Medical Features, Sparking Netizen Discussions That Clinicians Will Face New Pressure - 36Kr** — science angle
+4. **AI-Powered Health Advice Before Doctor Visits? ChatGPT Launches New Medical Features, Sparking Netizen Discussions That Clinicians Will Face New Pressure - 36Kr** — science angle
    https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yQ3N2ODV5OHNlN3BHMTNuVzdxVkpvNDZyS3lsVmJaU09SanVjNW15WjN0X2FlakdUUEJsZlhOWmFTSnhpNW84V1JabXlQQ2lpZHlZ?oc=5
-7. **Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’** — science angle
+5. **Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’** — science angle
    https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses
-8. **Medical student LLM use: The benefits, risks and opportunities - American Medical Association | AMA** — science angle
-   https://news.google.com/rss/articles/CBMivgFBVV95cUxPVFNQZEl2MTBuQ1czVUdpa2MtYjMza0JObTFLSGVGZ242eU9CS0dqWHozLXdibmh0amJnOFZBX0NwbmdfQktyb05yT2hNSmhCOTRVeGJUeklWalFPVW45XzRkN19VRDBfQ3RjeG5VR2Z4RXZDLUtWVTBaMDZkQnFNR3VjZ29IMTFaUFQ3ZnZqYUNqVC1vSkkwdmgzQ19yMjZUb2FGTmUwWVRfTVdfQWhiU3RWUjBVTm5OXzM3ZUx3?oc=5
+6. **A year of ‘AI doctors’ - Endpoints News** — science angle
+   https://news.google.com/rss/articles/CBMiV0FVX3lxTE91cG03UUhnQjdvNlgyazJCbm1SX3NMTmZWNTBRaHJ6TU9rTXIyYm0xa3hNa3BadnZmX0w1Tms5VVlqLWl5WHZXRlRlejVJbkpLNzVQd3o3WQ?oc=5
+7. **Pilot Patients Report Better Understanding After AI-Written Discharge Summaries - Bioengineer.org** — science angle
+   https://news.google.com/rss/articles/CBMipwFBVV95cUxPWldFalBsdy1ibHZoQnBILWNHMVNzTVh3blBkb0d1azlUVzRmZGNfT24wVzFaZEhuUzFqSXRxbVIweWpMX3hqWGVyUjVGMXd1MV9KUklRRmlKQk5JMkQ4ek1nb2E5REFULTBwX3pCM2c4SlN6czNzLUZQc2hKdnQ3c3V5NFhVbVVCOElyYzFtT0xJMk1rZkVtOXRKbGhjSGpNRE9KV0pFOA?oc=5
+8. **Q&A: AI Helps Train Med Students at LSU Health New Orleans - GovTech** — science angle
+   https://news.google.com/rss/articles/CBMiowFBVV95cUxOX0xKZXZKcDhPeHNqOC0wZzBheU5YQVpfbGVhY3ZDNkpfLTVyTTBEWS1uR0RaRFdocDkwV2tZN2pmR01VWml5SHhCMkN4VDBSWGFGclJFc0tOcUNkckZIcnlxRHNJNERkUFMxZ0x6NVJSY2ItM1lmS2IyajRZVTVaekw2UEZqWHIzUldDQzhQaTlqLXZfNzJzbG9sZ0RtTnMwWDZn?oc=5
 
 ## 📊 Top 10 Stories This Week (ranked)
 1. **Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense - AP News** — Satya Nadella News — Score 163
@@ -41,21 +41,21 @@ All coverage: https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxW
    https://www.anthropic.com/news/expanding-safeguards-ai-research
 8. **Mistral Discovery: Frontier AI in the hands of scientists** — Hacker News AI — Score 57.1
    https://mistral.ai/news/mistral-discovery/
-9. **VOTE: Are you afraid of an AI 'doomsday'? - The National News Desk** — Demis Hassabis News — Score 56
-   https://news.google.com/rss/articles/CBMiqAJBVV95cUxOY3E4ZUhPQ1JheXhjM1V0ZGJPMkItOG1Bdjh2bDJCYkREZHpuTVNySS1Rdk9qTFZ3OTFCTlV1R1dGc0FEcVFKUENHZWdGVlR2dk93LTdlcDVJSWFzV0JrTm4tUEh0c3BvUnNxaU1EVllYWVRWdjBIc3hidmlxRFZwUkRYeHMtWGdhS1J2c29xcTE2YnpHR2lZSElTSUZrTERzN1lxd0ZPNjdpZFZNYWdkV0Mwc0N1MDhHM3o4bzVDYXBjS0cwWVVkbUNjd2hNT0lMNzFaZjcxQ3lqZjk5WmVtVGI2VVpPVTJFc3gwaC1DcmtSWFpqRVloMkUtMVNydDBkSHN4T0JJU3ZIZzRPYlpCcGFKNWR3clN6RlY0dFM1Wk52eFZOX3NyTQ?oc=5
-10. **Ask HN: Any way we could have an additional, non-AI frontpage?** — Hacker News AI — Score 53.2
+9. **Ask HN: Any way we could have an additional, non-AI frontpage?** — Hacker News AI — Score 53.2
    https://news.ycombinator.com/item?id=51004044
+10. **Microsoft's Satya Nadella Just Poked a Hole in Wall Street's Trillion-Dollar AI Spending Spree - 24/7 Wall St.** — Satya Nadella News — Score 53
+   https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVFlSc3ZhQXNGZ0VnanB5a0dFWjJuWl9TQ19SeDhLMFhfQkM1b2hfWWhDX1g5TXFENGtUSGdGVkhYR2d4VGlTbVZvTFZqQXJoM1hTcmo0VVo4b2NzMmJNS1lQdy1vZWhWbjNyNjlvRzczWkI2QXNBMGx3dEF2ZFA5SlBLQS1mbTVybl9IVTZINzlqTGVvMHFCNHc4c3h4WHVBdG5PSHZXMnJNcDlUOU1aX2YtbzJ5T3N0c0N2OVBla19QZDg1MmZRaTBOWGVsTjZIVUE?oc=5
 
 ## 🧪 AI in Science Highlights
 - **Anthropic Wants to Solve Biology. It Needs Scientists’ Help** — https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/
-- **AI is changing life on college campuses, adding to concerns about student mental health - Phys.org** — https://news.google.com/rss/articles/CBMidEFVX3lxTFBvM0swZFlFMHJjcTljRnV4UU9GRWdBWVNTTkNvWm80TGlCajYzQTFYdXBBWnRuVjhKS3BXMzVtbkV3bEJzbVRBZk9zNzRDck4wQU40NmE3YmNjVmpkN0xDdFB4eE5WN0h4NlNXRWZiU2VQblEt?oc=5
 - **Banned Doctor Licensed in Florida; GLP-1s Meet Cannabis Cravings; Nurses' AI Strike - MedPage Today** — https://news.google.com/rss/articles/CBMidEFVX3lxTE8yaE9GWFFWcF9EcTFMMDl2MGNUbEI0akdxRlB5blVJUFYxQnBvbmFlVUpTaUlqcTZ2d0N2UHNMWDljaFhtY1N6ME5OLU83Vk5Dc2RhZUNqRjdfSGE5M0lGTzdOZWJaSXcySDhod3FGOXgwbXdw?oc=5
 - **Doctors fear AI could hurt patients, but they’re still training it - The Guardian** — https://news.google.com/rss/articles/CBMiekFVX3lxTE95NVhpLVhvX2RvdXpOSVp0cXZNS1hpNUhVTmVldHBTVnIwTFRNRl9WTVdxbEdDT3BGdXU1cmltM1VaRVhRSmxITUY2VVdsQVNXaFZtMHhMdWM2WncxSlNOV2RoSjd6LXFwQmhtd0NqeTRyQUlsZWhnTGN3?oc=5
 - **AI-Powered Health Advice Before Doctor Visits? ChatGPT Launches New Medical Features, Sparking Netizen Discussions That Clinicians Will Face New Pressure - 36Kr** — https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yQ3N2ODV5OHNlN3BHMTNuVzdxVkpvNDZyS3lsVmJaU09SanVjNW15WjN0X2FlakdUUEJsZlhOWmFTSnhpNW84V1JabXlQQ2lpZHlZ?oc=5
+- **Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’** — https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 3190
-- Most active topic: models
+- Total stories tracked: 3118
+- Most active topic: claude
 - Busiest category: AI General News
 
 ---
