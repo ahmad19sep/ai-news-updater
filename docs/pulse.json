@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:12:02.281330+00:00",
+  "generated_at": "2026-12-24T14:00:31.585659+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 48,
+      "hackernews": 47,
       "youtube": 106
     },
     "llm_provider": null
@@ -16,7 +16,7 @@
     {
       "name": "Mistral",
       "category": "tool_launch",
-      "momentum": "hot",
+      "momentum": "rising",
       "platforms": [
         "hackernews"
       ],
@@ -41,87 +41,6 @@
           "platform": "hackernews",
           "url": "https://mistral.ai/pricing/",
           "signal": "Mistral launching new Max-Tier: $1.8k in Vibe usage"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Ask HN: Any way we could have an additional, non-AI frontpage?",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=51004044",
-          "signal": "Ask HN: Any way we could have an additional, non-AI frontpage?"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Chatgpt",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=n1AqGW8u_Lc",
-          "signal": "Average ChatGPT Experience 😭✌️ #memes #funny"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=zIiqkG7vaNQ",
-          "signal": "first time use ai | brother and sister | first time use chatgpt | chatgpt | #chatgpt #funny #shorts"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PKS6Q0OghCY",
-          "signal": "Suma Makes Mamitha Download ChatGPT! 🤣"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=boht2U-7DXk",
-          "signal": "Prank with ChatGPT 😬 | #shorts #prank"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=bVdc5NxhKDc",
-          "signal": "ChatGPT Scared Grok 😨💊 #usa"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=qL8W2cHw7Gw",
-          "signal": "Can ChatGPT reconstruct a shredder picture??"
         }
       ],
       "content_ideas": []
@@ -154,6 +73,58 @@
       "content_ideas": []
     },
     {
+      "name": "Chatgpt",
+      "category": "tool_launch",
+      "momentum": "hot",
+      "platforms": [
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=PKS6Q0OghCY",
+          "signal": "Suma Makes Mamitha Download ChatGPT! 🤣"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zIiqkG7vaNQ",
+          "signal": "first time use ai | brother and sister | first time use chatgpt | chatgpt | #chatgpt #funny #shorts"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=boht2U-7DXk",
+          "signal": "Prank with ChatGPT 😬 | #shorts #prank"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=bVdc5NxhKDc",
+          "signal": "ChatGPT Scared Grok 😨💊 #usa"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=qL8W2cHw7Gw",
+          "signal": "Can ChatGPT reconstruct a shredder picture??"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=J26snLKXqnI",
+          "signal": "I had ChatGPT Skydive play Minecraft.."
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Cloudflare's Responsible AI page stops saying they don't train LLMs on",
       "category": "use_case",
       "momentum": "rising",
@@ -176,39 +147,6 @@
           "platform": "hackernews",
           "url": "https://news.ycombinator.com/item?id=51016411",
           "signal": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Gemini",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "hackernews",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
-          "signal": "Google got Gemini back to the frontier"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=X6yOMQqyxbE",
-          "signal": "Gemini Did Something TERRIFYING When Humans Disappeared! #ai  #gemini  #deepseek  #claude  #chatgpt"
         }
       ],
       "content_ideas": []
@@ -268,9 +206,9 @@
       "content_ideas": []
     },
     {
-      "name": "Moonshot Kimi 3.2 Flash",
-      "category": "use_case",
-      "momentum": "rising",
+      "name": "Gemini",
+      "category": "tool_launch",
+      "momentum": "hot",
       "platforms": [
         "hackernews"
       ],
@@ -282,14 +220,14 @@
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
-        "affiliate_likely": false,
+        "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-          "signal": "Moonshot Kimi 3.2 Flash"
+          "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
+          "signal": "Google got Gemini back to the frontier"
         }
       ],
       "content_ideas": []
@@ -322,6 +260,33 @@
       "content_ideas": []
     },
     {
+      "name": "Moonshot Kimi 3.2 Flash",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
+          "signal": "Moonshot Kimi 3.2 Flash"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Show HN: Tracking HN sentiment on AI labs and their models",
       "category": "use_case",
       "momentum": "rising",
@@ -344,6 +309,33 @@
           "platform": "hackernews",
           "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
           "signal": "Show HN: Tracking HN sentiment on AI labs and their models"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://devin.ai/blog/neon-vs-opus",
+          "signal": "Neon vs. Opus: we measured what benchmarks can't tell you"
         }
       ],
       "content_ideas": []
@@ -380,7 +372,7 @@
     {
       "name": "Mistral",
       "category": "tool_launch",
-      "momentum": "hot",
+      "momentum": "rising",
       "platforms": [
         "hackernews"
       ],
@@ -414,8 +406,6 @@
       "category": "tool_launch",
       "momentum": "hot",
       "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
@@ -423,7 +413,7 @@
       "linkedin_angle": "",
       "local_relevance": 0,
       "pillar": "discovery",
-      "best_format": "reel",
+      "best_format": "short",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -432,18 +422,13 @@
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=n1AqGW8u_Lc",
-          "signal": "Average ChatGPT Experience 😭✌️ #memes #funny"
+          "url": "https://www.youtube.com/watch?v=PKS6Q0OghCY",
+          "signal": "Suma Makes Mamitha Download ChatGPT! 🤣"
         },
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=zIiqkG7vaNQ",
           "signal": "first time use ai | brother and sister | first time use chatgpt | chatgpt | #chatgpt #funny #shorts"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PKS6Q0OghCY",
-          "signal": "Suma Makes Mamitha Download ChatGPT! 🤣"
         },
         {
           "platform": "youtube",
@@ -459,6 +444,11 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=qL8W2cHw7Gw",
           "signal": "Can ChatGPT reconstruct a shredder picture??"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=J26snLKXqnI",
+          "signal": "I had ChatGPT Skydive play Minecraft.."
         }
       ],
       "content_ideas": []
@@ -468,8 +458,7 @@
       "category": "tool_launch",
       "momentum": "hot",
       "platforms": [
-        "hackernews",
-        "youtube"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
@@ -487,11 +476,6 @@
           "platform": "hackernews",
           "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/",
           "signal": "Google got Gemini back to the frontier"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=X6yOMQqyxbE",
-          "signal": "Gemini Did Something TERRIFYING When Humans Disappeared! #ai  #gemini  #deepseek  #claude  #chatgpt"
         }
       ],
       "content_ideas": []
