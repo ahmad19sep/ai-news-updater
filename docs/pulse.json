@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T23:01:19.377084+00:00",
+  "generated_at": "2026-12-24T06:12:02.281330+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,89 +7,12 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 47,
+      "hackernews": 48,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
-    {
-      "name": "“I can't give you that tokenizer”",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://claude.ai/share/0d902ed2-54a7-4197-9558-4317fb8ca8b1",
-          "signal": "“I can't give you that tokenizer”"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-          "signal": "Claude won't finish an XSS audit on my own website without “Defense Access”"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=0a8OtRjZJyg",
-          "signal": "Claude learns skills from YouTube tutorials #AI #ClaudeAI #AITools"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-          "signal": "Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=g-K97ySUKlk",
-          "signal": "Make FREE 2D Animation AI Video with Claude✅ 2D Animation Video Kaise Banaye🔥Claude Video Generation"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ceWbWQUYKZc",
-          "signal": "$67,392 in 30 days with 1 AI faceless channel using Claude AI"
-        }
-      ],
-      "content_ideas": []
-    },
     {
       "name": "Mistral",
       "category": "tool_launch",
@@ -150,33 +73,6 @@
       "content_ideas": []
     },
     {
-      "name": "Kimi K3.2 Flash",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.kimi.ai/blog/kimi-k3-2-flash",
-          "signal": "Kimi K3.2 Flash"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "Chatgpt",
       "category": "tool_launch",
       "momentum": "hot",
@@ -209,23 +105,23 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
-          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
+          "url": "https://www.youtube.com/watch?v=PKS6Q0OghCY",
+          "signal": "Suma Makes Mamitha Download ChatGPT! 🤣"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=_f5vAq9ZimA",
-          "signal": "ChatGPT’s New Updates Are INSANE (Here’s How to Use Them)"
+          "url": "https://www.youtube.com/watch?v=boht2U-7DXk",
+          "signal": "Prank with ChatGPT 😬 | #shorts #prank"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+          "url": "https://www.youtube.com/watch?v=bVdc5NxhKDc",
+          "signal": "ChatGPT Scared Grok 😨💊 #usa"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LBb3owawvbY",
-          "signal": "I Banned A and E From ChatGPT… It Couldn&#39;t Say Its Own Name 😭💀"
+          "url": "https://www.youtube.com/watch?v=qL8W2cHw7Gw",
+          "signal": "Can ChatGPT reconstruct a shredder picture??"
         }
       ],
       "content_ideas": []
@@ -287,7 +183,7 @@
     {
       "name": "Gemini",
       "category": "tool_launch",
-      "momentum": "cooling",
+      "momentum": "hot",
       "platforms": [
         "hackernews",
         "youtube"
@@ -313,33 +209,6 @@
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=X6yOMQqyxbE",
           "signal": "Gemini Did Something TERRIFYING When Humans Disappeared! #ai  #gemini  #deepseek  #claude  #chatgpt"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Verified ZDR",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
-          "signal": "Verified ZDR"
         }
       ],
       "content_ideas": []
@@ -372,6 +241,33 @@
       "content_ideas": []
     },
     {
+      "name": "Verified ZDR",
+      "category": "use_case",
+      "momentum": "hot",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://openrouter.ai/blog/announcements/verified-zdr/",
+          "signal": "Verified ZDR"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Moonshot Kimi 3.2 Flash",
       "category": "use_case",
       "momentum": "rising",
@@ -397,59 +293,90 @@
         }
       ],
       "content_ideas": []
-    }
-  ],
-  "rising_tools": [
+    },
     {
-      "name": "Claude",
-      "category": "tool_launch",
+      "name": "Air Force shoots down probable drone suspected of violating Finnish ai",
+      "category": "use_case",
       "momentum": "rising",
       "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred",
-        "youtube"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
       "pillar": "discovery",
-      "best_format": "reel",
+      "best_format": "short",
       "video_worthy": 10,
       "monetization": {
-        "affiliate_likely": true,
+        "affiliate_likely": false,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.comentr.com/aiml/01MAE52ZVHW781P059B8JC3B27",
-          "signal": "Claude won't finish an XSS audit on my own website without “Defense Access”"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=0a8OtRjZJyg",
-          "signal": "Claude learns skills from YouTube tutorials #AI #ClaudeAI #AITools"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-          "signal": "Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=g-K97ySUKlk",
-          "signal": "Make FREE 2D Animation AI Video with Claude✅ 2D Animation Video Kaise Banaye🔥Claude Video Generation"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=ceWbWQUYKZc",
-          "signal": "$67,392 in 30 days with 1 AI faceless channel using Claude AI"
+          "url": "https://yle.fi/a/74-20263893",
+          "signal": "Air Force shoots down probable drone suspected of violating Finnish airspace"
         }
       ],
       "content_ideas": []
     },
+    {
+      "name": "Show HN: Tracking HN sentiment on AI labs and their models",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "explainer",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
+          "signal": "Show HN: Tracking HN sentiment on AI labs and their models"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Anthropic is speedrunning the \"trust\" problem",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=51010557",
+          "signal": "Anthropic is speedrunning the \"trust\" problem"
+        }
+      ],
+      "content_ideas": []
+    }
+  ],
+  "rising_tools": [
     {
       "name": "Mistral",
       "category": "tool_launch",
@@ -515,23 +442,23 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
-          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
+          "url": "https://www.youtube.com/watch?v=PKS6Q0OghCY",
+          "signal": "Suma Makes Mamitha Download ChatGPT! 🤣"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=_f5vAq9ZimA",
-          "signal": "ChatGPT’s New Updates Are INSANE (Here’s How to Use Them)"
+          "url": "https://www.youtube.com/watch?v=boht2U-7DXk",
+          "signal": "Prank with ChatGPT 😬 | #shorts #prank"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+          "url": "https://www.youtube.com/watch?v=bVdc5NxhKDc",
+          "signal": "ChatGPT Scared Grok 😨💊 #usa"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LBb3owawvbY",
-          "signal": "I Banned A and E From ChatGPT… It Couldn&#39;t Say Its Own Name 😭💀"
+          "url": "https://www.youtube.com/watch?v=qL8W2cHw7Gw",
+          "signal": "Can ChatGPT reconstruct a shredder picture??"
         }
       ],
       "content_ideas": []
@@ -539,7 +466,7 @@
     {
       "name": "Gemini",
       "category": "tool_launch",
-      "momentum": "cooling",
+      "momentum": "hot",
       "platforms": [
         "hackernews",
         "youtube"
@@ -571,5 +498,5 @@
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "“I can't give you that tokenizer” — strongest signal this cycle"
+  "tool_of_week_candidate": "Mistral — strongest signal this cycle"
 }
