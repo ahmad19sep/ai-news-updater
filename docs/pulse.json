@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T13:54:27.298599+00:00",
+  "generated_at": "2026-12-25T22:59:00.707829+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,39 +7,12 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 27,
+      "hackernews": 24,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
-    {
-      "name": "Open-source AI backers are organizing for a Washington fight",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.semafor.com/article/12/23/2026/open-source-ai-backers-are-organizing-for-a-washington-fight",
-          "signal": "Open-source AI backers are organizing for a Washington fight"
-        }
-      ],
-      "content_ideas": []
-    },
     {
       "name": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "category": "use_case",
@@ -78,7 +51,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "explainer",
+      "pillar": "discovery",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -98,50 +71,23 @@
         },
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
           "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
         },
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=HnElLzWLKyU",
+          "signal": "ChatGPT 更新太快跟不上？2026 年底 7 大新功能，20 分鐘保姆級教學一次補齊"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
           "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HMBaXFue3js",
-          "signal": "ChatGPT Just Got a MASSIVE Upgrade! 🤯"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Air Force shoots down probable drone suspected of violating Finnish ai",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://yle.fi/a/74-20263893",
-          "signal": "Air Force shoots down probable drone suspected of violating Finnish airspace"
         }
       ],
       "content_ideas": []
@@ -174,33 +120,6 @@
       "content_ideas": []
     },
     {
-      "name": "Show HN: Tracking HN sentiment on AI labs and their models",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.adriankrebs.ch/hn-lab-sentiment/",
-          "signal": "Show HN: Tracking HN sentiment on AI labs and their models"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "A full 0-click AirDrop chain from a TLS bug",
       "category": "use_case",
       "momentum": "rising",
@@ -228,11 +147,12 @@
       "content_ideas": []
     },
     {
-      "name": "Firecracker vs. GVisor for AI Agent Sandboxes",
-      "category": "use_case",
-      "momentum": "rising",
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "cooling",
       "platforms": [
-        "hackernews"
+        "hackernews",
+        "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
@@ -240,43 +160,21 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 7,
+      "video_worthy": 10,
       "monetization": {
-        "affiliate_likely": false,
+        "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://e2b.dev/resources/firecracker-vs-gvisor-for-ai-agent-sandboxes",
-          "signal": "Firecracker vs. GVisor for AI Agent Sandboxes"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "I spent three months investigating Pangram's false positives",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 7,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "signal": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
+        },
         {
-          "platform": "hackernews",
-          "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
-          "signal": "I spent three months investigating Pangram's false positives"
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+          "signal": "Future of Programming, AI, Anthropic, Claude &amp; Claude Code | Lex Fridman Podcast #507"
         }
       ],
       "content_ideas": []
@@ -309,33 +207,6 @@
       "content_ideas": []
     },
     {
-      "name": "Anthropic's \"shadow company\" of AI agents",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 5,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
-          "signal": "Anthropic's \"shadow company\" of AI agents"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "Loyal Puli 1.5",
       "category": "use_case",
       "momentum": "rising",
@@ -361,6 +232,143 @@
         }
       ],
       "content_ideas": []
+    },
+    {
+      "name": "Jev 1.16",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 5,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://typesafe.ai/blog/jev-1-16",
+          "signal": "Jev 1.16"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Anthropic took $265.62, locked my account 48h later, and refused any r",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 4,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+          "signal": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Tell HN: Merry Christmas",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 4,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=51042923",
+          "signal": "Tell HN: Merry Christmas"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Show HN: Open-source Pixel Art games harness",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 3,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://pixelart.studio/",
+          "signal": "Show HN: Open-source Pixel Art games harness"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "I'm an AI Researcher. I Had AI Psychosis",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 3,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://thewalrus.ca/ai-psychosis/",
+          "signal": "I'm an AI Researcher. I Had AI Psychosis"
+        }
+      ],
+      "content_ideas": []
     }
   ],
   "rising_tools": [
@@ -375,7 +383,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "explainer",
+      "pillar": "discovery",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -395,28 +403,61 @@
         },
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
           "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
         },
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=HnElLzWLKyU",
+          "signal": "ChatGPT 更新太快跟不上？2026 年底 7 大新功能，20 分鐘保姆級教學一次補齊"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
           "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "cooling",
+      "platforms": [
+        "hackernews",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "signal": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HMBaXFue3js",
-          "signal": "ChatGPT Just Got a MASSIVE Upgrade! 🤯"
+          "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+          "signal": "Future of Programming, AI, Anthropic, Claude &amp; Claude Code | Lex Fridman Podcast #507"
         }
       ],
       "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "Open-source AI backers are organizing for a Washington fight — strongest signal this cycle"
+  "tool_of_week_candidate": "Jensen Huang says Nvidia will now be a frontier AI model company — strongest signal this cycle"
 }
