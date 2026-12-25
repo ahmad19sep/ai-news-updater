@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T22:59:03.991116+00:00",
+  "generated_at": "2026-12-25T06:08:59.675295+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 36,
+      "hackernews": 33,
       "youtube": 106
     },
     "llm_provider": null
@@ -68,58 +68,6 @@
       "content_ideas": []
     },
     {
-      "name": "Chatgpt",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PKS6Q0OghCY",
-          "signal": "Suma Makes Mamitha Download ChatGPT! 🤣"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=zIiqkG7vaNQ",
-          "signal": "first time use ai | brother and sister | first time use chatgpt | chatgpt | #chatgpt #funny #shorts"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=boht2U-7DXk",
-          "signal": "Prank with ChatGPT 😬 | #shorts #prank"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=qL8W2cHw7Gw",
-          "signal": "Can ChatGPT reconstruct a shredder picture??"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=J26snLKXqnI",
-          "signal": "I had ChatGPT Skydive play Minecraft.."
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=OWwjZeZnuOY",
-          "signal": "Claude’s Free Answer to ChatGPT Skydive Is Here (Here’s How to Set It Up +19 AI Updates)"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystop",
       "category": "use_case",
       "momentum": "rising",
@@ -147,28 +95,55 @@
       "content_ideas": []
     },
     {
-      "name": "Cloudflare's Responsible AI page stops saying they don't train LLMs on",
-      "category": "use_case",
-      "momentum": "rising",
+      "name": "Chatgpt",
+      "category": "tool_launch",
+      "momentum": "hot",
       "platforms": [
-        "hackernews"
+        "facebook_inferred",
+        "instagram_inferred",
+        "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
       "pillar": "discovery",
-      "best_format": "short",
+      "best_format": "reel",
       "video_worthy": 10,
       "monetization": {
-        "affiliate_likely": false,
+        "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=51016411",
-          "signal": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data"
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=PKS6Q0OghCY",
+          "signal": "Suma Makes Mamitha Download ChatGPT! 🤣"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=zIiqkG7vaNQ",
+          "signal": "first time use ai | brother and sister | first time use chatgpt | chatgpt | #chatgpt #funny #shorts"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=boht2U-7DXk",
+          "signal": "Prank with ChatGPT 😬 | #shorts #prank"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=J26snLKXqnI",
+          "signal": "I had ChatGPT Skydive play Minecraft.."
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=yxJuZhI617Y",
+          "signal": "chatgpt failed the easiest riddles 😭🥀 #memes #fails #funny"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=OWwjZeZnuOY",
+          "signal": "Claude’s Free Answer to ChatGPT Skydive Is Here (Here’s How to Set It Up +19 AI Updates)"
         }
       ],
       "content_ideas": []
@@ -196,6 +171,33 @@
           "platform": "hackernews",
           "url": "https://yle.fi/a/74-20263893",
           "signal": "Air Force shoots down probable drone suspected of violating Finnish airspace"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Neon vs. Opus: we measured what benchmarks can't tell you",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://devin.ai/blog/neon-vs-opus",
+          "signal": "Neon vs. Opus: we measured what benchmarks can't tell you"
         }
       ],
       "content_ideas": []
@@ -255,33 +257,6 @@
       "content_ideas": []
     },
     {
-      "name": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://devin.ai/blog/neon-vs-opus",
-          "signal": "Neon vs. Opus: we measured what benchmarks can't tell you"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "The great AI freakout is coming",
       "category": "use_case",
       "momentum": "rising",
@@ -304,33 +279,6 @@
           "platform": "hackernews",
           "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
           "signal": "The great AI freakout is coming"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "The bitter lesson is still upon us",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://plicara.ai/essays/bitter-lesson-still-upon-us/",
-          "signal": "The bitter lesson is still upon us"
         }
       ],
       "content_ideas": []
@@ -361,6 +309,60 @@
         }
       ],
       "content_ideas": []
+    },
+    {
+      "name": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Po",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 7,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
+          "signal": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "A full 0-click AirDrop chain from a TLS bug",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 7,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://calif.io/research/airdrop",
+          "signal": "A full 0-click AirDrop chain from a TLS bug"
+        }
+      ],
+      "content_ideas": []
     }
   ],
   "rising_tools": [
@@ -369,14 +371,16 @@
       "category": "tool_launch",
       "momentum": "hot",
       "platforms": [
+        "facebook_inferred",
+        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
+      "pillar": "discovery",
+      "best_format": "reel",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -400,13 +404,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=qL8W2cHw7Gw",
-          "signal": "Can ChatGPT reconstruct a shredder picture??"
+          "url": "https://www.youtube.com/watch?v=J26snLKXqnI",
+          "signal": "I had ChatGPT Skydive play Minecraft.."
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=J26snLKXqnI",
-          "signal": "I had ChatGPT Skydive play Minecraft.."
+          "url": "https://www.youtube.com/watch?v=yxJuZhI617Y",
+          "signal": "chatgpt failed the easiest riddles 😭🥀 #memes #fails #funny"
         },
         {
           "platform": "youtube",
