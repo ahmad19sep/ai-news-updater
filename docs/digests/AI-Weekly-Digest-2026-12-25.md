@@ -27,10 +27,10 @@ All coverage: https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxW
 ## 📊 Top 10 Stories This Week (ranked)
 1. **Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense - AP News** — Satya Nadella News — Score 163
    https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxWlI0MnpHaTVGcFBBckpfNy1FS3JObDl5M3ZVeWJ5b2xEVHM5Z1ZGMTRvTzl3a0tSUWJiY19oa1QyOWd2anlnOHZDa3FOdHdKZGcwcU1iUU82Tmx5UzhlTGVPanQ0NTZGNGNVdkg0aU5ERk5Jc1I3TzVEUk1uOHJGckNoRkwzOWo0OGRXdko2N2NWMUo?oc=5
-2. **Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - WSLS** — Jensen Huang News — Score 113
-   https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOFBHMlc3N3Q2MDlicVpxbjdLbTNBRHZBVEdQeExqa3FsNUVQbXNIWkhFUW5XSXpfN0huZTJKY29fM3MxZGIyLVVHU2ZSN2EwSVZ2VDZJUFA1djI4ZjhQRlc5aE1xOXh0OHFKdW9zSWNTWHZBbkF4eF95VjlybWNBQWphdVg5azhIMklLd2RyVFlFalJYRVZESFFUUDVudGN5UFdFTWpGT1cxVkZTZHNlcWRuS0ZqSHBncEF3NUQ1YnlzWTQ?oc=5
-3. **OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - Click2Houston** — Dario Amodei News — Score 106
+2. **OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - Click2Houston** — Dario Amodei News — Score 116
    https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVmhWU3pLOEdyeDExRVVHZHVBeU54UjF3S3FsWnRfc3BmSUxvNXF3Sm9HSjUtQkx4c244Nl9HbGtPRzF3MlpVZTZXOVozZTJFemdnQTFONlV5WlpEMFFCNDFkeVNlR0xPbDZhOXJPbmJFeHRxLW5aeE95YlhrYmpOUFg1RnNSSDFTWXFHeDNReWtpaExQYnZWaDFMeWZGSHEyQmxfVF9ZdDg5Wmx6MjBmdWt5RElVOEV4Q2ZYODNBbE03cVF3VDJpbVZndHl3T3Zm?oc=5
+3. **Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - WSLS** — Jensen Huang News — Score 113
+   https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOFBHMlc3N3Q2MDlicVpxbjdLbTNBRHZBVEdQeExqa3FsNUVQbXNIWkhFUW5XSXpfN0huZTJKY29fM3MxZGIyLVVHU2ZSN2EwSVZ2VDZJUFA1djI4ZjhQRlc5aE1xOXh0OHFKdW9zSWNTWHZBbkF4eF95VjlybWNBQWphdVg5azhIMklLd2RyVFlFalJYRVZESFFUUDVudGN5UFdFTWpGT1cxVkZTZHNlcWRuS0ZqSHBncEF3NUQ1YnlzWTQ?oc=5
 4. **Young people fear AI is taking their jobs. Evidence suggests they're right** — Hacker News new — Score 73.0
    https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/
 5. **Satya Nadella AI - WV News** — Satya Nadella News — Score 73
@@ -54,7 +54,7 @@ All coverage: https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxW
 - **AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance** — https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2755
+- Total stories tracked: 2706
 - Most active topic: claude
 - Busiest category: AI General News
 
