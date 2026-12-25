@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T06:08:59.675295+00:00",
+  "generated_at": "2026-12-25T13:54:27.298599+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,39 +7,12 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 33,
+      "hackernews": 27,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
-    {
-      "name": "Jensen Huang says Nvidia will now be a frontier AI model company",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
-          "signal": "Jensen Huang says Nvidia will now be a frontier AI model company"
-        }
-      ],
-      "content_ideas": []
-    },
     {
       "name": "Open-source AI backers are organizing for a Washington fight",
       "category": "use_case",
@@ -68,7 +41,7 @@
       "content_ideas": []
     },
     {
-      "name": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystop",
+      "name": "Jensen Huang says Nvidia will now be a frontier AI model company",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -88,8 +61,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=51020354",
-          "signal": "Ask HN: Will \"AI Safety and Guardrails\" ultimately lead us to a dystopia?"
+          "url": "https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda",
+          "signal": "Jensen Huang says Nvidia will now be a frontier AI model company"
         }
       ],
       "content_ideas": []
@@ -99,16 +72,14 @@
       "category": "tool_launch",
       "momentum": "hot",
       "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
+      "pillar": "explainer",
+      "best_format": "short",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -117,33 +88,33 @@
       "sources": [
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=o0CqLsuE-zk",
+          "signal": "first time use ai | brother and sister | first time use chatgpt | chatgpt | #chatgpt #funny #shorts"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=PKS6Q0OghCY",
           "signal": "Suma Makes Mamitha Download ChatGPT! 🤣"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=zIiqkG7vaNQ",
-          "signal": "first time use ai | brother and sister | first time use chatgpt | chatgpt | #chatgpt #funny #shorts"
+          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=boht2U-7DXk",
-          "signal": "Prank with ChatGPT 😬 | #shorts #prank"
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=J26snLKXqnI",
-          "signal": "I had ChatGPT Skydive play Minecraft.."
+          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=yxJuZhI617Y",
-          "signal": "chatgpt failed the easiest riddles 😭🥀 #memes #fails #funny"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=OWwjZeZnuOY",
-          "signal": "Claude’s Free Answer to ChatGPT Skydive Is Here (Here’s How to Set It Up +19 AI Updates)"
+          "url": "https://www.youtube.com/watch?v=HMBaXFue3js",
+          "signal": "ChatGPT Just Got a MASSIVE Upgrade! 🤯"
         }
       ],
       "content_ideas": []
@@ -230,7 +201,7 @@
       "content_ideas": []
     },
     {
-      "name": "Moonshot Kimi 3.2 Flash",
+      "name": "A full 0-click AirDrop chain from a TLS bug",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -250,35 +221,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-          "signal": "Moonshot Kimi 3.2 Flash"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "The great AI freakout is coming",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.fortressofdoors.com/the-great-ai-freakout-is-coming/",
-          "signal": "The great AI freakout is coming"
+          "url": "https://calif.io/research/airdrop",
+          "signal": "A full 0-click AirDrop chain from a TLS bug"
         }
       ],
       "content_ideas": []
@@ -311,7 +255,7 @@
       "content_ideas": []
     },
     {
-      "name": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Po",
+      "name": "I spent three months investigating Pangram's false positives",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -331,14 +275,14 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/",
-          "signal": "A Former Student Tricked Me for a NYT Story About AI. He Missed the Point"
+          "url": "https://www.xda-developers.com/spent-three-months-investigating-pangram-building-own-ai-detector/",
+          "signal": "I spent three months investigating Pangram's false positives"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "A full 0-click AirDrop chain from a TLS bug",
+      "name": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscri",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -350,7 +294,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 7,
+      "video_worthy": 6,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -358,8 +302,62 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://calif.io/research/airdrop",
-          "signal": "A full 0-click AirDrop chain from a TLS bug"
+          "url": "https://news.ycombinator.com/item?id=51039208",
+          "signal": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Anthropic's \"shadow company\" of AI agents",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 5,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/",
+          "signal": "Anthropic's \"shadow company\" of AI agents"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Loyal Puli 1.5",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 5,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://loyal.ai/puli1.5",
+          "signal": "Loyal Puli 1.5"
         }
       ],
       "content_ideas": []
@@ -371,16 +369,14 @@
       "category": "tool_launch",
       "momentum": "hot",
       "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
+      "pillar": "explainer",
+      "best_format": "short",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -389,38 +385,38 @@
       "sources": [
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=o0CqLsuE-zk",
+          "signal": "first time use ai | brother and sister | first time use chatgpt | chatgpt | #chatgpt #funny #shorts"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=PKS6Q0OghCY",
           "signal": "Suma Makes Mamitha Download ChatGPT! 🤣"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=zIiqkG7vaNQ",
-          "signal": "first time use ai | brother and sister | first time use chatgpt | chatgpt | #chatgpt #funny #shorts"
+          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=boht2U-7DXk",
-          "signal": "Prank with ChatGPT 😬 | #shorts #prank"
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=J26snLKXqnI",
-          "signal": "I had ChatGPT Skydive play Minecraft.."
+          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
+          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=yxJuZhI617Y",
-          "signal": "chatgpt failed the easiest riddles 😭🥀 #memes #fails #funny"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=OWwjZeZnuOY",
-          "signal": "Claude’s Free Answer to ChatGPT Skydive Is Here (Here’s How to Set It Up +19 AI Updates)"
+          "url": "https://www.youtube.com/watch?v=HMBaXFue3js",
+          "signal": "ChatGPT Just Got a MASSIVE Upgrade! 🤯"
         }
       ],
       "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "Jensen Huang says Nvidia will now be a frontier AI model company — strongest signal this cycle"
+  "tool_of_week_candidate": "Open-source AI backers are organizing for a Washington fight — strongest signal this cycle"
 }
