@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T22:59:00.707829+00:00",
+  "generated_at": "2026-12-26T05:59:01.505402+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -51,7 +51,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
+      "pillar": "explainer",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -59,6 +59,11 @@
         "note": ""
       },
       "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=OWwjZeZnuOY",
+          "signal": "Claude’s Free Answer to ChatGPT Skydive Is Here (Here’s How to Set It Up +19 AI Updates)"
+        },
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=o0CqLsuE-zk",
@@ -71,8 +76,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+          "url": "https://www.youtube.com/watch?v=HnElLzWLKyU",
+          "signal": "ChatGPT 更新太快跟不上？2026 年底 7 大新功能，20 分鐘保姆級教學一次補齊"
         },
         {
           "platform": "youtube",
@@ -81,40 +86,53 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HnElLzWLKyU",
-          "signal": "ChatGPT 更新太快跟不上？2026 年底 7 大新功能，20 分鐘保姆級教學一次補齊"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+          "url": "https://www.youtube.com/watch?v=o4hGlJ1MrN8",
+          "signal": "ChatGPT for Seniors: A Complete Beginner’s Guide"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Neon vs. Opus: we measured what benchmarks can't tell you",
-      "category": "use_case",
-      "momentum": "rising",
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "cooling",
       "platforms": [
-        "hackernews"
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred",
+        "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
       "pillar": "discovery",
-      "best_format": "short",
+      "best_format": "reel",
       "video_worthy": 10,
       "monetization": {
-        "affiliate_likely": false,
+        "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://devin.ai/blog/neon-vs-opus",
-          "signal": "Neon vs. Opus: we measured what benchmarks can't tell you"
+          "url": "https://news.ycombinator.com/item?id=51050528",
+          "signal": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "signal": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+          "signal": "Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=FIBjaWuGSI8",
+          "signal": "How to Make Viral AI Animation Videos with Claude (Full Course)"
         }
       ],
       "content_ideas": []
@@ -147,39 +165,6 @@
       "content_ideas": []
     },
     {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "cooling",
-      "platforms": [
-        "hackernews",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=51050528",
-          "signal": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-          "signal": "Future of Programming, AI, Anthropic, Claude &amp; Claude Code | Lex Fridman Podcast #507"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscri",
       "category": "use_case",
       "momentum": "rising",
@@ -202,6 +187,60 @@
           "platform": "hackernews",
           "url": "https://news.ycombinator.com/item?id=51039208",
           "signal": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Jev 1.16",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 6,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://typesafe.ai/blog/jev-1-16",
+          "signal": "Jev 1.16"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 6,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://github.com/daedlock/hyperbox",
+          "signal": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows"
         }
       ],
       "content_ideas": []
@@ -234,33 +273,6 @@
       "content_ideas": []
     },
     {
-      "name": "Jev 1.16",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 5,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://typesafe.ai/blog/jev-1-16",
-          "signal": "Jev 1.16"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "Anthropic took $265.62, locked my account 48h later, and refused any r",
       "category": "use_case",
       "momentum": "rising",
@@ -288,6 +300,35 @@
       "content_ideas": []
     },
     {
+      "name": "Show HN: Open-source Pixel Art games harness",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 4,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://pixelart.studio/",
+          "signal": "Show HN: Open-source Pixel Art games harness"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Tell HN: Merry Christmas",
       "category": "use_case",
       "momentum": "rising",
@@ -310,35 +351,6 @@
           "platform": "hackernews",
           "url": "https://news.ycombinator.com/item?id=51042923",
           "signal": "Tell HN: Merry Christmas"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Show HN: Open-source Pixel Art games harness",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 3,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://pixelart.studio/",
-          "signal": "Show HN: Open-source Pixel Art games harness"
         }
       ],
       "content_ideas": []
@@ -383,7 +395,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
+      "pillar": "explainer",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -391,6 +403,11 @@
         "note": ""
       },
       "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=OWwjZeZnuOY",
+          "signal": "Claude’s Free Answer to ChatGPT Skydive Is Here (Here’s How to Set It Up +19 AI Updates)"
+        },
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=o0CqLsuE-zk",
@@ -403,8 +420,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+          "url": "https://www.youtube.com/watch?v=HnElLzWLKyU",
+          "signal": "ChatGPT 更新太快跟不上？2026 年底 7 大新功能，20 分鐘保姆級教學一次補齊"
         },
         {
           "platform": "youtube",
@@ -413,13 +430,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=HnElLzWLKyU",
-          "signal": "ChatGPT 更新太快跟不上？2026 年底 7 大新功能，20 分鐘保姆級教學一次補齊"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+          "url": "https://www.youtube.com/watch?v=o4hGlJ1MrN8",
+          "signal": "ChatGPT for Seniors: A Complete Beginner’s Guide"
         }
       ],
       "content_ideas": []
@@ -429,7 +441,9 @@
       "category": "tool_launch",
       "momentum": "cooling",
       "platforms": [
+        "facebook_inferred",
         "hackernews",
+        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
@@ -437,7 +451,7 @@
       "linkedin_angle": "",
       "local_relevance": 0,
       "pillar": "discovery",
-      "best_format": "short",
+      "best_format": "reel",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -450,9 +464,19 @@
           "signal": "Ask HN: Does Anthropic use opted-out Claude traces to build RL environments?"
         },
         {
+          "platform": "hackernews",
+          "url": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6",
+          "signal": "Claude Opus 5.6 takes the #1 spot on the Artificial Analysis Intelligence Index"
+        },
+        {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-          "signal": "Future of Programming, AI, Anthropic, Claude &amp; Claude Code | Lex Fridman Podcast #507"
+          "signal": "Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=FIBjaWuGSI8",
+          "signal": "How to Make Viral AI Animation Videos with Claude (Full Course)"
         }
       ],
       "content_ideas": []
