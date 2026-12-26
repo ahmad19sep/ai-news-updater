@@ -31,20 +31,20 @@ All coverage: https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxW
    https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVmhWU3pLOEdyeDExRVVHZHVBeU54UjF3S3FsWnRfc3BmSUxvNXF3Sm9HSjUtQkx4c244Nl9HbGtPRzF3MlpVZTZXOVozZTJFemdnQTFONlV5WlpEMFFCNDFkeVNlR0xPbDZhOXJPbmJFeHRxLW5aeE95YlhrYmpOUFg1RnNSSDFTWXFHeDNReWtpaExQYnZWaDFMeWZGSHEyQmxfVF9ZdDg5Wmx6MjBmdWt5RElVOEV4Q2ZYODNBbE03cVF3VDJpbVZndHl3T3Zm?oc=5
 3. **Congress rushes to tighten AI export controls in aftermath of Nvidia investigations - WSLS** — Jensen Huang News — Score 113
    https://news.google.com/rss/articles/CBMiwwFBVV95cUxPOFBHMlc3N3Q2MDlicVpxbjdLbTNBRHZBVEdQeExqa3FsNUVQbXNIWkhFUW5XSXpfN0huZTJKY29fM3MxZGIyLVVHU2ZSN2EwSVZ2VDZJUFA1djI4ZjhQRlc5aE1xOXh0OHFKdW9zSWNTWHZBbkF4eF95VjlybWNBQWphdVg5azhIMklLd2RyVFlFalJYRVZESFFUUDVudGN5UFdFTWpGT1cxVkZTZHNlcWRuS0ZqSHBncEF3NUQ1YnlzWTQ?oc=5
-4. **Young people fear AI is taking their jobs. Evidence suggests they're right** — Hacker News new — Score 73.0
-   https://www.reuters.com/business/world-at-work/young-people-fear-ai-is-taking-their-jobs-mounting-evidence-suggests-theyre-2026-12-19/
-5. **Satya Nadella AI - WV News** — Satya Nadella News — Score 73
+4. **Satya Nadella AI - WV News** — Satya Nadella News — Score 73
    https://news.google.com/rss/articles/CBMioAFBVV95cUxPREZmekFjWXdrZVZfQW9maTV5Z1ROUnJidDJabnJPS0VFQkQ5c09wSHNLUWY1S1doWkxHSExHdUVhaDRoNVZ2c3RJMks1M0JLLVpmVVlWcG1ZSjl1M1d0cWlBaERTbXk5WmxJUGpUYTViYzFEbUFyMjMwMzhrRFRTZFN1UVEwUW9zdlZaZmtRekxOUHA0dWc2Ykh3QmpMMFFX?oc=5
-6. **Sam Altman spends $30 million on a doomsday prep compound - WJLA** — Sam Altman News — Score 63
+5. **Sam Altman spends $30 million on a doomsday prep compound - WJLA** — Sam Altman News — Score 63
    https://news.google.com/rss/articles/CBMizwFBVV95cUxORmw4V2tXemlZdWRKZ0g5N2lCWGg5WVVReG9hM0tJVHFkb2ZqSU42UE1qZzUxWmczMUxRWUJvSFJFSVJ6Z1pVRGUtUlFEaWJ5VDNiaUk5bVlBNFgxYWlvcTRDNFh1cHB6S1Nnd2hXQmg5WlBWN3N2NVdjUWg3T3JmQlZtRXZXdU80bHkyLU9lVDJ0UHRXTjhFclRhZHFSZXhFTUwxajVfamwyeDJVY0haTFpSVXlHYS1IcDczcVZfT0VLX2pZWVVVamcxNHlwc0U?oc=5
-7. **ZenMux Now Offers Claude Opus 5.6 and Claude Sonnet 5.6 - The Detroit News** — Anthropic News — Score 63
+6. **ZenMux Now Offers Claude Opus 5.6 and Claude Sonnet 5.6 - The Detroit News** — Anthropic News — Score 63
    https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3dlaFJBNlNwWVdrNm1MbUVHcE04bVZFU3JsNmtoMGRvRndOTVk4ckV5V0JuLUMxMEhBQldQZzBkSmdkcGt0Vlk3bnZjb2l6U2RjZDlUUjZYbjNXbUtxOHFIRDJ2WDdsRVJfZU8zNktPOXNTQzVteVZTZFBHaTI0bWhZUGc2a3JjRV9CbFpHSzZpa0l6ai1td2tWNlpSbFhNcEFaUmw4WXlLM2RGdFZIdQ?oc=5
-8. **Expanding our safeguards on AI research** — Hacker News AI — Score 62.3
+7. **Expanding our safeguards on AI research** — Hacker News AI — Score 62.3
    https://www.anthropic.com/news/expanding-safeguards-ai-research
-9. **France's Mistral AI launches scientific research unit to develop open AI tools for researchers - The Economic Times** — Mistral News — Score 60
+8. **France's Mistral AI launches scientific research unit to develop open AI tools for researchers - The Economic Times** — Mistral News — Score 60
    https://news.google.com/rss/articles/CBMihwJBVV95cUxPbUNKOEkzSHBnU0loYVdFdlJkMURWTExzV1ozMGRKUDI3RUpyTXNjOG5PVWZiZG9ZaGRYRGxCMXNVcGc0SkE5Q25WTmNWcUJ0R1c3N0FsdHJlRzdBV2dka2NRNTlnNDRMemlzQVVSX3hkMklIRnJVbTJNZ1RUUDFsWnByM184SGdzZk0zQUNtWEhXUVdKWnlzTUlUSTd2dXJFdGZzemFDMHhWVDdONXVtemtfTFFEVFhOa0NxdmpsQjZDbmtWUl9EejVqUFVaWFNJZFdXUi1aOHRYclRKMUhPQ0tLMTNXNnh4Q0FVcnNtbjhBOXFWWVFBS3JON1J1QWRWWWlZbDcyVdIBjAJBVV95cUxNTTdZNndKX3F5MmY4MUlKLVlhWFIzcVNuMXliRTFZblM4SU5WOW5vSDR2QldCRWtOUGNGQjV3RmVlRFBuZjRHSkp2VUk2NTg3QnJJVnN3VktLX01JMUJXQWd0dTNqM2NFblQ3UHAtY1JmOTRnanQ4S1RyUzRMcFIyQXlTVGJpM1VJbDAxMThfZ2FxTHlVTVE3RE9feEtTNUFBUG92X0o4Y21GdmpVaTlfd2dwYlFCQ3o1a0hGNGxIRVlBVDBUdlNNSENxemFuaDhGaDE5VHRUaU13X3dHeHhOUjdkNmRvVFNCSE5pSVZvVk5TUGJydmtMM184QzFJSmhHYXZGdXB1SEtBVWRs?oc=5
-10. **Mistral Discovery: Frontier AI in the hands of scientists** — Hacker News AI — Score 54.1
+9. **Mistral Discovery: Frontier AI in the hands of scientists** — Hacker News AI — Score 54.1
    https://mistral.ai/news/mistral-discovery/
+10. **VOTE: Are you afraid of an AI 'doomsday'? - The National News Desk** — Demis Hassabis News — Score 53
+   https://news.google.com/rss/articles/CBMiqAJBVV95cUxOY3E4ZUhPQ1JheXhjM1V0ZGJPMkItOG1Bdjh2bDJCYkREZHpuTVNySS1Rdk9qTFZ3OTFCTlV1R1dGc0FEcVFKUENHZWdGVlR2dk93LTdlcDVJSWFzV0JrTm4tUEh0c3BvUnNxaU1EVllYWVRWdjBIc3hidmlxRFZwUkRYeHMtWGdhS1J2c29xcTE2YnpHR2lZSElTSUZrTERzN1lxd0ZPNjdpZFZNYWdkV0Mwc0N1MDhHM3o4bzVDYXBjS0cwWVVkbUNjd2hNT0lMNzFaZjcxQ3lqZjk5WmVtVGI2VVpPVTJFc3gwaC1DcmtSWFpqRVloMkUtMVNydDBkSHN4T0JJU3ZIZzRPYlpCcGFKNWR3clN6RlY0dFM1Wk52eFZOX3NyTQ?oc=5
 
 ## 🧪 AI in Science Highlights
 - **Sycophantic AI chatbots abandon safe medical advice when patients push back: study - University of Alberta** — https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ3dnMEdVV1B4d0gwVDBtTlZrTkNZb21ZWm13b1NpZ2hEakJkdG04cll1Nkd2VTlEUFM5M3lFMHpUWk1PN1RfTnZJemNpaFF4dm5xWmJEc1VVdnFXZXp1VDNUYktTcjR2RWd6eURySllSMGhFcXZ3QVUwUlZYT2gyYVZGakkwMi1MX2N0QjlOZW8wd3ZhdkVnRFJhckxaZlRQRk5ucllWQVUzSGpNMG1EeTBHaS1TWXdQT1RPbUhB?oc=5
@@ -54,7 +54,7 @@ All coverage: https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxW
 - **AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance** — https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2703
+- Total stories tracked: 2692
 - Most active topic: claude
 - Busiest category: AI General News
 
