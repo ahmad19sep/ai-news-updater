@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T13:13:28.637227+00:00",
+  "generated_at": "2026-12-26T21:55:06.608031+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -18,27 +18,20 @@
       "category": "tool_launch",
       "momentum": "hot",
       "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
+      "pillar": "explainer",
+      "best_format": "short",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
       },
       "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=OWwjZeZnuOY",
-          "signal": "Claude’s Free Answer to ChatGPT Skydive Is Here (Here’s How to Set It Up +19 AI Updates)"
-        },
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=o0CqLsuE-zk",
@@ -51,18 +44,23 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=J26snLKXqnI",
-          "signal": "I had ChatGPT Skydive play Minecraft.."
+          "url": "https://www.youtube.com/watch?v=H_iufSmvxEE",
+          "signal": "The New ChatGPT Is Exposing the Internet’s Darkest Secrets"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=yxJuZhI617Y",
-          "signal": "chatgpt failed the easiest riddles 😭🥀 #memes #fails #funny"
+          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=q6X6JWP5rNQ",
-          "signal": "Chatgpt gonna cook me in future 😭 #funny #memes #chatgpt"
+          "url": "https://www.youtube.com/watch?v=o4hGlJ1MrN8",
+          "signal": "ChatGPT for Seniors: A Complete Beginner’s Guide"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
         }
       ],
       "content_ideas": []
@@ -102,19 +100,29 @@
         },
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=lSPiaRaM8wI",
+          "signal": "Claude Just Became a Whole New AI With Opus 5.6 (6 New Updates You Need to See)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=gRPKnmJwwek",
+          "signal": "Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=PBkk_NYlM38",
           "signal": "This GitHub&#39;s #1 Trending Tool Just Replaced Every Claude Code Workflow"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-          "signal": "Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507"
+          "url": "https://www.youtube.com/watch?v=FIBjaWuGSI8",
+          "signal": "How to Make Viral AI Animation Videos with Claude (Full Course)"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "A full 0-click AirDrop chain from a TLS bug",
+      "name": "Frontier AI arrives in laptop-sized open models approximately 11 month",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -134,8 +142,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://calif.io/research/airdrop",
-          "signal": "A full 0-click AirDrop chain from a TLS bug"
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "signal": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
         }
       ],
       "content_ideas": []
@@ -168,19 +176,20 @@
       "content_ideas": []
     },
     {
-      "name": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscri",
+      "name": "Ask HN: How are you hoping to build a business in the AI era?",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
-        "hackernews"
+        "hackernews",
+        "linkedin_inferred"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 6,
+      "pillar": "practical_earning",
+      "best_format": "long_form",
+      "video_worthy": 7,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -188,8 +197,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=51039208",
-          "signal": "Ask HN: Is leasing Apple Studio M5 Ultra 256GB RAM the best AI subscription?"
+          "url": "https://news.ycombinator.com/item?id=51063812",
+          "signal": "Ask HN: How are you hoping to build a business in the AI era?"
         }
       ],
       "content_ideas": []
@@ -217,60 +226,6 @@
           "platform": "hackernews",
           "url": "https://typesafe.ai/blog/jev-1-16",
           "signal": "Jev 1.16"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Loyal Puli 1.5",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 5,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://loyal.ai/puli1.5",
-          "signal": "Loyal Puli 1.5"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Anthropic took $265.62, locked my account 48h later, and refused any r",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 4,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-          "signal": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]"
         }
       ],
       "content_ideas": []
@@ -305,7 +260,7 @@
       "content_ideas": []
     },
     {
-      "name": "Tell HN: Merry Christmas",
+      "name": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -325,8 +280,35 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=51042923",
-          "signal": "Tell HN: Merry Christmas"
+          "url": "https://news.ycombinator.com/item?id=51060903",
+          "signal": "Ask HN: When was last time AI answered you honestly \"I Don't know\""
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Anthropic took $265.62, locked my account 48h later, and refused any r",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 4,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
+          "signal": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]"
         }
       ],
       "content_ideas": []
@@ -359,7 +341,7 @@
       "content_ideas": []
     },
     {
-      "name": "I'm an AI Researcher. I Had AI Psychosis",
+      "name": "German voice actors who fear being dubbed out of existence by AI",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -379,8 +361,35 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://thewalrus.ca/ai-psychosis/",
-          "signal": "I'm an AI Researcher. I Had AI Psychosis"
+          "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
+          "signal": "German voice actors who fear being dubbed out of existence by AI"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "How Google builds a data center supply chain AI platform with ADK and ",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "explainer",
+      "best_format": "short",
+      "video_worthy": 3,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
+          "signal": "How Google builds a data center supply chain AI platform with ADK and MCP"
         }
       ],
       "content_ideas": []
@@ -392,27 +401,20 @@
       "category": "tool_launch",
       "momentum": "hot",
       "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
+      "pillar": "explainer",
+      "best_format": "short",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
       },
       "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=OWwjZeZnuOY",
-          "signal": "Claude’s Free Answer to ChatGPT Skydive Is Here (Here’s How to Set It Up +19 AI Updates)"
-        },
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=o0CqLsuE-zk",
@@ -425,18 +427,23 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=J26snLKXqnI",
-          "signal": "I had ChatGPT Skydive play Minecraft.."
+          "url": "https://www.youtube.com/watch?v=H_iufSmvxEE",
+          "signal": "The New ChatGPT Is Exposing the Internet’s Darkest Secrets"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=yxJuZhI617Y",
-          "signal": "chatgpt failed the easiest riddles 😭🥀 #memes #fails #funny"
+          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=q6X6JWP5rNQ",
-          "signal": "Chatgpt gonna cook me in future 😭 #funny #memes #chatgpt"
+          "url": "https://www.youtube.com/watch?v=o4hGlJ1MrN8",
+          "signal": "ChatGPT for Seniors: A Complete Beginner’s Guide"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
+          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
         }
       ],
       "content_ideas": []
@@ -476,13 +483,23 @@
         },
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=lSPiaRaM8wI",
+          "signal": "Claude Just Became a Whole New AI With Opus 5.6 (6 New Updates You Need to See)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=gRPKnmJwwek",
+          "signal": "Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=PBkk_NYlM38",
           "signal": "This GitHub&#39;s #1 Trending Tool Just Replaced Every Claude Code Workflow"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
-          "signal": "Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507"
+          "url": "https://www.youtube.com/watch?v=FIBjaWuGSI8",
+          "signal": "How to Make Viral AI Animation Videos with Claude (Full Course)"
         }
       ],
       "content_ideas": []
