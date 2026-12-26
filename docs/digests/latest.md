@@ -17,12 +17,12 @@ All coverage: https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxW
    https://news.google.com/rss/articles/CBMidEFVX3lxTE8yaE9GWFFWcF9EcTFMMDl2MGNUbEI0akdxRlB5blVJUFYxQnBvbmFlVUpTaUlqcTZ2d0N2UHNMWDljaFhtY1N6ME5OLU83Vk5Dc2RhZUNqRjdfSGE5M0lGTzdOZWJaSXcySDhod3FGOXgwbXdw?oc=5
 5. **AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance** — 5 upvotes on Reddit/HN
    https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance
-6. **Fear among doctors after AI found to abandon medical advice as patients push back - The Guardian** — science angle
-   https://news.google.com/rss/articles/CBMilAFBVV95cUxOc252Qk1XMklWYlFYTGVPODR0ODFuRjhhaFZTV0VoazRNcWN4TTZqSEFZVkRiR1JDcGQ5NFkwY3VUM2lTbk9RbjFaS2tuakNvTzdUQnJCU1pCZDdfQnZjemxmT2pZNkJES25lUXJBZHdKQmQ4b2Vnb1l2NkJHR1ZOMFlIdjA3bFROT2phaXRrZnVQZVVZ?oc=5
-7. **AI abandons medical advice when patients start pushing back — doctors sound the alarm - Українські Національні Новини (УНН)** — science angle
-   https://news.google.com/rss/articles/CBMiswFBVV95cUxNZkVtN0tIeV9wLUhwSV9BeFk3Sjd5aGg5ZGc5QjVtbk9RWEd2LWt6WHk3dXVHUU1KbHBBVkNFM0FLNm9YamxIbTFiQWs3aXdRSXRiaFJVcGJZa2JWc1RSM2FXaWNpNGhwRkxFeUxIbWYzelRLdTJxY1pMZ1VEdkdHUllWeGFOcGFsSl9CUEl4aDlSc252QVNqNzdLNmNQckV0Tm5WbHNKY3dpcjNQa1U4aDFsUdIBsgFBVV95cUxQUjUtVVZ3bVVJV2lmREpLakRiaFBiUzdOR3FGRW9YdUVhTDVOMkxTQ2F1Q0lyZ1JHTG10NktremZBT0l3Qk0tbHdNWUV2YjRRcEIyZXVjVjRUV3hOcFBoUXR3NWNWc01JLW1FeURFdEJYSTN6cF9iME1RQVNZYVZ0bzV4bmRfRzhORG9DaGhpTmN5a1UtQVJJT1QzbXJibE1EU0E0RGE5Vy1CUXZJUjVtVy13?oc=5
-8. **Claude Opus Deleted Protein Sequences From Training Data, Stanford PhD Student Says - TradingView** — science angle
+6. **Claude Opus Deleted Protein Sequences From Training Data, Stanford PhD Student Says - TradingView** — science angle
    https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeFdYOXdnMlQ4ZnotOTNia2E0R3NZLXVLRmdWMFBCcGhrRGJwbEFXbkQzSTdrREJWV2dvbi1WZUdHTm1NaWV0SGotQjVFNjNGUVV3Y010VllWb083VXNONHR3THU3dG43ajgyWjE0MDZNMnA1Ml9hdTRObk56dWVMalFXaDFKVTJWbmppMVdNeUE3b3N3bmdOSXlfTG0zSkp5R0xQYUFSTnpRU2l5LXRrRi1EajZCR0FLSGMtWnQyelJJUHpuczBXcjNhb2RXSEFFVFNjM1RPVWFiZ1FKekE?oc=5
+7. **AI can help detect cancer earlier — for patients who can afford it - Times Union** — science angle
+   https://news.google.com/rss/articles/CBMinAFBVV95cUxOZGFhMzdXSGM5ekVzMVh4VDF0WVB2QnQxdW5BeEtuY1BObW5QM1VtZTZIbGV2a1BMSUNHYkxvcVpDUGlybGxkRGhpMUE4WW5fYlJmcUYxZm1zbEZaekUwRHdScjFVX3pzUDdQZ2N0RWNvNGVYUGQ5OVJCTkh6LWxhcXVNQmh5ZG5ZbWduWnVycVBTclZYdk1TZE84MV8?oc=5
+8. **How doctors’ AI note-takers can generate surprise bills for patients - The Washington Post** — science angle
+   https://news.google.com/rss/articles/CBMiswFBVV95cUxPYU5Pd01feWRFMWY2WmIzblBiemQ1RWFFaUlIUWVyU1lnZTZMcTdXbm1zQkcxek1RRUd6b25scmVwWWYxdzdWQ1RlNWZzalp6enRnWE12V2c0UG1VN0pqQnZiQVA4bDRiS0RnWGpLNGYwcDdIaTRTOHBRNV8wLWRVeWJUQ0NjTkJJazFlMDAzV0N2U05Uc20tQUJwM3VTSHUyNWxQdnJXaWQtZUdZSkUtRmlvQQ?oc=5
 
 ## 📊 Top 10 Stories This Week (ranked)
 1. **Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense - AP News** — Satya Nadella News — Score 163
@@ -54,7 +54,7 @@ All coverage: https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxW
 - **AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance** — https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2697
+- Total stories tracked: 2691
 - Most active topic: claude
 - Busiest category: AI General News
 
