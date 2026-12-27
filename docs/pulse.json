@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T21:55:06.608031+00:00",
+  "generated_at": "2026-12-27T05:51:17.517206+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,60 +7,35 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 23,
+      "hackernews": 30,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
     {
-      "name": "Chatgpt",
-      "category": "tool_launch",
-      "momentum": "hot",
+      "name": "Frontier AI arrives in laptop-sized open models approximately 11 month",
+      "category": "use_case",
+      "momentum": "rising",
       "platforms": [
-        "youtube"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "explainer",
+      "pillar": "discovery",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
-        "affiliate_likely": true,
+        "affiliate_likely": false,
         "note": ""
       },
       "sources": [
         {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=o0CqLsuE-zk",
-          "signal": "first time use ai | brother and sister | first time use chatgpt | chatgpt | #chatgpt #funny #shorts"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PKS6Q0OghCY",
-          "signal": "Suma Makes Mamitha Download ChatGPT! 🤣"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=H_iufSmvxEE",
-          "signal": "The New ChatGPT Is Exposing the Internet’s Darkest Secrets"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
-          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=o4hGlJ1MrN8",
-          "signal": "ChatGPT for Seniors: A Complete Beginner’s Guide"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
+          "platform": "hackernews",
+          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+          "signal": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
         }
       ],
       "content_ideas": []
@@ -73,7 +48,6 @@
         "facebook_inferred",
         "hackernews",
         "instagram_inferred",
-        "linkedin_inferred",
         "youtube"
       ],
       "what_it_is": "",
@@ -110,31 +84,86 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PBkk_NYlM38",
-          "signal": "This GitHub&#39;s #1 Trending Tool Just Replaced Every Claude Code Workflow"
+          "url": "https://www.youtube.com/watch?v=FIBjaWuGSI8",
+          "signal": "How to Make Viral AI Animation Videos with Claude (Full Course)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=FIBjaWuGSI8",
-          "signal": "How to Make Viral AI Animation Videos with Claude (Full Course)"
+          "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+          "signal": "Future of Programming, AI, Anthropic, Claude &amp; Claude Code | Lex Fridman Podcast #507"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Frontier AI arrives in laptop-sized open models approximately 11 month",
-      "category": "use_case",
-      "momentum": "rising",
+      "name": "Chatgpt",
+      "category": "tool_launch",
+      "momentum": "hot",
       "platforms": [
-        "hackernews"
+        "facebook_inferred",
+        "instagram_inferred",
+        "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
       "pillar": "discovery",
-      "best_format": "short",
+      "best_format": "reel",
       "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=o0CqLsuE-zk",
+          "signal": "first time use ai | brother and sister | first time use chatgpt | chatgpt | #chatgpt #funny #shorts"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=PKS6Q0OghCY",
+          "signal": "Suma Makes Mamitha Download ChatGPT! 🤣"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=J26snLKXqnI",
+          "signal": "I had ChatGPT Skydive play Minecraft.."
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=q6X6JWP5rNQ",
+          "signal": "Chatgpt gonna cook me in future 😭 #funny #memes #chatgpt"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=qdBbFxtpzAc",
+          "signal": "10 ChatGPT Secret Codes to Study Smarter 🤯📚 #study #students #chatgpt #aitools #studytips"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=chatgpt%20skydive",
+          "signal": "chatgpt skydive"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Ask HN: How are you hoping to build a business in the AI era?",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "linkedin_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "practical_earning",
+      "best_format": "long_form",
+      "video_worthy": 9,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -142,8 +171,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
-          "signal": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
+          "url": "https://news.ycombinator.com/item?id=51063812",
+          "signal": "Ask HN: How are you hoping to build a business in the AI era?"
         }
       ],
       "content_ideas": []
@@ -176,34 +205,6 @@
       "content_ideas": []
     },
     {
-      "name": "Ask HN: How are you hoping to build a business in the AI era?",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews",
-        "linkedin_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
-      "video_worthy": 7,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=51063812",
-          "signal": "Ask HN: How are you hoping to build a business in the AI era?"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "Jev 1.16",
       "category": "use_case",
       "momentum": "rising",
@@ -226,6 +227,60 @@
           "platform": "hackernews",
           "url": "https://typesafe.ai/blog/jev-1-16",
           "signal": "Jev 1.16"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "US bill would require identity checks to download certain AI models",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 5,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.biometricupdate.com/202612/us-bill-would-require-identity-checks-to-download-certain-ai-models",
+          "signal": "US bill would require identity checks to download certain AI models"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 4,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=51060903",
+          "signal": "Ask HN: When was last time AI answered you honestly \"I Don't know\""
         }
       ],
       "content_ideas": []
@@ -260,7 +315,7 @@
       "content_ideas": []
     },
     {
-      "name": "Ask HN: When was last time AI answered you honestly \"I Don't know\"",
+      "name": "Ask HN: Is your 3D printer worth the time and money?",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -270,9 +325,9 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 4,
+      "pillar": "practical_earning",
+      "best_format": "long_form",
+      "video_worthy": 3,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -280,35 +335,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=51060903",
-          "signal": "Ask HN: When was last time AI answered you honestly \"I Don't know\""
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Anthropic took $265.62, locked my account 48h later, and refused any r",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 4,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://rockdesk.io/Evidence_Packet_TS-01a2a3d0.pdf",
-          "signal": "Anthropic took $265.62, locked my account 48h later, and refused any refund [pdf]"
+          "url": "https://news.ycombinator.com/item?id=51067585",
+          "signal": "Ask HN: Is your 3D printer worth the time and money?"
         }
       ],
       "content_ideas": []
@@ -341,34 +369,7 @@
       "content_ideas": []
     },
     {
-      "name": "German voice actors who fear being dubbed out of existence by AI",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 3,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.bbc.com/news/articles/c3rrr5gdreveo",
-          "signal": "German voice actors who fear being dubbed out of existence by AI"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "How Google builds a data center supply chain AI platform with ADK and ",
+      "name": "Ask HN: How Would AI Smell?",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -388,66 +389,14 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://developers.googleblog.com/how-google-builds-a-data-center-supply-chain-ai-platform-with-adk-and-mcp/",
-          "signal": "How Google builds a data center supply chain AI platform with ADK and MCP"
+          "url": "https://news.ycombinator.com/item?id=51069669",
+          "signal": "Ask HN: How Would AI Smell?"
         }
       ],
       "content_ideas": []
     }
   ],
   "rising_tools": [
-    {
-      "name": "Chatgpt",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=o0CqLsuE-zk",
-          "signal": "first time use ai | brother and sister | first time use chatgpt | chatgpt | #chatgpt #funny #shorts"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PKS6Q0OghCY",
-          "signal": "Suma Makes Mamitha Download ChatGPT! 🤣"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=H_iufSmvxEE",
-          "signal": "The New ChatGPT Is Exposing the Internet’s Darkest Secrets"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
-          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=o4hGlJ1MrN8",
-          "signal": "ChatGPT for Seniors: A Complete Beginner’s Guide"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d9DXwtHdqgw",
-          "signal": "The New ChatGPT App Is WAY More Powerful Than You Think"
-        }
-      ],
-      "content_ideas": []
-    },
     {
       "name": "Claude",
       "category": "tool_launch",
@@ -456,7 +405,6 @@
         "facebook_inferred",
         "hackernews",
         "instagram_inferred",
-        "linkedin_inferred",
         "youtube"
       ],
       "what_it_is": "",
@@ -493,18 +441,72 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PBkk_NYlM38",
-          "signal": "This GitHub&#39;s #1 Trending Tool Just Replaced Every Claude Code Workflow"
+          "url": "https://www.youtube.com/watch?v=FIBjaWuGSI8",
+          "signal": "How to Make Viral AI Animation Videos with Claude (Full Course)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=FIBjaWuGSI8",
-          "signal": "How to Make Viral AI Animation Videos with Claude (Full Course)"
+          "url": "https://www.youtube.com/watch?v=Ghu6Od2nCuA",
+          "signal": "Future of Programming, AI, Anthropic, Claude &amp; Claude Code | Lex Fridman Podcast #507"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Chatgpt",
+      "category": "tool_launch",
+      "momentum": "hot",
+      "platforms": [
+        "facebook_inferred",
+        "instagram_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=o0CqLsuE-zk",
+          "signal": "first time use ai | brother and sister | first time use chatgpt | chatgpt | #chatgpt #funny #shorts"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=PKS6Q0OghCY",
+          "signal": "Suma Makes Mamitha Download ChatGPT! 🤣"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=J26snLKXqnI",
+          "signal": "I had ChatGPT Skydive play Minecraft.."
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=q6X6JWP5rNQ",
+          "signal": "Chatgpt gonna cook me in future 😭 #funny #memes #chatgpt"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=qdBbFxtpzAc",
+          "signal": "10 ChatGPT Secret Codes to Study Smarter 🤯📚 #study #students #chatgpt #aitools #studytips"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=chatgpt%20skydive",
+          "signal": "chatgpt skydive"
         }
       ],
       "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "Chatgpt — strongest signal this cycle"
+  "tool_of_week_candidate": "Frontier AI arrives in laptop-sized open models approximately 11 month — strongest signal this cycle"
 }
