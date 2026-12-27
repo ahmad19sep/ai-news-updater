@@ -1,4 +1,4 @@
-# 🗞️ AI THIS WEEK — 19 Dec 2026 to 26 Dec 2026
+# 🗞️ AI THIS WEEK — 20 Dec 2026 to 27 Dec 2026
 
 ## 🔥 Biggest Story of the Week
 **Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense - AP News**
@@ -54,7 +54,7 @@ All coverage: https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxW
 - **AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance** — https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2691
+- Total stories tracked: 2662
 - Most active topic: claude
 - Busiest category: AI General News
 
