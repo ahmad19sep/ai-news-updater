@@ -54,7 +54,7 @@ All coverage: https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxW
 - **AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance** — https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2662
+- Total stories tracked: 2663
 - Most active topic: claude
 - Busiest category: AI General News
 
