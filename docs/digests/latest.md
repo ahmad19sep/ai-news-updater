@@ -17,12 +17,12 @@ All coverage: https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxW
    https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yQ3N2ODV5OHNlN3BHMTNuVzdxVkpvNDZyS3lsVmJaU09SanVjNW15WjN0X2FlakdUUEJsZlhOWmFTSnhpNW84V1JabXlQQ2lpZHlZ?oc=5
 5. **Banned Doctor Licensed in Florida; GLP-1s Meet Cannabis Cravings; Nurses' AI Strike - MedPage Today** — science angle
    https://news.google.com/rss/articles/CBMidEFVX3lxTE8yaE9GWFFWcF9EcTFMMDl2MGNUbEI0akdxRlB5blVJUFYxQnBvbmFlVUpTaUlqcTZ2d0N2UHNMWDljaFhtY1N6ME5OLU83Vk5Dc2RhZUNqRjdfSGE5M0lGTzdOZWJaSXcySDhod3FGOXgwbXdw?oc=5
-6. **Claude Opus Deleted Protein Sequences From Training Data, Stanford PhD Student Says - TradingView** — science angle
+6. **Doctors worried after AI found to abandon medical advice as patients push back** — 1 upvotes on Reddit/HN
+   https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients
+7. **Claude Opus Deleted Protein Sequences From Training Data, Stanford PhD Student Says - TradingView** — science angle
    https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeFdYOXdnMlQ4ZnotOTNia2E0R3NZLXVLRmdWMFBCcGhrRGJwbEFXbkQzSTdrREJWV2dvbi1WZUdHTm1NaWV0SGotQjVFNjNGUVV3Y010VllWb083VXNONHR3THU3dG43ajgyWjE0MDZNMnA1Ml9hdTRObk56dWVMalFXaDFKVTJWbmppMVdNeUE3b3N3bmdOSXlfTG0zSkp5R0xQYUFSTnpRU2l5LXRrRi1EajZCR0FLSGMtWnQyelJJUHpuczBXcjNhb2RXSEFFVFNjM1RPVWFiZ1FKekE?oc=5
-7. **AI can help detect cancer earlier — for patients who can afford it - Times Union** — science angle
+8. **AI can help detect cancer earlier — for patients who can afford it - Times Union** — science angle
    https://news.google.com/rss/articles/CBMinAFBVV95cUxOZGFhMzdXSGM5ekVzMVh4VDF0WVB2QnQxdW5BeEtuY1BObW5QM1VtZTZIbGV2a1BMSUNHYkxvcVpDUGlybGxkRGhpMUE4WW5fYlJmcUYxZm1zbEZaekUwRHdScjFVX3pzUDdQZ2N0RWNvNGVYUGQ5OVJCTkh6LWxhcXVNQmh5ZG5ZbWduWnVycVBTclZYdk1TZE84MV8?oc=5
-8. **Why your AI doctor may be giving you dangerous medical advice - The Week** — science angle
-   https://news.google.com/rss/articles/CBMisgFBVV95cUxONzlGX0VmZ3dUSXVoZnRydTN4XzR2ZEFUbTZCQWNKVmpjeE9yYk5VcmdLdWxzc0M0MFRBZ3Y5b20tZE10YnR3dW56UE8zampRTmloRnhPb0s1czlDc0tpTUxITmZyY3FKSW5JSk8tYno4X1lPTFpqSVhlbkdTT3pIM1pSMnpuaGxzUWkzcWZfOGpLNC10UFd2UEdVUmtqbmlmcEdadG9JcF9EQ0JLOUI0elJR0gG3AUFVX3lxTFBYWFg5X1JSVU1EOU9ZMVloRms3U1U2WFpaVjJFUk9vZ2FqN0hYODZHdHh4c09xd2pTdUpObEhNdUUzc01pUlJNU2tMLXFnNS1oMVBKV1hlUWthOHBaSGN6bDZ3dG5CTzBWNWZWSFhyYTJfWGE4Q1Rmc2FMVGFZekVmc0V2bHBIZU9ud3lfenVhWWVZTHJ0LXRBR2NYR2h3TEREMkg1cGdRS0Zqc0JkMVVTQmtlQ2xwWQ?oc=5
 
 ## 📊 Top 10 Stories This Week (ranked)
 1. **Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense - AP News** — Satya Nadella News — Score 163
@@ -54,7 +54,7 @@ All coverage: https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxW
 - **Banned Doctor Licensed in Florida; GLP-1s Meet Cannabis Cravings; Nurses' AI Strike - MedPage Today** — https://news.google.com/rss/articles/CBMidEFVX3lxTE8yaE9GWFFWcF9EcTFMMDl2MGNUbEI0akdxRlB5blVJUFYxQnBvbmFlVUpTaUlqcTZ2d0N2UHNMWDljaFhtY1N6ME5OLU83Vk5Dc2RhZUNqRjdfSGE5M0lGTzdOZWJaSXcySDhod3FGOXgwbXdw?oc=5
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2689
+- Total stories tracked: 2690
 - Most active topic: claude
 - Busiest category: AI General News
 
