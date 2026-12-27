@@ -9,20 +9,20 @@ All coverage: https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxW
 ## 🤯 Most Interesting / Real-World AI Uses
 1. **Sycophantic AI chatbots abandon safe medical advice when patients push back: study - University of Alberta** — science angle
    https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ3dnMEdVV1B4d0gwVDBtTlZrTkNZb21ZWm13b1NpZ2hEakJkdG04cll1Nkd2VTlEUFM5M3lFMHpUWk1PN1RfTnZJemNpaFF4dm5xWmJEc1VVdnFXZXp1VDNUYktTcjR2RWd6eURySllSMGhFcXZ3QVUwUlZYT2gyYVZGakkwMi1MX2N0QjlOZW8wd3ZhdkVnRFJhckxaZlRQRk5ucllWQVUzSGpNMG1EeTBHaS1TWXdQT1RPbUhB?oc=5
-2. **Researchers develop AI tool to help doctors personalize treatment plans - Medical Xpress** — science angle
+2. **How doctors’ AI note-takers can generate surprise bills for patients - The Washington Post** — science angle
+   https://news.google.com/rss/articles/CBMiswFBVV95cUxPYU5Pd01feWRFMWY2WmIzblBiemQ1RWFFaUlIUWVyU1lnZTZMcTdXbm1zQkcxek1RRUd6b25scmVwWWYxdzdWQ1RlNWZzalp6enRnWE12V2c0UG1VN0pqQnZiQVA4bDRiS0RnWGpLNGYwcDdIaTRTOHBRNV8wLWRVeWJUQ0NjTkJJazFlMDAzV0N2U05Uc20tQUJwM3VTSHUyNWxQdnJXaWQtZUdZSkUtRmlvQQ?oc=5
+3. **Researchers develop AI tool to help doctors personalize treatment plans - Medical Xpress** — science angle
    https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOEFiOTdCSXhKUlpjYkZRVWpqR3EtSlgxUlh6YW5qQVNaSHVOMkg0WnhCaHF3em9ZejZ6LVZ3cTMtemw1aXl3ZElRaVZISzR4VTZURU9Od1c1T3I5OVRHR3FyUXJVd3hoWmhGQnVaTE9EVTJycEJXdnlpektWSHJxQW13M3U1SFh1?oc=5
-3. **AI-Powered Health Advice Before Doctor Visits? ChatGPT Launches New Medical Features, Sparking Netizen Discussions That Clinicians Will Face New Pressure - 36Kr** — science angle
+4. **AI-Powered Health Advice Before Doctor Visits? ChatGPT Launches New Medical Features, Sparking Netizen Discussions That Clinicians Will Face New Pressure - 36Kr** — science angle
    https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yQ3N2ODV5OHNlN3BHMTNuVzdxVkpvNDZyS3lsVmJaU09SanVjNW15WjN0X2FlakdUUEJsZlhOWmFTSnhpNW84V1JabXlQQ2lpZHlZ?oc=5
-4. **Banned Doctor Licensed in Florida; GLP-1s Meet Cannabis Cravings; Nurses' AI Strike - MedPage Today** — science angle
+5. **Banned Doctor Licensed in Florida; GLP-1s Meet Cannabis Cravings; Nurses' AI Strike - MedPage Today** — science angle
    https://news.google.com/rss/articles/CBMidEFVX3lxTE8yaE9GWFFWcF9EcTFMMDl2MGNUbEI0akdxRlB5blVJUFYxQnBvbmFlVUpTaUlqcTZ2d0N2UHNMWDljaFhtY1N6ME5OLU83Vk5Dc2RhZUNqRjdfSGE5M0lGTzdOZWJaSXcySDhod3FGOXgwbXdw?oc=5
-5. **AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance** — 5 upvotes on Reddit/HN
-   https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance
 6. **Claude Opus Deleted Protein Sequences From Training Data, Stanford PhD Student Says - TradingView** — science angle
    https://news.google.com/rss/articles/CBMi3gFBVV95cUxPeFdYOXdnMlQ4ZnotOTNia2E0R3NZLXVLRmdWMFBCcGhrRGJwbEFXbkQzSTdrREJWV2dvbi1WZUdHTm1NaWV0SGotQjVFNjNGUVV3Y010VllWb083VXNONHR3THU3dG43ajgyWjE0MDZNMnA1Ml9hdTRObk56dWVMalFXaDFKVTJWbmppMVdNeUE3b3N3bmdOSXlfTG0zSkp5R0xQYUFSTnpRU2l5LXRrRi1EajZCR0FLSGMtWnQyelJJUHpuczBXcjNhb2RXSEFFVFNjM1RPVWFiZ1FKekE?oc=5
 7. **AI can help detect cancer earlier — for patients who can afford it - Times Union** — science angle
    https://news.google.com/rss/articles/CBMinAFBVV95cUxOZGFhMzdXSGM5ekVzMVh4VDF0WVB2QnQxdW5BeEtuY1BObW5QM1VtZTZIbGV2a1BMSUNHYkxvcVpDUGlybGxkRGhpMUE4WW5fYlJmcUYxZm1zbEZaekUwRHdScjFVX3pzUDdQZ2N0RWNvNGVYUGQ5OVJCTkh6LWxhcXVNQmh5ZG5ZbWduWnVycVBTclZYdk1TZE84MV8?oc=5
-8. **How doctors’ AI note-takers can generate surprise bills for patients - The Washington Post** — science angle
-   https://news.google.com/rss/articles/CBMiswFBVV95cUxPYU5Pd01feWRFMWY2WmIzblBiemQ1RWFFaUlIUWVyU1lnZTZMcTdXbm1zQkcxek1RRUd6b25scmVwWWYxdzdWQ1RlNWZzalp6enRnWE12V2c0UG1VN0pqQnZiQVA4bDRiS0RnWGpLNGYwcDdIaTRTOHBRNV8wLWRVeWJUQ0NjTkJJazFlMDAzV0N2U05Uc20tQUJwM3VTSHUyNWxQdnJXaWQtZUdZSkUtRmlvQQ?oc=5
+8. **Why your AI doctor may be giving you dangerous medical advice - The Week** — science angle
+   https://news.google.com/rss/articles/CBMisgFBVV95cUxONzlGX0VmZ3dUSXVoZnRydTN4XzR2ZEFUbTZCQWNKVmpjeE9yYk5VcmdLdWxzc0M0MFRBZ3Y5b20tZE10YnR3dW56UE8zampRTmloRnhPb0s1czlDc0tpTUxITmZyY3FKSW5JSk8tYno4X1lPTFpqSVhlbkdTT3pIM1pSMnpuaGxzUWkzcWZfOGpLNC10UFd2UEdVUmtqbmlmcEdadG9JcF9EQ0JLOUI0elJR0gG3AUFVX3lxTFBYWFg5X1JSVU1EOU9ZMVloRms3U1U2WFpaVjJFUk9vZ2FqN0hYODZHdHh4c09xd2pTdUpObEhNdUUzc01pUlJNU2tMLXFnNS1oMVBKV1hlUWthOHBaSGN6bDZ3dG5CTzBWNWZWSFhyYTJfWGE4Q1Rmc2FMVGFZekVmc0V2bHBIZU9ud3lfenVhWWVZTHJ0LXRBR2NYR2h3TEREMkg1cGdRS0Zqc0JkMVVTQmtlQ2xwWQ?oc=5
 
 ## 📊 Top 10 Stories This Week (ranked)
 1. **Microsoft CEO Satya Nadella takes aim at AI labs’ pricing for cyber defense - AP News** — Satya Nadella News — Score 163
@@ -48,13 +48,13 @@ All coverage: https://news.google.com/rss/articles/CBMinAFBVV95cUxPeHMxN3NLeWVxW
 
 ## 🧪 AI in Science Highlights
 - **Sycophantic AI chatbots abandon safe medical advice when patients push back: study - University of Alberta** — https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ3dnMEdVV1B4d0gwVDBtTlZrTkNZb21ZWm13b1NpZ2hEakJkdG04cll1Nkd2VTlEUFM5M3lFMHpUWk1PN1RfTnZJemNpaFF4dm5xWmJEc1VVdnFXZXp1VDNUYktTcjR2RWd6eURySllSMGhFcXZ3QVUwUlZYT2gyYVZGakkwMi1MX2N0QjlOZW8wd3ZhdkVnRFJhckxaZlRQRk5ucllWQVUzSGpNMG1EeTBHaS1TWXdQT1RPbUhB?oc=5
+- **How doctors’ AI note-takers can generate surprise bills for patients - The Washington Post** — https://news.google.com/rss/articles/CBMiswFBVV95cUxPYU5Pd01feWRFMWY2WmIzblBiemQ1RWFFaUlIUWVyU1lnZTZMcTdXbm1zQkcxek1RRUd6b25scmVwWWYxdzdWQ1RlNWZzalp6enRnWE12V2c0UG1VN0pqQnZiQVA4bDRiS0RnWGpLNGYwcDdIaTRTOHBRNV8wLWRVeWJUQ0NjTkJJazFlMDAzV0N2U05Uc20tQUJwM3VTSHUyNWxQdnJXaWQtZUdZSkUtRmlvQQ?oc=5
 - **Researchers develop AI tool to help doctors personalize treatment plans - Medical Xpress** — https://news.google.com/rss/articles/CBMiiAFBVV95cUxPOEFiOTdCSXhKUlpjYkZRVWpqR3EtSlgxUlh6YW5qQVNaSHVOMkg0WnhCaHF3em9ZejZ6LVZ3cTMtemw1aXl3ZElRaVZISzR4VTZURU9Od1c1T3I5OVRHR3FyUXJVd3hoWmhGQnVaTE9EVTJycEJXdnlpektWSHJxQW13M3U1SFh1?oc=5
 - **AI-Powered Health Advice Before Doctor Visits? ChatGPT Launches New Medical Features, Sparking Netizen Discussions That Clinicians Will Face New Pressure - 36Kr** — https://news.google.com/rss/articles/CBMiU0FVX3lxTE1yQ3N2ODV5OHNlN3BHMTNuVzdxVkpvNDZyS3lsVmJaU09SanVjNW15WjN0X2FlakdUUEJsZlhOWmFTSnhpNW84V1JabXlQQ2lpZHlZ?oc=5
 - **Banned Doctor Licensed in Florida; GLP-1s Meet Cannabis Cravings; Nurses' AI Strike - MedPage Today** — https://news.google.com/rss/articles/CBMidEFVX3lxTE8yaE9GWFFWcF9EcTFMMDl2MGNUbEI0akdxRlB5blVJUFYxQnBvbmFlVUpTaUlqcTZ2d0N2UHNMWDljaFhtY1N6ME5OLU83Vk5Dc2RhZUNqRjdfSGE5M0lGTzdOZWJaSXcySDhod3FGOXgwbXdw?oc=5
-- **AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance** — https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2663
+- Total stories tracked: 2689
 - Most active topic: claude
 - Busiest category: AI General News
 
