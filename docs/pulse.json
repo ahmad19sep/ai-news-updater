@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T22:32:27.843882+00:00",
+  "generated_at": "2026-12-29T07:14:18.973409+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,39 +7,12 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 31,
+      "hackernews": 29,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
-    {
-      "name": "I'm Exhausted",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=51083345",
-          "signal": "I'm Exhausted"
-        }
-      ],
-      "content_ideas": []
-    },
     {
       "name": "US launches airstrikes on Cuba",
       "category": "use_case",
@@ -68,6 +41,33 @@
       "content_ideas": []
     },
     {
+      "name": "I'm Exhausted",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=51083345",
+          "signal": "I'm Exhausted"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Chatgpt",
       "category": "tool_launch",
       "momentum": "hot",
@@ -90,11 +90,6 @@
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hF_dFgIqDs4",
-          "signal": "Secret ChatGPT Tricks 🤫 | Hidden ChatGPT Features Everyone Should Know #shorts"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=o0CqLsuE-zk",
           "signal": "first time use ai | brother and sister | first time use chatgpt | chatgpt | #chatgpt #funny #shorts"
         },
@@ -105,13 +100,18 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=J26snLKXqnI",
-          "signal": "I had ChatGPT Skydive play Minecraft.."
+          "url": "https://www.youtube.com/watch?v=pKyzTYd4boQ",
+          "signal": "I MADE MY OWN GAME FROM ChatGPT"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=pKyzTYd4boQ",
-          "signal": "I MADE MY OWN GAME FROM ChatGPT"
+          "url": "https://www.youtube.com/watch?v=SLh0ThnO7ZM",
+          "signal": "Can ChatGPT Skydive beat the Ender Dragon??"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=_QoV9V385jk",
+          "signal": "⚠️このワードはAIに聞かないで⚠️ #ai #chatgpt #動画編集"
         },
         {
           "platform": "youtube",
@@ -172,6 +172,33 @@
           "platform": "hackernews",
           "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
           "signal": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Deepseek",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+          "signal": "The Mind of a DeepSeek Engineer"
         }
       ],
       "content_ideas": []
@@ -243,7 +270,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 9,
+      "video_worthy": 10,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -253,62 +280,6 @@
           "platform": "hackernews",
           "url": "https://news.ycombinator.com/item?id=51092820",
           "signal": "Tell HN: I am still not convinced"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "cooling",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred",
-        "linkedin_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 9,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-          "signal": "Anthropic engineer argues Claude should have conditional lethal authority"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=IVl_aaBqCnU",
-          "signal": "Anthropic Just Launched Claude 3D Builds (Everything You Need to Know)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=lSPiaRaM8wI",
-          "signal": "Claude Just Became a Whole New AI With Opus 5.6 (6 New Updates You Need to See)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=gRPKnmJwwek",
-          "signal": "Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PBkk_NYlM38",
-          "signal": "This GitHub&#39;s #1 Trending Tool Just Replaced Every Claude Code Workflow"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=gZP1wMuvpfg",
-          "signal": "How To Make AI Cartoon Animation Videos with Seedance 2.6 &amp; Claude"
         }
       ],
       "content_ideas": []
@@ -341,6 +312,33 @@
       "content_ideas": []
     },
     {
+      "name": "Every \"rogue AI\" incident was prompted to go rogue",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 8,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://emeraldbook.org/news/dec-2526-2/",
+          "signal": "Every \"rogue AI\" incident was prompted to go rogue"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "AI in 2050: Three obsessions and a utopia",
       "category": "use_case",
       "momentum": "rising",
@@ -366,10 +364,12 @@
         }
       ],
       "content_ideas": []
-    },
+    }
+  ],
+  "rising_tools": [
     {
-      "name": "Intel GPU D270: Software Ready for Evolving AI Models",
-      "category": "use_case",
+      "name": "Deepseek",
+      "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
         "hackernews"
@@ -380,22 +380,20 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 6,
+      "video_worthy": 10,
       "monetization": {
-        "affiliate_likely": false,
+        "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
-          "signal": "Intel GPU D270: Software Ready for Evolving AI Models"
+          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+          "signal": "The Mind of a DeepSeek Engineer"
         }
       ],
       "content_ideas": []
-    }
-  ],
-  "rising_tools": [
+    },
     {
       "name": "Wan",
       "category": "tool_launch",
@@ -446,11 +444,6 @@
       "sources": [
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hF_dFgIqDs4",
-          "signal": "Secret ChatGPT Tricks 🤫 | Hidden ChatGPT Features Everyone Should Know #shorts"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=o0CqLsuE-zk",
           "signal": "first time use ai | brother and sister | first time use chatgpt | chatgpt | #chatgpt #funny #shorts"
         },
@@ -461,13 +454,18 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=J26snLKXqnI",
-          "signal": "I had ChatGPT Skydive play Minecraft.."
+          "url": "https://www.youtube.com/watch?v=pKyzTYd4boQ",
+          "signal": "I MADE MY OWN GAME FROM ChatGPT"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=pKyzTYd4boQ",
-          "signal": "I MADE MY OWN GAME FROM ChatGPT"
+          "url": "https://www.youtube.com/watch?v=SLh0ThnO7ZM",
+          "signal": "Can ChatGPT Skydive beat the Ender Dragon??"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=_QoV9V385jk",
+          "signal": "⚠️このワードはAIに聞かないで⚠️ #ai #chatgpt #動画編集"
         },
         {
           "platform": "youtube",
@@ -476,64 +474,8 @@
         }
       ],
       "content_ideas": []
-    },
-    {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "cooling",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred",
-        "linkedin_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 9,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.zerohedge.com/ai/elite-do-not-need-be-human-anthropic-engineer-says-claude-should-be-allowed-kill-then-deletes",
-          "signal": "Anthropic engineer argues Claude should have conditional lethal authority"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=IVl_aaBqCnU",
-          "signal": "Anthropic Just Launched Claude 3D Builds (Everything You Need to Know)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=lSPiaRaM8wI",
-          "signal": "Claude Just Became a Whole New AI With Opus 5.6 (6 New Updates You Need to See)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=gRPKnmJwwek",
-          "signal": "Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PBkk_NYlM38",
-          "signal": "This GitHub&#39;s #1 Trending Tool Just Replaced Every Claude Code Workflow"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=gZP1wMuvpfg",
-          "signal": "How To Make AI Cartoon Animation Videos with Seedance 2.6 &amp; Claude"
-        }
-      ],
-      "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "I'm Exhausted — strongest signal this cycle"
+  "tool_of_week_candidate": "US launches airstrikes on Cuba — strongest signal this cycle"
 }
