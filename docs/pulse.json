@@ -1,72 +1,16 @@
 {
-  "generated_at": "2026-12-29T07:14:18.973409+00:00",
+  "generated_at": "2026-12-29T20:00:45.289025+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
-      "hackernews",
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 29,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
-    {
-      "name": "US launches airstrikes on Cuba",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
-          "signal": "US launches airstrikes on Cuba"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "I'm Exhausted",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=51083345",
-          "signal": "I'm Exhausted"
-        }
-      ],
-      "content_ideas": []
-    },
     {
       "name": "Chatgpt",
       "category": "tool_launch",
@@ -110,105 +54,63 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=_QoV9V385jk",
-          "signal": "⚠️このワードはAIに聞かないで⚠️ #ai #chatgpt #動画編集"
+          "url": "https://www.youtube.com/watch?v=5UHmK423JmY",
+          "signal": "Le pido a ChatGPT que cuide mi pollito (parte 3) 🎄💀"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=gGSNavhFLLE",
-          "signal": "Try This SECRET ChatGPT Photo Editing Commands !"
+          "url": "https://www.youtube.com/watch?v=aW5FJlLEa9Q",
+          "signal": "chatgpt NEEDS to be SHUT DOWN 😭 😭 🙏🙏 #funny #fyp #chatgpt #jokes #memes #steak #comedy"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Japan's word of the year is 'gyurareru', a term for losing your job to",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews",
-        "linkedin_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "practical_earning",
-      "best_format": "long_form",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.nippon.com/en/articles/-/58275",
-          "signal": "Japan's word of the year is 'gyurareru', a term for losing your job to AI"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://epoch.ai/data-insights/nvidia-euv-capacity-share",
-          "signal": "Nvidia's AI chips use 6–9% of world EUV capacity, up from 1% in 2023"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Deepseek",
+      "name": "Claude",
       "category": "tool_launch",
-      "momentum": "rising",
+      "momentum": "cooling",
       "platforms": [
-        "hackernews"
+        "facebook_inferred",
+        "instagram_inferred",
+        "linkedin_inferred",
+        "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
       "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
+      "best_format": "reel",
+      "video_worthy": 3,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
-          "platform": "hackernews",
-          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-          "signal": "The Mind of a DeepSeek Engineer"
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=gRPKnmJwwek",
+          "signal": "Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=PBkk_NYlM38",
+          "signal": "This GitHub&#39;s #1 Trending Tool Just Replaced Every Claude Code Workflow"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=reKz9JfIjTM",
+          "signal": "5 New Claude AI Side Hustles to Start in 2027 (Even If You Have a 9-5)"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Wan",
+      "name": "Gemini",
       "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
-        "hackernews"
+        "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
@@ -216,151 +118,21 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 10,
+      "video_worthy": 2,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
-          "platform": "hackernews",
-          "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
-          "signal": "Geoffrey Hinton wants open weights banned"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "SomebodyGPT – Humans Replace AI",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=erXXgbu2Sqw",
+          "signal": "ONE CLICK AI Documentary with Gemini? 😱 10 Minutes for FREE! | 2027"
+        },
         {
-          "platform": "hackernews",
-          "url": "https://somebodygpt.com/",
-          "signal": "SomebodyGPT – Humans Replace AI"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Tell HN: I am still not convinced",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=51092820",
-          "signal": "Tell HN: I am still not convinced"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "AI debt insurance cost surges to record level",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 9,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.ft.com/content/919bc3ef-13a5-41d0-8871-afe4666240de",
-          "signal": "AI debt insurance cost surges to record level"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Every \"rogue AI\" incident was prompted to go rogue",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 8,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://emeraldbook.org/news/dec-2526-2/",
-          "signal": "Every \"rogue AI\" incident was prompted to go rogue"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "AI in 2050: Three obsessions and a utopia",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 8,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://royalsociety.org/opinions/2026/12/ai-in-2050-three-obsessions-and-a-utopia/",
-          "signal": "AI in 2050: Three obsessions and a utopia"
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=chatgpt%20vs%20gemini",
+          "signal": "chatgpt vs gemini"
         }
       ],
       "content_ideas": []
@@ -368,11 +140,11 @@
   ],
   "rising_tools": [
     {
-      "name": "Deepseek",
+      "name": "Gemini",
       "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
-        "hackernews"
+        "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
@@ -380,43 +152,21 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 10,
+      "video_worthy": 2,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
-          "platform": "hackernews",
-          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-          "signal": "The Mind of a DeepSeek Engineer"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Wan",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=erXXgbu2Sqw",
+          "signal": "ONE CLICK AI Documentary with Gemini? 😱 10 Minutes for FREE! | 2027"
+        },
         {
-          "platform": "hackernews",
-          "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
-          "signal": "Geoffrey Hinton wants open weights banned"
+          "platform": "youtube",
+          "url": "https://www.youtube.com/results?search_query=chatgpt%20vs%20gemini",
+          "signal": "chatgpt vs gemini"
         }
       ],
       "content_ideas": []
@@ -464,18 +214,58 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=_QoV9V385jk",
-          "signal": "⚠️このワードはAIに聞かないで⚠️ #ai #chatgpt #動画編集"
+          "url": "https://www.youtube.com/watch?v=5UHmK423JmY",
+          "signal": "Le pido a ChatGPT que cuide mi pollito (parte 3) 🎄💀"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=gGSNavhFLLE",
-          "signal": "Try This SECRET ChatGPT Photo Editing Commands !"
+          "url": "https://www.youtube.com/watch?v=aW5FJlLEa9Q",
+          "signal": "chatgpt NEEDS to be SHUT DOWN 😭 😭 🙏🙏 #funny #fyp #chatgpt #jokes #memes #steak #comedy"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "cooling",
+      "platforms": [
+        "facebook_inferred",
+        "instagram_inferred",
+        "linkedin_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 3,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=gRPKnmJwwek",
+          "signal": "Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=PBkk_NYlM38",
+          "signal": "This GitHub&#39;s #1 Trending Tool Just Replaced Every Claude Code Workflow"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=reKz9JfIjTM",
+          "signal": "5 New Claude AI Side Hustles to Start in 2027 (Even If You Have a 9-5)"
         }
       ],
       "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "US launches airstrikes on Cuba — strongest signal this cycle"
+  "tool_of_week_candidate": "Chatgpt — strongest signal this cycle"
 }
