@@ -1,4 +1,4 @@
-# 🗞️ AI THIS WEEK — 21 Dec 2026 to 28 Dec 2026
+# 🗞️ AI THIS WEEK — 22 Dec 2026 to 29 Dec 2026
 
 ## 🔥 Biggest Story of the Week
 **OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - Click2Houston**
@@ -15,12 +15,12 @@ All coverage: https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVmhWU3pLOEdye
    https://news.google.com/rss/articles/CBMidEFVX3lxTE8yaE9GWFFWcF9EcTFMMDl2MGNUbEI0akdxRlB5blVJUFYxQnBvbmFlVUpTaUlqcTZ2d0N2UHNMWDljaFhtY1N6ME5OLU83Vk5Dc2RhZUNqRjdfSGE5M0lGTzdOZWJaSXcySDhod3FGOXgwbXdw?oc=5
 4. **Doctors worried after AI found to abandon medical advice as patients push back** — 1 upvotes on Reddit/HN
    https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients
-5. **Doctors find 13 AI chatbot models trade safe care for patient approval - Cryptopolitan** — science angle
-   https://news.google.com/rss/articles/CBMigAFBVV95cUxNbDlpOW9jdTVXc2FsaFF0SWZjb0NTbEtlYXlHLUdNenBkV2xlQkI5R19UR1lENVB0MHFwMHJrZVdnaHhpYnY4b1B2OFhmRFZTTV9yMjlBZktGc0RHenFYWDFaYi16cUM5cFFaVm16LXNnS09WakxJalBRZ1Rpdm9JLQ?oc=5
-6. **"What takes a doctor 10 years to learn, AI solves in 10 seconds" - CTech** — science angle
+5. **"What takes a doctor 10 years to learn, AI solves in 10 seconds" - CTech** — science angle
    https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwN0ZhaE96ck56Q0FTc2JuMGNDcVVuaW4tTHd6dlQ4ZnhyQ0VKc2RjS2J3Zng4Z081bEZtYUpBbnZ3WGxUWU1pZU9VX25tckltMDBfdUtPMjZrcnJHV1Vrdk45a0w5Nm8?oc=5
-7. **AI chatbots know when you need a doctor. Argue a little and they’ll let you stay home. - Digital Trends** — science angle
+6. **AI chatbots know when you need a doctor. Argue a little and they’ll let you stay home. - Digital Trends** — science angle
    https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS3Y4R2ZoSV9JMmdHZ0hocWlqYTQta21Nd2F2QWl5d09GLU5la3BncnY5MWtjLUNiYTA5Ujd3d0NPeDdpY3B1VTM2cXVxTzFfdUJNbjBVUUhDV0NZOE1MZEstUzVNelNRTlBjc3JSYWc3b3AtMXNzVDAyOTBvNjVOVmFjelZrd0xNaktfWFBkb0tiUm51V1lIbWtRV0RLdmVLNkxjMFhFNXppbVNVTE5fUFJIVTNmNXVYa1FNMENnUDlaQQ?oc=5
+7. **AI is changing life on college campuses, adding to concerns about student mental health - NMSU Round Up** — science angle
+   https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeXprekNNWkZGRC1WcXVqY0lkY2FXMkpaWW5VenNaTGlIMXFMenlmWWpLRGVrZ2FhREtPeEJheGdjejRxd2VSMHBoaTRjOWN6bkpVS2V6cVNLVVI4QS14Yk85ejhOQmtRdHk5OEphNlAxMUdxR01wWG4wY29IUVBUUUswUjhJMTZ0MkxmLVRlRkk5ZXVISDgwZGNGUVpkZl9TcGlhVGlGMl9HRDhxNnN6dW1qSGxkVWVYRkc5N2dsYk4taVk?oc=5
 8. **AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance** — 5 upvotes on Reddit/HN
    https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance
 
@@ -35,16 +35,16 @@ All coverage: https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVmhWU3pLOEdye
    https://news.google.com/rss/articles/CBMipwFBVV95cUxPZXpZSHBoRFdBeVdRTXdjWVhCZ2w1MmhLVFV3endONlpzZ21zSjg4anQ2YUNpRHlmaEcyLVNTdHU4T1JCTmloX3JCOEY1TWR4NUZJZGY4SHd5czVLQ29faldvMk02U184TFlvODhpZTY4WWFBSjc0eGxvYzdSeFJtREVkQ3pvX0d6cjFhNUJEWHFwQ2k0VnVRN1ByZldmMkI2SXRxLTVlcw?oc=5
 5. **Microsoft CEO Satya Nadella isn't so sure AI will leave people better off** — Satya Nadella News — Score 56
    http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31b5088fb8446b9f6ba091a916e2cd&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmicrosoft-ceo-satya-nadella-isnt-so-sure-ai-will-leave-people-better-off%2far-AA2kqCGD&c=7724209693494500076&mkt=en-us
-6. **Mistral Discovery: Frontier AI in the hands of scientists** — Hacker News AI — Score 54.1
+6. **China seeks to steer AI development, strengthen safety governance through new legislation** — beijingnews — Score 56
+   http://www.beijingnews.net/news/279529888/china-seeks-to-steer-ai-development-strengthen-safety-governance-through-new-legislation
+7. **Mistral Discovery: Frontier AI in the hands of scientists** — Hacker News AI — Score 54.1
    https://mistral.ai/news/mistral-discovery/
-7. **Ask HN: Any way we could have an additional, non-AI frontpage?** — Hacker News AI — Score 50.2
+8. **Mistral AI discloses breach, asks users to rotate credentials - BleepingComputer** — Mistral News — Score 53
+   https://news.google.com/rss/articles/CBMisgFBVV95cUxPN21wTEh5U0pZU2JfNnFZVXNrX1lZOVJiZXRhTjZOdGxvNWt0X3JhaWMwOVNZOEx0dzdOempKb3pwVjg4eDh3ZjlVdjVwcngxeDRNak0zM0wySWZCMEY5dlRpWXhWT3h4N2VIZEpmNmU5VTNYbS0xTlYwVndYWGw4dW01NU1XUmNyd2dRUGJjNXJQb2g0OTB6TC1PVm41eVE3ZUFGRW15SW96Um5yZkFhM1hR0gG3AUFVX3lxTFByX2VrOTQ5RkU2bThtVFQtMndXdkFmNXJrejIwMnZyallpbjBtM1dINHRxQ0R5eTVWM3p4N2lwTXJnZl9DbXhqV0lOZElNdlVhZm5pbUlQMTdTMlUzU1A3U3FpOGlQeEhUdk9fVDdnSE9BV1FhTHM0UU11ZTVGdVlnZjBwUlFqYXdEcl80cUdsOFRZeHRlc3BqSk4yMEtCMlNzUktJZkx4QVYzNDNGZDQ1RUpXX2dDaw?oc=5
+9. **Ask HN: Any way we could have an additional, non-AI frontpage?** — Hacker News AI — Score 50.2
    https://news.ycombinator.com/item?id=51004044
-8. **Anthropic launches Claude Opus 5.6 and Sonnet 5.6 - TestingCatalog AI News** — Breaking Claude — Score 48
-   https://news.google.com/rss/articles/CBMiiAFBVV95cUxQd2VHamZFaUU4MUdUOTBnVGVUTG9jSUMxUWw5azY5NFRSUkNjM3JuRW5NdjhfckdQUm0wZ1RkQ2RlbDF0UGhUY0NnQ1dNZHJkcHNZeDd2b1JsaFFIUWJ2T0NnRTlYQVhoM2ZBSlMtNUdYMVZMQ0x6Q3BIX2E0WDJzRFNtLVFWRmpN?oc=5
-9. **Sycophantic AI chatbots abandon safe medical advice when patients push back: study - University of Alberta** — AI in Health — Score 48
+10. **Sycophantic AI chatbots abandon safe medical advice when patients push back: study - University of Alberta** — AI in Health — Score 48
    https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ3dnMEdVV1B4d0gwVDBtTlZrTkNZb21ZWm13b1NpZ2hEakJkdG04cll1Nkd2VTlEUFM5M3lFMHpUWk1PN1RfTnZJemNpaFF4dm5xWmJEc1VVdnFXZXp1VDNUYktTcjR2RWd6eURySllSMGhFcXZ3QVUwUlZYT2gyYVZGakkwMi1MX2N0QjlOZW8wd3ZhdkVnRFJhckxaZlRQRk5ucllWQVUzSGpNMG1EeTBHaS1TWXdQT1RPbUhB?oc=5
-10. **Jensen Huang says Nvidia will now be a frontier AI model company** — Hacker News AI — Score 47.2
-   https://vectorwire.ai/article/jensen-huang-says-nvidia-will-now-be-a-frontier-ai-model-company-9abdda
 
 ## 🧪 AI in Science Highlights
 - **Sycophantic AI chatbots abandon safe medical advice when patients push back: study - University of Alberta** — https://news.google.com/rss/articles/CBMivgFBVV95cUxQQ3dnMEdVV1B4d0gwVDBtTlZrTkNZb21ZWm13b1NpZ2hEakJkdG04cll1Nkd2VTlEUFM5M3lFMHpUWk1PN1RfTnZJemNpaFF4dm5xWmJEc1VVdnFXZXp1VDNUYktTcjR2RWd6eURySllSMGhFcXZ3QVUwUlZYT2gyYVZGakkwMi1MX2N0QjlOZW8wd3ZhdkVnRFJhckxaZlRQRk5ucllWQVUzSGpNMG1EeTBHaS1TWXdQT1RPbUhB?oc=5
@@ -54,7 +54,7 @@ All coverage: https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVmhWU3pLOEdye
 - **Doctors worried after AI found to abandon medical advice as patients push back** — https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2498
+- Total stories tracked: 2466
 - Most active topic: claude
 - Busiest category: AI General News
 
