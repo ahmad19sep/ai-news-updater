@@ -15,14 +15,14 @@ All coverage: https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVmhWU3pLOEdye
    https://news.google.com/rss/articles/CBMidEFVX3lxTE8yaE9GWFFWcF9EcTFMMDl2MGNUbEI0akdxRlB5blVJUFYxQnBvbmFlVUpTaUlqcTZ2d0N2UHNMWDljaFhtY1N6ME5OLU83Vk5Dc2RhZUNqRjdfSGE5M0lGTzdOZWJaSXcySDhod3FGOXgwbXdw?oc=5
 4. **Doctors worried after AI found to abandon medical advice as patients push back** — 1 upvotes on Reddit/HN
    https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients
-5. **"What takes a doctor 10 years to learn, AI solves in 10 seconds" - CTech** — science angle
-   https://news.google.com/rss/articles/CBMiZ0FVX3lxTFBwN0ZhaE96ck56Q0FTc2JuMGNDcVVuaW4tTHd6dlQ4ZnhyQ0VKc2RjS2J3Zng4Z081bEZtYUpBbnZ3WGxUWU1pZU9VX25tckltMDBfdUtPMjZrcnJHV1Vrdk45a0w5Nm8?oc=5
-6. **AI chatbots know when you need a doctor. Argue a little and they’ll let you stay home. - Digital Trends** — science angle
+5. **AI chatbots know when you need a doctor. Argue a little and they’ll let you stay home. - Digital Trends** — science angle
    https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS3Y4R2ZoSV9JMmdHZ0hocWlqYTQta21Nd2F2QWl5d09GLU5la3BncnY5MWtjLUNiYTA5Ujd3d0NPeDdpY3B1VTM2cXVxTzFfdUJNbjBVUUhDV0NZOE1MZEstUzVNelNRTlBjc3JSYWc3b3AtMXNzVDAyOTBvNjVOVmFjelZrd0xNaktfWFBkb0tiUm51V1lIbWtRV0RLdmVLNkxjMFhFNXppbVNVTE5fUFJIVTNmNXVYa1FNMENnUDlaQQ?oc=5
-7. **AI is changing life on college campuses, adding to concerns about student mental health - NMSU Round Up** — science angle
+6. **AI is changing life on college campuses, adding to concerns about student mental health - NMSU Round Up** — science angle
    https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeXprekNNWkZGRC1WcXVqY0lkY2FXMkpaWW5VenNaTGlIMXFMenlmWWpLRGVrZ2FhREtPeEJheGdjejRxd2VSMHBoaTRjOWN6bkpVS2V6cVNLVVI4QS14Yk85ejhOQmtRdHk5OEphNlAxMUdxR01wWG4wY29IUVBUUUswUjhJMTZ0MkxmLVRlRkk5ZXVISDgwZGNGUVpkZl9TcGlhVGlGMl9HRDhxNnN6dW1qSGxkVWVYRkc5N2dsYk4taVk?oc=5
-8. **AI Chatbots Abandon Safe Medical Advice When Facing Patient Resistance** — 5 upvotes on Reddit/HN
-   https://hms.harvard.edu/news/ai-chatbots-abandon-safe-medical-advice-when-facing-patient-resistance
+7. **As health AI exploded in 2026, here’s how researchers met the moment with evidence - STAT** — science angle
+   https://news.google.com/rss/articles/CBMijAFBVV95cUxNbHhTVVY4OFNfbGRhbjN3a25WUElfWFJhcUduOEhaMVpJQ0dEdkxXOGtDQ1M0d3Nwa1hoZVJianFleU5KWm50ZnY4RjlTR1NHUldxQ0N4Vk5vLUE4WWhxcm1HUDRPUGlpZDJHU2xVMVJoTkpMWFBfZ0FVY2tHZGFmT0tGaktPeG5tMi1Icw?oc=5
+8. **Beware of AI-Generated Fake Doctor Ads ... Ministry Uncovers 365 Cases - 매일경제** — science angle
+   https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jM29OdXlrYlJRNW53NGZaVjZWcG5UVkhpMEt3anlKYXp2aURpdDR4NW5PLWthWTdmWU56NUxscVhpSHNrMVR2X3c4OA?oc=5
 
 ## 📊 Top 10 Stories This Week (ranked)
 1. **OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - Click2Houston** — Dario Amodei News — Score 113
@@ -54,7 +54,7 @@ All coverage: https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVmhWU3pLOEdye
 - **Doctors worried after AI found to abandon medical advice as patients push back** — https://www.theguardian.com/science/2026/dec/24/doctors-ai-abandon-medical-advice-patients
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2466
+- Total stories tracked: 2553
 - Most active topic: claude
 - Busiest category: AI General News
 
