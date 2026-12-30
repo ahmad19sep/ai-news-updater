@@ -1,4 +1,4 @@
-# 🗞️ AI THIS WEEK — 22 Dec 2026 to 29 Dec 2026
+# 🗞️ AI THIS WEEK — 23 Dec 2026 to 30 Dec 2026
 
 ## 🔥 Biggest Story of the Week
 **OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - Click2Houston**
@@ -27,18 +27,18 @@ All coverage: https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVmhWU3pLOEdye
 ## 📊 Top 10 Stories This Week (ranked)
 1. **OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - Click2Houston** — Dario Amodei News — Score 113
    https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVmhWU3pLOEdyeDExRVVHZHVBeU54UjF3S3FsWnRfc3BmSUxvNXF3Sm9HSjUtQkx4c244Nl9HbGtPRzF3MlpVZTZXOVozZTJFemdnQTFONlV5WlpEMFFCNDFkeVNlR0xPbDZhOXJPbmJFeHRxLW5aeE95YlhrYmpOUFg1RnNSSDFTWXFHeDNReWtpaExQYnZWaDFMeWZGSHEyQmxfVF9ZdDg5Wmx6MjBmdWt5RElVOEV4Q2ZYODNBbE03cVF3VDJpbVZndHl3T3Zm?oc=5
-2. **France's Mistral AI launches scientific research unit to develop open AI tools for researchers - The Economic Times** — Mistral News — Score 60
-   https://news.google.com/rss/articles/CBMihwJBVV95cUxPbUNKOEkzSHBnU0loYVdFdlJkMURWTExzV1ozMGRKUDI3RUpyTXNjOG5PVWZiZG9ZaGRYRGxCMXNVcGc0SkE5Q25WTmNWcUJ0R1c3N0FsdHJlRzdBV2dka2NRNTlnNDRMemlzQVVSX3hkMklIRnJVbTJNZ1RUUDFsWnByM184SGdzZk0zQUNtWEhXUVdKWnlzTUlUSTd2dXJFdGZzemFDMHhWVDdONXVtemtfTFFEVFhOa0NxdmpsQjZDbmtWUl9EejVqUFVaWFNJZFdXUi1aOHRYclRKMUhPQ0tLMTNXNnh4Q0FVcnNtbjhBOXFWWVFBS3JON1J1QWRWWWlZbDcyVdIBjAJBVV95cUxNTTdZNndKX3F5MmY4MUlKLVlhWFIzcVNuMXliRTFZblM4SU5WOW5vSDR2QldCRWtOUGNGQjV3RmVlRFBuZjRHSkp2VUk2NTg3QnJJVnN3VktLX01JMUJXQWd0dTNqM2NFblQ3UHAtY1JmOTRnanQ4S1RyUzRMcFIyQXlTVGJpM1VJbDAxMThfZ2FxTHlVTVE3RE9feEtTNUFBUG92X0o4Y21GdmpVaTlfd2dwYlFCQ3o1a0hGNGxIRVlBVDBUdlNNSENxemFuaDhGaDE5VHRUaU13X3dHeHhOUjdkNmRvVFNCSE5pSVZvVk5TUGJydmtMM184QzFJSmhHYXZGdXB1SEtBVWRs?oc=5
-3. **ZenMux Now Offers Claude Opus 5.6 and Claude Sonnet 5.6 - The Detroit News** — Anthropic News — Score 60
-   https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3dlaFJBNlNwWVdrNm1MbUVHcE04bVZFU3JsNmtoMGRvRndOTVk4ckV5V0JuLUMxMEhBQldQZzBkSmdkcGt0Vlk3bnZjb2l6U2RjZDlUUjZYbjNXbUtxOHFIRDJ2WDdsRVJfZU8zNktPOXNTQzVteVZTZFBHaTI0bWhZUGc2a3JjRV9CbFpHSzZpa0l6ai1td2tWNlpSbFhNcEFaUmw4WXlLM2RGdFZIdQ?oc=5
-4. **China seeks to steer AI development, strengthen safety governance through new legislation** — beijingnews — Score 56
-   http://www.beijingnews.net/news/279529888/china-seeks-to-steer-ai-development-strengthen-safety-governance-through-new-legislation
-5. **Mistral Discovery: Frontier AI in the hands of scientists** — Hacker News AI — Score 54.1
-   https://mistral.ai/news/mistral-discovery/
-6. **How Anthropic CEO Dario Amodei Uses Claude to Make Company Decisions - Business Insider** — Dario Amodei News — Score 53
-   https://news.google.com/rss/articles/CBMipwFBVV95cUxPZXpZSHBoRFdBeVdRTXdjWVhCZ2w1MmhLVFV3endONlpzZ21zSjg4anQ2YUNpRHlmaEcyLVNTdHU4T1JCTmloX3JCOEY1TWR4NUZJZGY4SHd5czVLQ29faldvMk02U184TFlvODhpZTY4WWFBSjc0eGxvYzdSeFJtREVkQ3pvX0d6cjFhNUJEWHFwQ2k0VnVRN1ByZldmMkI2SXRxLTVlcw?oc=5
-7. **Microsoft CEO Satya Nadella isn't so sure AI will leave people better off** — Satya Nadella News — Score 53
+2. **Microsoft CEO Satya Nadella isn't so sure AI will leave people better off** — Satya Nadella News — Score 63
    http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31b5088fb8446b9f6ba091a916e2cd&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmicrosoft-ceo-satya-nadella-isnt-so-sure-ai-will-leave-people-better-off%2far-AA2kqCGD&c=7724209693494500076&mkt=en-us
+3. **France's Mistral AI launches scientific research unit to develop open AI tools for researchers - The Economic Times** — Mistral News — Score 60
+   https://news.google.com/rss/articles/CBMihwJBVV95cUxPbUNKOEkzSHBnU0loYVdFdlJkMURWTExzV1ozMGRKUDI3RUpyTXNjOG5PVWZiZG9ZaGRYRGxCMXNVcGc0SkE5Q25WTmNWcUJ0R1c3N0FsdHJlRzdBV2dka2NRNTlnNDRMemlzQVVSX3hkMklIRnJVbTJNZ1RUUDFsWnByM184SGdzZk0zQUNtWEhXUVdKWnlzTUlUSTd2dXJFdGZzemFDMHhWVDdONXVtemtfTFFEVFhOa0NxdmpsQjZDbmtWUl9EejVqUFVaWFNJZFdXUi1aOHRYclRKMUhPQ0tLMTNXNnh4Q0FVcnNtbjhBOXFWWVFBS3JON1J1QWRWWWlZbDcyVdIBjAJBVV95cUxNTTdZNndKX3F5MmY4MUlKLVlhWFIzcVNuMXliRTFZblM4SU5WOW5vSDR2QldCRWtOUGNGQjV3RmVlRFBuZjRHSkp2VUk2NTg3QnJJVnN3VktLX01JMUJXQWd0dTNqM2NFblQ3UHAtY1JmOTRnanQ4S1RyUzRMcFIyQXlTVGJpM1VJbDAxMThfZ2FxTHlVTVE3RE9feEtTNUFBUG92X0o4Y21GdmpVaTlfd2dwYlFCQ3o1a0hGNGxIRVlBVDBUdlNNSENxemFuaDhGaDE5VHRUaU13X3dHeHhOUjdkNmRvVFNCSE5pSVZvVk5TUGJydmtMM184QzFJSmhHYXZGdXB1SEtBVWRs?oc=5
+4. **ZenMux Now Offers Claude Opus 5.6 and Claude Sonnet 5.6 - The Detroit News** — Anthropic News — Score 60
+   https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3dlaFJBNlNwWVdrNm1MbUVHcE04bVZFU3JsNmtoMGRvRndOTVk4ckV5V0JuLUMxMEhBQldQZzBkSmdkcGt0Vlk3bnZjb2l6U2RjZDlUUjZYbjNXbUtxOHFIRDJ2WDdsRVJfZU8zNktPOXNTQzVteVZTZFBHaTI0bWhZUGc2a3JjRV9CbFpHSzZpa0l6ai1td2tWNlpSbFhNcEFaUmw4WXlLM2RGdFZIdQ?oc=5
+5. **China seeks to steer AI development, strengthen safety governance through new legislation** — beijingnews — Score 56
+   http://www.beijingnews.net/news/279529888/china-seeks-to-steer-ai-development-strengthen-safety-governance-through-new-legislation
+6. **Mistral Discovery: Frontier AI in the hands of scientists** — Hacker News AI — Score 54.1
+   https://mistral.ai/news/mistral-discovery/
+7. **How Anthropic CEO Dario Amodei Uses Claude to Make Company Decisions - Business Insider** — Dario Amodei News — Score 53
+   https://news.google.com/rss/articles/CBMipwFBVV95cUxPZXpZSHBoRFdBeVdRTXdjWVhCZ2w1MmhLVFV3endONlpzZ21zSjg4anQ2YUNpRHlmaEcyLVNTdHU4T1JCTmloX3JCOEY1TWR4NUZJZGY4SHd5czVLQ29faldvMk02U184TFlvODhpZTY4WWFBSjc0eGxvYzdSeFJtREVkQ3pvX0d6cjFhNUJEWHFwQ2k0VnVRN1ByZldmMkI2SXRxLTVlcw?oc=5
 8. **Mistral AI discloses breach, asks users to rotate credentials - BleepingComputer** — Mistral News — Score 53
    https://news.google.com/rss/articles/CBMisgFBVV95cUxPN21wTEh5U0pZU2JfNnFZVXNrX1lZOVJiZXRhTjZOdGxvNWt0X3JhaWMwOVNZOEx0dzdOempKb3pwVjg4eDh3ZjlVdjVwcngxeDRNak0zM0wySWZCMEY5dlRpWXhWT3h4N2VIZEpmNmU5VTNYbS0xTlYwVndYWGw4dW01NU1XUmNyd2dRUGJjNXJQb2g0OTB6TC1PVm41eVE3ZUFGRW15SW96Um5yZkFhM1hR0gG3AUFVX3lxTFByX2VrOTQ5RkU2bThtVFQtMndXdkFmNXJrejIwMnZyallpbjBtM1dINHRxQ0R5eTVWM3p4N2lwTXJnZl9DbXhqV0lOZElNdlVhZm5pbUlQMTdTMlUzU1A3U3FpOGlQeEhUdk9fVDdnSE9BV1FhTHM0UU11ZTVGdVlnZjBwUlFqYXdEcl80cUdsOFRZeHRlc3BqSk4yMEtCMlNzUktJZkx4QVYzNDNGZDQ1RUpXX2dDaw?oc=5
 9. **Ask HN: Any way we could have an additional, non-AI frontpage?** — Hacker News AI — Score 50.2
@@ -54,7 +54,7 @@ All coverage: https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVmhWU3pLOEdye
 - **AI chatbots know when you need a doctor. Argue a little and they’ll let you stay home. - Digital Trends** — https://news.google.com/rss/articles/CBMiwgFBVV95cUxOS3Y4R2ZoSV9JMmdHZ0hocWlqYTQta21Nd2F2QWl5d09GLU5la3BncnY5MWtjLUNiYTA5Ujd3d0NPeDdpY3B1VTM2cXVxTzFfdUJNbjBVUUhDV0NZOE1MZEstUzVNelNRTlBjc3JSYWc3b3AtMXNzVDAyOTBvNjVOVmFjelZrd0xNaktfWFBkb0tiUm51V1lIbWtRV0RLdmVLNkxjMFhFNXppbVNVTE5fUFJIVTNmNXVYa1FNMENnUDlaQQ?oc=5
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2468
+- Total stories tracked: 2419
 - Most active topic: claude
 - Busiest category: AI General News
 
