@@ -1,16 +1,126 @@
 {
-  "generated_at": "2026-12-29T20:00:45.289025+00:00",
+  "generated_at": "2026-12-30T06:36:23.628489+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
+      "hackernews",
       "youtube"
     ],
     "signal_counts": {
+      "hackernews": 33,
       "youtube": 106
     },
     "llm_provider": null
   },
   "trends": [
+    {
+      "name": "US launches airstrikes on Cuba",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://apnews.com/article/cuba-us-attack-31f06da8fbbb543007301cf1b18bf8d1",
+          "signal": "US launches airstrikes on Cuba"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "I'm Exhausted",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=51083345",
+          "signal": "I'm Exhausted"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Unauthorized exfiltration from a testing environment",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "signal": "Unauthorized exfiltration from a testing environment"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Deepseek",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+          "signal": "The Mind of a DeepSeek Engineer"
+        }
+      ],
+      "content_ideas": []
+    },
     {
       "name": "Chatgpt",
       "category": "tool_launch",
@@ -49,18 +159,45 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=SLh0ThnO7ZM",
-          "signal": "Can ChatGPT Skydive beat the Ender Dragon??"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=5UHmK423JmY",
-          "signal": "Le pido a ChatGPT que cuide mi pollito (parte 3) 🎄💀"
+          "url": "https://www.youtube.com/watch?v=WndetcUJ2CI",
+          "signal": "ChatGPT Finally Snapped #shorts #fyp #viral #chatgpt #skit"
         },
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=aW5FJlLEa9Q",
           "signal": "chatgpt NEEDS to be SHUT DOWN 😭 😭 🙏🙏 #funny #fyp #chatgpt #jokes #memes #steak #comedy"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=5UHmK423JmY",
+          "signal": "Le pido a ChatGPT que cuide mi pollito (parte 3) 🎄💀"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Sony updates PlayStation privacy policy with AI rules users can't opt ",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.notebookcheck.net/New-PlayStation-Privacy-Policy-lets-Sony-train-AI-on-personal-data-with-no-opt-out.1488073.0.html",
+          "signal": "Sony updates PlayStation privacy policy with AI rules users can't opt out of"
         }
       ],
       "content_ideas": []
@@ -68,9 +205,10 @@
     {
       "name": "Claude",
       "category": "tool_launch",
-      "momentum": "cooling",
+      "momentum": "rising",
       "platforms": [
         "facebook_inferred",
+        "hackernews",
         "instagram_inferred",
         "linkedin_inferred",
         "youtube"
@@ -81,12 +219,17 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "reel",
-      "video_worthy": 3,
+      "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
       },
       "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "signal": "Anthropic removes Claude feature that silently scanned your devices"
+        },
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=gRPKnmJwwek",
@@ -99,18 +242,18 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=reKz9JfIjTM",
-          "signal": "5 New Claude AI Side Hustles to Start in 2027 (Even If You Have a 9-5)"
+          "url": "https://www.youtube.com/watch?v=gZP1wMuvpfg",
+          "signal": "How To Make AI Cartoon Animation Videos with Seedance 2.6 &amp; Claude"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Gemini",
-      "category": "tool_launch",
+      "name": "Why Anthropic is a bad company",
+      "category": "use_case",
       "momentum": "rising",
       "platforms": [
-        "youtube"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
@@ -118,21 +261,124 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 2,
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://osano.ai/words/anthropic-is-evil",
+          "signal": "Why Anthropic is a bad company"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Wan",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=erXXgbu2Sqw",
-          "signal": "ONE CLICK AI Documentary with Gemini? 😱 10 Minutes for FREE! | 2027"
-        },
+          "platform": "hackernews",
+          "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+          "signal": "Geoffrey Hinton wants open weights banned"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Every \"rogue AI\" incident was prompted to go rogue",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
         {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/results?search_query=chatgpt%20vs%20gemini",
-          "signal": "chatgpt vs gemini"
+          "platform": "hackernews",
+          "url": "https://emeraldbook.org/news/dec-2526-2/",
+          "signal": "Every \"rogue AI\" incident was prompted to go rogue"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "SomebodyGPT – Humans Replace AI",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://somebodygpt.com/",
+          "signal": "SomebodyGPT – Humans Replace AI"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Tell HN: I am still not convinced",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=51092820",
+          "signal": "Tell HN: I am still not convinced"
         }
       ],
       "content_ideas": []
@@ -140,11 +386,11 @@
   ],
   "rising_tools": [
     {
-      "name": "Gemini",
+      "name": "Deepseek",
       "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
-        "youtube"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
@@ -152,21 +398,89 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 2,
+      "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=erXXgbu2Sqw",
-          "signal": "ONE CLICK AI Documentary with Gemini? 😱 10 Minutes for FREE! | 2027"
+          "platform": "hackernews",
+          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
+          "signal": "The Mind of a DeepSeek Engineer"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred",
+        "linkedin_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "signal": "Anthropic removes Claude feature that silently scanned your devices"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/results?search_query=chatgpt%20vs%20gemini",
-          "signal": "chatgpt vs gemini"
+          "url": "https://www.youtube.com/watch?v=gRPKnmJwwek",
+          "signal": "Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=PBkk_NYlM38",
+          "signal": "This GitHub&#39;s #1 Trending Tool Just Replaced Every Claude Code Workflow"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=gZP1wMuvpfg",
+          "signal": "How To Make AI Cartoon Animation Videos with Seedance 2.6 &amp; Claude"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Wan",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://thenextweb.com/news/geoffrey-hinton-ai-chernobyl-2027-open-weights-ban",
+          "signal": "Geoffrey Hinton wants open weights banned"
         }
       ],
       "content_ideas": []
@@ -209,63 +523,23 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=SLh0ThnO7ZM",
-          "signal": "Can ChatGPT Skydive beat the Ender Dragon??"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=5UHmK423JmY",
-          "signal": "Le pido a ChatGPT que cuide mi pollito (parte 3) 🎄💀"
+          "url": "https://www.youtube.com/watch?v=WndetcUJ2CI",
+          "signal": "ChatGPT Finally Snapped #shorts #fyp #viral #chatgpt #skit"
         },
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=aW5FJlLEa9Q",
           "signal": "chatgpt NEEDS to be SHUT DOWN 😭 😭 🙏🙏 #funny #fyp #chatgpt #jokes #memes #steak #comedy"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "cooling",
-      "platforms": [
-        "facebook_inferred",
-        "instagram_inferred",
-        "linkedin_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 3,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=gRPKnmJwwek",
-          "signal": "Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PBkk_NYlM38",
-          "signal": "This GitHub&#39;s #1 Trending Tool Just Replaced Every Claude Code Workflow"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=reKz9JfIjTM",
-          "signal": "5 New Claude AI Side Hustles to Start in 2027 (Even If You Have a 9-5)"
+          "url": "https://www.youtube.com/watch?v=5UHmK423JmY",
+          "signal": "Le pido a ChatGPT que cuide mi pollito (parte 3) 🎄💀"
         }
       ],
       "content_ideas": []
     }
   ],
   "pain_points": [],
-  "tool_of_week_candidate": "Chatgpt — strongest signal this cycle"
+  "tool_of_week_candidate": "US launches airstrikes on Cuba — strongest signal this cycle"
 }
