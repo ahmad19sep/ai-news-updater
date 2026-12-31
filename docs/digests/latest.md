@@ -13,10 +13,10 @@ All coverage: https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVmhWU3pLOEdye
    https://news.google.com/rss/articles/CBMi3AFBVV95cUxQQXVBM1BnellhMXVVU21qbkFCVWVSdVZycEpLM01ETzE3YTY1bmhoODZuTVVDQzhGOHhvM0tyd1Z0UTZPZnZxdENsRDZYS2RIamJaVWo2VWkxY3k5eVRYMVdaV3NLRm9uWm9LWXN0OGctTGl5RDh5eERha3BEc1V1LW5DZzZJeTJvWXJKSE1NQUphUmRUQ0xnMzFpU1RLak1aODJpRG1Ia05uNmVrOWZKRXdGckk0aVlNUU5PMkZFd2tHeVd2ZlY5SjNPWTgwRWZNQXZaOVl0VUduT0Rk?oc=5
 3. **How doctors’ AI note-takers can generate surprise bills for patients - The Washington Post** — science angle
    https://news.google.com/rss/articles/CBMiswFBVV95cUxPYU5Pd01feWRFMWY2WmIzblBiemQ1RWFFaUlIUWVyU1lnZTZMcTdXbm1zQkcxek1RRUd6b25scmVwWWYxdzdWQ1RlNWZzalp6enRnWE12V2c0UG1VN0pqQnZiQVA4bDRiS0RnWGpLNGYwcDdIaTRTOHBRNV8wLWRVeWJUQ0NjTkJJazFlMDAzV0N2U05Uc20tQUJwM3VTSHUyNWxQdnJXaWQtZUdZSkUtRmlvQQ?oc=5
-4. **AI Got 80% Of ER Diagnoses Right, Doctors 47%: Microsoft AI Chief Says AI Will Beat The Best Doctors - NDTV Profit** — science angle
-   https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYnlrRDZhS2VUZDN6MnZtbktGXy1weTZyYjhyVUx0dGJHUFpwLWZ5ZEp2Y2pRQVV0UVZuRVBfVlloeDE0ZmZWUW1iRkEwQTdRUzNTNkdCODdialhtZTBJLWtsWDNXbks4OXFPOFVwcGg2RFdVbmJOVnF0YjlraUhPMXdTMFBJeUg2Y0tZajNFOVJsMDhSbGVlTjBaX0Y3bElYRWJOdWxsY25qbnY2YjBMODRxdzk5VzNmNmVNb2I2YXJHX1pBVnNQMVE1UXItUjRwNWhpRHdDLUhmUGM?oc=5
-5. **Superhuman AI, 100K Humanoid Robots, AI Doctors — Microsoft AI Chief’s 2027 Forecast - Stocktwits** — science angle
+4. **Superhuman AI, 100K Humanoid Robots, AI Doctors — Microsoft AI Chief’s 2027 Forecast - Stocktwits** — science angle
    https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMmhEblNDRHVGd2I1SkZ5SDZWUnR0aWVWeFFKaXRxZ1RRcUsyRjNxVjRtSGwtZ1lKV1QyMGRsdzNIQWFGaTVKQzBKVktaVU1ST3F2VFkycktkMHhFX292MWI0amc5c0gxUmJnb1kwellXQXVzSkJIUmtmTW02X0ZQeUxQaGppalZzM3lkdk1jdFY4Mk1zbVhlRF90WHpqR3NyeTZIRkh2bDdpclhHSGFXQVBsMXVtYXRHQXhzVkRIZVZhZ0Y3S09OdTNrbF9HY25uR1kzSnVHVHR3NGhnZGc?oc=5
+5. **AI Got 80% Of ER Diagnoses Right, Doctors 47%: Microsoft AI Chief Says AI Will Beat The Best Doctors - NDTV Profit** — science angle
+   https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYnlrRDZhS2VUZDN6MnZtbktGXy1weTZyYjhyVUx0dGJHUFpwLWZ5ZEp2Y2pRQVV0UVZuRVBfVlloeDE0ZmZWUW1iRkEwQTdRUzNTNkdCODdialhtZTBJLWtsWDNXbks4OXFPOFVwcGg2RFdVbmJOVnF0YjlraUhPMXdTMFBJeUg2Y0tZajNFOVJsMDhSbGVlTjBaX0Y3bElYRWJOdWxsY25qbnY2YjBMODRxdzk5VzNmNmVNb2I2YXJHX1pBVnNQMVE1UXItUjRwNWhpRHdDLUhmUGM?oc=5
 6. **I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes** — science angle
    https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/
 7. **AI scribes linked to higher billing as some US patients get surprise bills** — 3 upvotes on Reddit/HN
@@ -29,10 +29,10 @@ All coverage: https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVmhWU3pLOEdye
    https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVmhWU3pLOEdyeDExRVVHZHVBeU54UjF3S3FsWnRfc3BmSUxvNXF3Sm9HSjUtQkx4c244Nl9HbGtPRzF3MlpVZTZXOVozZTJFemdnQTFONlV5WlpEMFFCNDFkeVNlR0xPbDZhOXJPbmJFeHRxLW5aeE95YlhrYmpOUFg1RnNSSDFTWXFHeDNReWtpaExQYnZWaDFMeWZGSHEyQmxfVF9ZdDg5Wmx6MjBmdWt5RElVOEV4Q2ZYODNBbE03cVF3VDJpbVZndHl3T3Zm?oc=5
 2. **Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027 - Reuters** — Microsoft AI — Score 83
    https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwSktBdkpTQy1lU2tZWHRVNXZGVUN3dE9hRmxQRmRzcjFoLTVWUWR0TUsyY1NrRkxOWkE5S3k2aEpZdWNwLS1SUk42d1AtQ0JLYzgwMGRtRVo1X0JPRXB6Z1Q1QzNlSkpJVjhORWh2cUVidzlER1ZXOTE1NVFMZF8yMk5KTml2ODB2Y09VN3lnSkhwbjRiazgzVk1FcDBLbTV5NW56M001NC1mVGk4THc5anhvN2o0OFJxREQ5cTRDcHdCcw?oc=5
-3. **Tech CEOs to testify in Democrats’ first major AI hearing for new Congress - NBC News** — Sam Altman News — Score 66
-   https://news.google.com/rss/articles/CBMisAFBVV95cUxPZFZsUkI4ajNFcjdDZzFsZmI2MkdOTkZNVFhHd29UVkg2cTU4M3Z0RTdIUXk4RVZESlh1b05DLTlZemNISWI2Uk53S1N3Zm5kZnZNTm5zOE5oV0ZSelhOQkJ2MG92WEpxOTVSY1g1VEIzSWFHdFoycV8tb2ozM013aVVJRHRMbXlaRTQxc29Pa0dmNlN5Wk5TeXlGd1hQSUFSU0pUNXdMaUp6UzRrbkQ3WQ?oc=5
-4. **Microsoft CEO Satya Nadella isn't so sure AI will leave people better off** — Satya Nadella News — Score 63
+3. **Microsoft CEO Satya Nadella isn't so sure AI will leave people better off** — Satya Nadella News — Score 63
    http://www.bing.com/news/apiclick.aspx?ref=FexRss&aid=&tid=6b31b5088fb8446b9f6ba091a916e2cd&url=https%3a%2f%2fwww.msn.com%2fen-us%2fnews%2fother%2fmicrosoft-ceo-satya-nadella-isnt-so-sure-ai-will-leave-people-better-off%2far-AA2kqCGD&c=7724209693494500076&mkt=en-us
+4. **Tech CEOs to testify in Democrats’ first major AI hearing for new Congress - NBC News** — Sam Altman News — Score 63
+   https://news.google.com/rss/articles/CBMisAFBVV95cUxPZFZsUkI4ajNFcjdDZzFsZmI2MkdOTkZNVFhHd29UVkg2cTU4M3Z0RTdIUXk4RVZESlh1b05DLTlZemNISWI2Uk53S1N3Zm5kZnZNTm5zOE5oV0ZSelhOQkJ2MG92WEpxOTVSY1g1VEIzSWFHdFoycV8tb2ozM013aVVJRHRMbXlaRTQxc29Pa0dmNlN5Wk5TeXlGd1hQSUFSU0pUNXdMaUp6UzRrbkQ3WQ?oc=5
 5. **ZenMux Now Offers Claude Opus 5.6 and Claude Sonnet 5.6 - The Detroit News** — Anthropic News — Score 60
    https://news.google.com/rss/articles/CBMisAFBVV95cUxOc3dlaFJBNlNwWVdrNm1MbUVHcE04bVZFU3JsNmtoMGRvRndOTVk4ckV5V0JuLUMxMEhBQldQZzBkSmdkcGt0Vlk3bnZjb2l6U2RjZDlUUjZYbjNXbUtxOHFIRDJ2WDdsRVJfZU8zNktPOXNTQzVteVZTZFBHaTI0bWhZUGc2a3JjRV9CbFpHSzZpa0l6ai1td2tWNlpSbFhNcEFaUmw4WXlLM2RGdFZIdQ?oc=5
 6. **Five major AI CEOs to face US Congress in February as lawmakers push for enforceable safeguards** — pekingpress — Score 56
@@ -54,7 +54,7 @@ All coverage: https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVmhWU3pLOEdye
 - **How doctors’ AI note-takers can generate surprise bills for patients - The Washington Post** — https://news.google.com/rss/articles/CBMiswFBVV95cUxPYU5Pd01feWRFMWY2WmIzblBiemQ1RWFFaUlIUWVyU1lnZTZMcTdXbm1zQkcxek1RRUd6b25scmVwWWYxdzdWQ1RlNWZzalp6enRnWE12V2c0UG1VN0pqQnZiQVA4bDRiS0RnWGpLNGYwcDdIaTRTOHBRNV8wLWRVeWJUQ0NjTkJJazFlMDAzV0N2U05Uc20tQUJwM3VTSHUyNWxQdnJXaWQtZUdZSkUtRmlvQQ?oc=5
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2556
+- Total stories tracked: 2465
 - Most active topic: claude
 - Busiest category: AI General News
 
