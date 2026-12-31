@@ -1,4 +1,4 @@
-# 🗞️ AI THIS WEEK — 23 Dec 2026 to 30 Dec 2026
+# 🗞️ AI THIS WEEK — 24 Dec 2026 to 31 Dec 2026
 
 ## 🔥 Biggest Story of the Week
 **OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - Click2Houston**
@@ -21,8 +21,8 @@ All coverage: https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVmhWU3pLOEdye
    https://news.google.com/rss/articles/CBMijAFBVV95cUxNbHhTVVY4OFNfbGRhbjN3a25WUElfWFJhcUduOEhaMVpJQ0dEdkxXOGtDQ1M0d3Nwa1hoZVJianFleU5KWm50ZnY4RjlTR1NHUldxQ0N4Vk5vLUE4WWhxcm1HUDRPUGlpZDJHU2xVMVJoTkpMWFBfZ0FVY2tHZGFmT0tGaktPeG5tMi1Icw?oc=5
 7. **Beware of AI-Generated Fake Doctor Ads ... Ministry Uncovers 365 Cases - 매일경제** — science angle
    https://news.google.com/rss/articles/CBMiS0FVX3lxTE9jM29OdXlrYlJRNW53NGZaVjZWcG5UVkhpMEt3anlKYXp2aURpdDR4NW5PLWthWTdmWU56NUxscVhpSHNrMVR2X3c4OA?oc=5
-8. **Researchers take control of Amazon’s Health AI assistant with plain-English prompts** — science angle
-   https://siliconangle.com/2026/12/28/researchers-take-control-of-amazons-health-ai-assistant-with-plain-english-prompts/
+8. **AI scribes linked to higher billing as some US patients get surprise bills** — 3 upvotes on Reddit/HN
+   https://thenextweb.com/news/ai-scribes-surprise-medical-bills-patients-us
 
 ## 📊 Top 10 Stories This Week (ranked)
 1. **OpenAI's Altman warns AI has reached a turning point, urges stronger federal oversight - Click2Houston** — Dario Amodei News — Score 113
@@ -54,7 +54,7 @@ All coverage: https://news.google.com/rss/articles/CBMi0AFBVV95cUxOVmhWU3pLOEdye
 - **How doctors’ AI note-takers can generate surprise bills for patients - The Washington Post** — https://news.google.com/rss/articles/CBMiswFBVV95cUxPYU5Pd01feWRFMWY2WmIzblBiemQ1RWFFaUlIUWVyU1lnZTZMcTdXbm1zQkcxek1RRUd6b25scmVwWWYxdzdWQ1RlNWZzalp6enRnWE12V2c0UG1VN0pqQnZiQVA4bDRiS0RnWGpLNGYwcDdIaTRTOHBRNV8wLWRVeWJUQ0NjTkJJazFlMDAzV0N2U05Uc20tQUJwM3VTSHUyNWxQdnJXaWQtZUdZSkUtRmlvQQ?oc=5
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2459
+- Total stories tracked: 2420
 - Most active topic: claude
 - Busiest category: AI General News
 
