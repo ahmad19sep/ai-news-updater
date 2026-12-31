@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T19:37:00.542142+00:00",
+  "generated_at": "2026-12-31T06:30:27.385626+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 31,
+      "hackernews": 32,
       "youtube": 106
     },
     "llm_provider": null
@@ -41,39 +41,13 @@
       "content_ideas": []
     },
     {
-      "name": "Deepseek",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-          "signal": "The Mind of a DeepSeek Engineer"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
       "name": "Claude",
       "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
+        "facebook_inferred",
         "hackernews",
-        "linkedin_inferred",
+        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
@@ -81,7 +55,7 @@
       "linkedin_angle": "",
       "local_relevance": 0,
       "pillar": "discovery",
-      "best_format": "short",
+      "best_format": "reel",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -95,75 +69,23 @@
         },
         {
           "platform": "hackernews",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-          "signal": "Claude is refusing to do a ton of math now"
+          "url": "https://imgur.com/a/3YQon9a",
+          "signal": "Claude 5.6 now bans genealogical research?"
         },
         {
           "platform": "hackernews",
-          "url": "https://imgur.com/a/3YQon9a",
-          "signal": "Claude 5.6 now bans genealogical research"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PBkk_NYlM38",
-          "signal": "This GitHub&#39;s #1 Trending Tool Just Replaced Every Claude Code Workflow"
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "signal": "Claude is refusing to do a ton of math now"
         },
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=WR46vWP2rec",
           "signal": "Copy ANY Faceless Viral Channel Style Using Free Ai Tool (No Claude, No Editing!)"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Chatgpt",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=o0CqLsuE-zk",
-          "signal": "first time use ai | brother and sister | first time use chatgpt | chatgpt | #chatgpt #funny #shorts"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=bDFXdX8_7wI",
-          "signal": "These NEW ChatGPT Features &amp; Upgrades Change EVERYTHING! (CRAZY USE CASES)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=dUWZ6iJgu30",
-          "signal": "The ONLY ChatGPT Dots Tutorial You Need: How To Use OpenAI Dots For Beginners"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=o4hGlJ1MrN8",
-          "signal": "ChatGPT for Seniors: A Complete Beginner’s Guide"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
-          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
+          "url": "https://www.youtube.com/watch?v=reKz9JfIjTM",
+          "signal": "5 New Claude AI Side Hustles to Start in 2027 (Even If You Have a 9-5)"
         }
       ],
       "content_ideas": []
@@ -223,8 +145,60 @@
       "content_ideas": []
     },
     {
-      "name": "Every \"rogue AI\" incident was prompted to go rogue",
-      "category": "use_case",
+      "name": "Chatgpt",
+      "category": "tool_launch",
+      "momentum": "hot",
+      "platforms": [
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "explainer",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=o0CqLsuE-zk",
+          "signal": "first time use ai | brother and sister | first time use chatgpt | chatgpt | #chatgpt #funny #shorts"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=bDFXdX8_7wI",
+          "signal": "These NEW ChatGPT Features &amp; Upgrades Change EVERYTHING! (CRAZY USE CASES)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=o4hGlJ1MrN8",
+          "signal": "ChatGPT for Seniors: A Complete Beginner’s Guide"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=dUWZ6iJgu30",
+          "signal": "The ONLY ChatGPT Dots Tutorial You Need: How To Use OpenAI Dots For Beginners"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=_f5vAq9ZimA",
+          "signal": "ChatGPT’s New Updates Are INSANE (Here’s How to Use Them)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Grok",
+      "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
         "hackernews"
@@ -237,20 +211,20 @@
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
-        "affiliate_likely": false,
+        "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://emeraldbook.org/news/dec-2526-2/",
-          "signal": "Every \"rogue AI\" incident was prompted to go rogue"
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "signal": "SpaceX used Anthropic AI to train Grok"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "AI is making everything sound the same",
+      "name": "Nobody asked for this AI future",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -262,7 +236,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 6,
+      "video_worthy": 9,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -270,25 +244,27 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://thereader.mitpress.mit.edu/ai-is-making-everything-sound-the-same/",
-          "signal": "AI is making everything sound the same"
+          "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
+          "signal": "Nobody asked for this AI future"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Ask HN: What is the end game of AI?",
+      "name": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ART",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
-        "hackernews"
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
+      "pillar": "discovery",
+      "best_format": "reel",
       "video_worthy": 6,
       "monetization": {
         "affiliate_likely": false,
@@ -297,8 +273,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=51108165",
-          "signal": "Ask HN: What is the end game of AI?"
+          "url": "https://github.com/colombo-77/trapman",
+          "signal": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"
         }
       ],
       "content_ideas": []
@@ -333,21 +309,19 @@
       "content_ideas": []
     },
     {
-      "name": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ART",
+      "name": "Ask HN: What is the end game of AI?",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 5,
+      "pillar": "explainer",
+      "best_format": "short",
+      "video_worthy": 6,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -355,8 +329,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://github.com/colombo-77/trapman",
-          "signal": "Show HN: Trapman – Endless honeypot maze for AI attack agents like ARTEX"
+          "url": "https://news.ycombinator.com/item?id=51108165",
+          "signal": "Ask HN: What is the end game of AI?"
         }
       ],
       "content_ideas": []
@@ -388,11 +362,88 @@
         }
       ],
       "content_ideas": []
+    },
+    {
+      "name": "The Most Important Question of the Post-AI Era",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 3,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
+          "signal": "The Most Important Question of the Post-AI Era"
+        }
+      ],
+      "content_ideas": []
     }
   ],
   "rising_tools": [
     {
-      "name": "Deepseek",
+      "name": "Claude",
+      "category": "tool_launch",
+      "momentum": "rising",
+      "platforms": [
+        "facebook_inferred",
+        "hackernews",
+        "instagram_inferred",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "reel",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+          "signal": "Anthropic removes Claude feature that silently scanned your devices"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://imgur.com/a/3YQon9a",
+          "signal": "Claude 5.6 now bans genealogical research?"
+        },
+        {
+          "platform": "hackernews",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+          "signal": "Claude is refusing to do a ton of math now"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=WR46vWP2rec",
+          "signal": "Copy ANY Faceless Viral Channel Style Using Free Ai Tool (No Claude, No Editing!)"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=reKz9JfIjTM",
+          "signal": "5 New Claude AI Side Hustles to Start in 2027 (Even If You Have a 9-5)"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Grok",
       "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
@@ -412,57 +463,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.fredgao.com/p/inside-the-mind-of-a-deepseek-engineer",
-          "signal": "The Mind of a DeepSeek Engineer"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews",
-        "linkedin_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
-          "signal": "Anthropic removes Claude feature that silently scanned your devices"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-          "signal": "Claude is refusing to do a ton of math now"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://imgur.com/a/3YQon9a",
-          "signal": "Claude 5.6 now bans genealogical research"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=PBkk_NYlM38",
-          "signal": "This GitHub&#39;s #1 Trending Tool Just Replaced Every Claude Code Workflow"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=WR46vWP2rec",
-          "signal": "Copy ANY Faceless Viral Channel Style Using Free Ai Tool (No Claude, No Editing!)"
+          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
+          "signal": "SpaceX used Anthropic AI to train Grok"
         }
       ],
       "content_ideas": []
@@ -498,8 +500,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+          "url": "https://www.youtube.com/watch?v=o4hGlJ1MrN8",
+          "signal": "ChatGPT for Seniors: A Complete Beginner’s Guide"
         },
         {
           "platform": "youtube",
@@ -508,8 +510,8 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=o4hGlJ1MrN8",
-          "signal": "ChatGPT for Seniors: A Complete Beginner’s Guide"
+          "url": "https://www.youtube.com/watch?v=_f5vAq9ZimA",
+          "signal": "ChatGPT’s New Updates Are INSANE (Here’s How to Use Them)"
         },
         {
           "platform": "youtube",
