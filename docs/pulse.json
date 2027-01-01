@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T19:54:08.619530+00:00",
+  "generated_at": "2027-01-01T07:00:46.763371+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 32,
+      "hackernews": 33,
       "youtube": 106
     },
     "llm_provider": null
@@ -52,18 +52,18 @@
         },
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=WndetcUJ2CI",
+          "signal": "ChatGPT Finally Snapped #shorts #fyp #viral #chatgpt #skit"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=o4hGlJ1MrN8",
           "signal": "ChatGPT for Seniors: A Complete Beginner’s Guide"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
-          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
         }
       ],
       "content_ideas": []
@@ -71,17 +71,18 @@
     {
       "name": "Grok",
       "category": "tool_launch",
-      "momentum": "rising",
+      "momentum": "hot",
       "platforms": [
+        "facebook_inferred",
         "hackernews",
-        "youtube"
+        "instagram_inferred"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
       "pillar": "discovery",
-      "best_format": "short",
+      "best_format": "reel",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -94,9 +95,9 @@
           "signal": "SpaceX used Anthropic AI to train Grok"
         },
         {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d8PDxSlI1sM",
-          "signal": "i think i gotta switch to Grok 🙏"
+          "platform": "hackernews",
+          "url": "https://artificialanalysis.ai/models/grok-5",
+          "signal": "Grok 5 Scores 60 on Artificial Analysis"
         }
       ],
       "content_ideas": []
@@ -129,14 +130,38 @@
       "content_ideas": []
     },
     {
+      "name": "River-1-Base: 2.66T-parameter open-weight model",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://river.ai/river-1-base",
+          "signal": "River-1-Base: 2.66T-parameter open-weight model"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Claude",
       "category": "tool_launch",
       "momentum": "cooling",
       "platforms": [
-        "facebook_inferred",
         "hackernews",
-        "instagram_inferred",
-        "linkedin_inferred",
         "youtube"
       ],
       "what_it_is": "",
@@ -144,7 +169,7 @@
       "linkedin_angle": "",
       "local_relevance": 0,
       "pillar": "discovery",
-      "best_format": "reel",
+      "best_format": "short",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -168,13 +193,13 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=5pB0UiZozHo",
-          "signal": "Cómo Ganar Más Dinero Del Que Mereces Con Claude (Estrategia 2027)"
+          "url": "https://www.youtube.com/watch?v=WR46vWP2rec",
+          "signal": "Copy ANY Faceless Viral Channel Style Using Free Ai Tool (No Claude, No Editing!)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=IDOdt30rAiQ",
-          "signal": "Kling 4.5 + Claude = Insane AI Animation (Full Workflow)"
+          "url": "https://www.youtube.com/watch?v=5pB0UiZozHo",
+          "signal": "Cómo Ganar Más Dinero Del Que Mereces Con Claude (Estrategia 2027)"
         }
       ],
       "content_ideas": []
@@ -192,7 +217,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 9,
+      "video_worthy": 10,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -202,6 +227,33 @@
           "platform": "hackernews",
           "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
           "signal": "Nobody asked for this AI future"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Honest errors or fraud? AI audits of scientific papers raise host of q",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 7,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
+          "signal": "Honest errors or fraud? AI audits of scientific papers raise host of questions"
         }
       ],
       "content_ideas": []
@@ -234,20 +286,18 @@
       "content_ideas": []
     },
     {
-      "name": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners i",
+      "name": "Ask HN: What explains Anthropic's recent string of unpopular decisions",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
+      "pillar": "explainer",
+      "best_format": "short",
       "video_worthy": 6,
       "monetization": {
         "affiliate_likely": false,
@@ -256,19 +306,18 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://soullessmusic.com/articles/biggest-ai-artists-december-2026",
-          "signal": "AI artist crash: Spotify biggest AI acts lost 68% of their listeners in 6 months"
+          "url": "https://news.ycombinator.com/item?id=51140488",
+          "signal": "Ask HN: What explains Anthropic's recent string of unpopular decisions?"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Gemini",
-      "category": "tool_launch",
+      "name": "AI isn't out of control. Its CEOs are",
+      "category": "use_case",
       "momentum": "rising",
       "platforms": [
-        "hackernews",
-        "youtube"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
@@ -278,30 +327,20 @@
       "best_format": "short",
       "video_worthy": 5,
       "monetization": {
-        "affiliate_likely": true,
+        "affiliate_likely": false,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=51130664",
-          "signal": "2027 inflation comes early: Gemini Flash API prices double Jan 1"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=erXXgbu2Sqw",
-          "signal": "ONE CLICK AI Documentary with Gemini? 😱 10 Minutes for FREE! | 2027"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=YdpnBI13u8g",
-          "signal": "I Banned the Letter &quot;E&quot; From ChatGPT and Gemini… 💀"
+          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
+          "signal": "AI isn't out of control. Its CEOs are"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "The Most Important Question of the Post-AI Era",
+      "name": "Microsoft's AI Chief: 15 predictions for 2027",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -321,72 +360,19 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.fredgao.com/p/black-myth-wukongs-creator-just-wrote",
-          "signal": "The Most Important Question of the Post-AI Era"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Ask HN: How has your attention span changed in 2026?",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "explainer",
-      "best_format": "short",
-      "video_worthy": 3,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=51119725",
-          "signal": "Ask HN: How has your attention span changed in 2026?"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Microsoft's AI Chief: 15 predictions for 2027",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 3,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://x.com/mustafasuleyman/status/2137942334503370810",
+          "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
           "signal": "Microsoft's AI Chief: 15 predictions for 2027"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Opus 5.6 refuses to write Umber Finch",
-      "category": "use_case",
-      "momentum": "rising",
+      "name": "Gemini",
+      "category": "tool_launch",
+      "momentum": "hot",
       "platforms": [
-        "hackernews"
+        "hackernews",
+        "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
@@ -394,16 +380,21 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 3,
+      "video_worthy": 4,
       "monetization": {
-        "affiliate_likely": false,
+        "affiliate_likely": true,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://claude.ai/share/ea7650b0-06db-4957-8d22-c571a39f8829",
-          "signal": "Opus 5.6 refuses to write Umber Finch"
+          "url": "https://news.ycombinator.com/item?id=51130664",
+          "signal": "2027 inflation comes early: Gemini Flash API prices double Jan 1"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=erXXgbu2Sqw",
+          "signal": "ONE CLICK AI Documentary with Gemini? 😱 10 Minutes for FREE! | 2027"
         }
       ],
       "content_ideas": []
@@ -449,18 +440,18 @@
         },
         {
           "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=WndetcUJ2CI",
+          "signal": "ChatGPT Finally Snapped #shorts #fyp #viral #chatgpt #skit"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
+          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+        },
+        {
+          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=o4hGlJ1MrN8",
           "signal": "ChatGPT for Seniors: A Complete Beginner’s Guide"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
-          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=hTAsWGTK6wY",
-          "signal": "FULL ChatGPT Tutorial For Beginners in 2026! (FULL COURSE)"
         }
       ],
       "content_ideas": []
@@ -468,17 +459,18 @@
     {
       "name": "Grok",
       "category": "tool_launch",
-      "momentum": "rising",
+      "momentum": "hot",
       "platforms": [
+        "facebook_inferred",
         "hackernews",
-        "youtube"
+        "instagram_inferred"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
       "pillar": "discovery",
-      "best_format": "short",
+      "best_format": "reel",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -491,17 +483,17 @@
           "signal": "SpaceX used Anthropic AI to train Grok"
         },
         {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=d8PDxSlI1sM",
-          "signal": "i think i gotta switch to Grok 🙏"
+          "platform": "hackernews",
+          "url": "https://artificialanalysis.ai/models/grok-5",
+          "signal": "Grok 5 Scores 60 on Artificial Analysis"
         }
       ],
       "content_ideas": []
     },
     {
-      "name": "Gemini",
+      "name": "Claude",
       "category": "tool_launch",
-      "momentum": "rising",
+      "momentum": "cooling",
       "platforms": [
         "hackernews",
         "youtube"
@@ -512,47 +504,6 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 5,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=51130664",
-          "signal": "2027 inflation comes early: Gemini Flash API prices double Jan 1"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=erXXgbu2Sqw",
-          "signal": "ONE CLICK AI Documentary with Gemini? 😱 10 Minutes for FREE! | 2027"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=YdpnBI13u8g",
-          "signal": "I Banned the Letter &quot;E&quot; From ChatGPT and Gemini… 💀"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "cooling",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred",
-        "linkedin_inferred",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -576,13 +527,46 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=5pB0UiZozHo",
-          "signal": "Cómo Ganar Más Dinero Del Que Mereces Con Claude (Estrategia 2027)"
+          "url": "https://www.youtube.com/watch?v=WR46vWP2rec",
+          "signal": "Copy ANY Faceless Viral Channel Style Using Free Ai Tool (No Claude, No Editing!)"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=IDOdt30rAiQ",
-          "signal": "Kling 4.5 + Claude = Insane AI Animation (Full Workflow)"
+          "url": "https://www.youtube.com/watch?v=5pB0UiZozHo",
+          "signal": "Cómo Ganar Más Dinero Del Que Mereces Con Claude (Estrategia 2027)"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Gemini",
+      "category": "tool_launch",
+      "momentum": "hot",
+      "platforms": [
+        "hackernews",
+        "youtube"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 4,
+      "monetization": {
+        "affiliate_likely": true,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=51130664",
+          "signal": "2027 inflation comes early: Gemini Flash API prices double Jan 1"
+        },
+        {
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=erXXgbu2Sqw",
+          "signal": "ONE CLICK AI Documentary with Gemini? 😱 10 Minutes for FREE! | 2027"
         }
       ],
       "content_ideas": []
