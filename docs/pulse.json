@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T07:00:46.763371+00:00",
+  "generated_at": "2027-01-01T19:55:22.930843+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 33,
+      "hackernews": 29,
       "youtube": 106
     },
     "llm_provider": null
@@ -18,17 +18,15 @@
       "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
-        "facebook_inferred",
         "hackernews",
-        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
+      "pillar": "explainer",
+      "best_format": "short",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -42,89 +40,28 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=aYWHsaOjQ5w",
-          "signal": "Forget ChatGPT? This AI Agent Is FREE on Smartphone!"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Zo08d-T5gjk",
-          "signal": "first time use ai | brother and sister | first time use chatgpt | chatgpt | #chatgpt #funny #shorts"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=WndetcUJ2CI",
           "signal": "ChatGPT Finally Snapped #shorts #fyp #viral #chatgpt #skit"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+          "url": "https://www.youtube.com/watch?v=6RRzGn2XIOY",
+          "signal": "ChatGPT CANNOT be real bro 😭😭🙏🙏🙏"
         },
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=o4hGlJ1MrN8",
           "signal": "ChatGPT for Seniors: A Complete Beginner’s Guide"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Grok",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-          "signal": "SpaceX used Anthropic AI to train Grok"
         },
         {
-          "platform": "hackernews",
-          "url": "https://artificialanalysis.ai/models/grok-5",
-          "signal": "Grok 5 Scores 60 on Artificial Analysis"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generate",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
+        },
         {
-          "platform": "hackernews",
-          "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
-          "signal": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate"
+          "platform": "youtube",
+          "url": "https://www.youtube.com/watch?v=_f5vAq9ZimA",
+          "signal": "ChatGPT’s New Updates Are INSANE (Here’s How to Use Them)"
         }
       ],
       "content_ideas": []
@@ -157,12 +94,11 @@
       "content_ideas": []
     },
     {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "cooling",
+      "name": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generate",
+      "category": "use_case",
+      "momentum": "rising",
       "platforms": [
-        "hackernews",
-        "youtube"
+        "hackernews"
       ],
       "what_it_is": "",
       "audience_angle": "",
@@ -172,34 +108,96 @@
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
-        "affiliate_likely": true,
+        "affiliate_likely": false,
         "note": ""
       },
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://imgur.com/a/3YQon9a",
-          "signal": "Claude 5.6 now bans genealogical research?"
-        },
+          "url": "https://www.tamilguardian.com/content/sri-lankan-academy-continues-training-hundreds-spread-racist-ai-content-britain-despite",
+          "signal": "Sri Lankan 'academy' trains hundreds to flood Britain with AI-generated hate"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-          "signal": "Claude is refusing to do a ton of math now"
-        },
+          "url": "https://github.com/openai/codex/issues/71902",
+          "signal": "Codex Desktop sends raw Git diffs to analytics with analytics disabled"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
         {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=l6t7x2D1YTw",
-          "signal": "Build Your Own Jarvis With Claude Code for FREE | OpenJarvis AI Assistant"
-        },
+          "platform": "hackernews",
+          "url": "https://thereader.mitpress.mit.edu/silicon-valleys-obsession-with-ai-looks-a-lot-like-religion/",
+          "signal": "Silicon Valley's obsession with AI looks a lot like religion (2024)"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Ask HN: What career will you switch to when AI replaces developers?",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "linkedin_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
         {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=WR46vWP2rec",
-          "signal": "Copy ANY Faceless Viral Channel Style Using Free Ai Tool (No Claude, No Editing!)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=5pB0UiZozHo",
-          "signal": "Cómo Ganar Más Dinero Del Que Mereces Con Claude (Estrategia 2027)"
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=51146328",
+          "signal": "Ask HN: What career will you switch to when AI replaces developers?"
         }
       ],
       "content_ideas": []
@@ -244,7 +242,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 7,
+      "video_worthy": 9,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -254,6 +252,33 @@
           "platform": "hackernews",
           "url": "https://www.science.org/content/article/honest-errors-or-fraud-ai-audits-scientific-papers-raise-host-questions",
           "signal": "Honest errors or fraud? AI audits of scientific papers raise host of questions"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "The frustrations of Show HN in the AI age",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "explainer",
+      "best_format": "short",
+      "video_worthy": 7,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://timjansen.id/p/feed/post/21",
+          "signal": "The frustrations of Show HN in the AI age"
         }
       ],
       "content_ideas": []
@@ -298,7 +323,7 @@
       "local_relevance": 0,
       "pillar": "explainer",
       "best_format": "short",
-      "video_worthy": 6,
+      "video_worthy": 7,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -325,7 +350,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 5,
+      "video_worthy": 6,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -338,66 +363,6 @@
         }
       ],
       "content_ideas": []
-    },
-    {
-      "name": "Microsoft's AI Chief: 15 predictions for 2027",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 4,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://twitter.com/mustafasuleyman/status/2137942334503370810",
-          "signal": "Microsoft's AI Chief: 15 predictions for 2027"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Gemini",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "hackernews",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 4,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=51130664",
-          "signal": "2027 inflation comes early: Gemini Flash API prices double Jan 1"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=erXXgbu2Sqw",
-          "signal": "ONE CLICK AI Documentary with Gemini? 😱 10 Minutes for FREE! | 2027"
-        }
-      ],
-      "content_ideas": []
     }
   ],
   "rising_tools": [
@@ -406,17 +371,15 @@
       "category": "tool_launch",
       "momentum": "rising",
       "platforms": [
-        "facebook_inferred",
         "hackernews",
-        "instagram_inferred",
         "youtube"
       ],
       "what_it_is": "",
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
+      "pillar": "explainer",
+      "best_format": "short",
       "video_worthy": 10,
       "monetization": {
         "affiliate_likely": true,
@@ -430,143 +393,28 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=aYWHsaOjQ5w",
-          "signal": "Forget ChatGPT? This AI Agent Is FREE on Smartphone!"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=Zo08d-T5gjk",
-          "signal": "first time use ai | brother and sister | first time use chatgpt | chatgpt | #chatgpt #funny #shorts"
-        },
-        {
-          "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=WndetcUJ2CI",
           "signal": "ChatGPT Finally Snapped #shorts #fyp #viral #chatgpt #skit"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=LaaiuCDVRJc",
-          "signal": "ChatGPT 完整教學！換上 GPT-6 後 10 個必學功能＋ 4 種方案實測比較｜2026 秋季版"
+          "url": "https://www.youtube.com/watch?v=6RRzGn2XIOY",
+          "signal": "ChatGPT CANNOT be real bro 😭😭🙏🙏🙏"
         },
         {
           "platform": "youtube",
           "url": "https://www.youtube.com/watch?v=o4hGlJ1MrN8",
           "signal": "ChatGPT for Seniors: A Complete Beginner’s Guide"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Grok",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "facebook_inferred",
-        "hackernews",
-        "instagram_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "reel",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://www.nytimes.com/2026/12/30/technology/ai-elon-musk-spacex-anthropic-openai.html",
-          "signal": "SpaceX used Anthropic AI to train Grok"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://artificialanalysis.ai/models/grok-5",
-          "signal": "Grok 5 Scores 60 on Artificial Analysis"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Claude",
-      "category": "tool_launch",
-      "momentum": "cooling",
-      "platforms": [
-        "hackernews",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://imgur.com/a/3YQon9a",
-          "signal": "Claude 5.6 now bans genealogical research?"
-        },
-        {
-          "platform": "hackernews",
-          "url": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
-          "signal": "Claude is refusing to do a ton of math now"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=l6t7x2D1YTw",
-          "signal": "Build Your Own Jarvis With Claude Code for FREE | OpenJarvis AI Assistant"
+          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
+          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=WR46vWP2rec",
-          "signal": "Copy ANY Faceless Viral Channel Style Using Free Ai Tool (No Claude, No Editing!)"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=5pB0UiZozHo",
-          "signal": "Cómo Ganar Más Dinero Del Que Mereces Con Claude (Estrategia 2027)"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Gemini",
-      "category": "tool_launch",
-      "momentum": "hot",
-      "platforms": [
-        "hackernews",
-        "youtube"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 4,
-      "monetization": {
-        "affiliate_likely": true,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=51130664",
-          "signal": "2027 inflation comes early: Gemini Flash API prices double Jan 1"
-        },
-        {
-          "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=erXXgbu2Sqw",
-          "signal": "ONE CLICK AI Documentary with Gemini? 😱 10 Minutes for FREE! | 2027"
+          "url": "https://www.youtube.com/watch?v=_f5vAq9ZimA",
+          "signal": "ChatGPT’s New Updates Are INSANE (Here’s How to Use Them)"
         }
       ],
       "content_ideas": []
