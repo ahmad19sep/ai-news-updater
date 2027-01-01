@@ -19,10 +19,10 @@ All coverage: https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwS
    https://news.google.com/rss/articles/CBMi3gFBVV95cUxQMmhEblNDRHVGd2I1SkZ5SDZWUnR0aWVWeFFKaXRxZ1RRcUsyRjNxVjRtSGwtZ1lKV1QyMGRsdzNIQWFGaTVKQzBKVktaVU1ST3F2VFkycktkMHhFX292MWI0amc5c0gxUmJnb1kwellXQXVzSkJIUmtmTW02X0ZQeUxQaGppalZzM3lkdk1jdFY4Mk1zbVhlRF90WHpqR3NyeTZIRkh2bDdpclhHSGFXQVBsMXVtYXRHQXhzVkRIZVZhZ0Y3S09OdTNrbF9HY25uR1kzSnVHVHR3NGhnZGc?oc=5
 6. **I’m a Nurse. This Is What I Wish Patients Knew About AI Medical Scribes** — science angle
    https://www.wired.com/story/nurse-advice-about-ai-medical-scribes/
-7. **'Overcautious Medical Advice': Paul Graham Says AI Will Not Replace Human Doctors Anytime Soon - Benzinga** — science angle
-   https://news.google.com/rss/articles/CBMirgFBVV95cUxNYkFuSUt2clF6WTlkb2gxUlhCd0VHVXVYZ1ozY1JIUUJaa2tNbXJTUWVwM2Z1cmR4ay1OUnc4bjBpaW0ybU9nd0k5NEJhWElTYTNEeXpKR2lpZ01BN2VKZmVQZmw1Rlo3QUcxWERmRFlEMEdxYW1CRVlMMC04Qk1xeEEwd1ZrNFlhYms4cm5LRUJzT0IxWkVQY1hRWlIwWHlYVENBUEFNMTVYbjc5Y2c?oc=5
-8. **AI medical advice gives in to patients. So do doctors. - KevinMD.com** — science angle
+7. **AI medical advice gives in to patients. So do doctors. - KevinMD.com** — science angle
    https://news.google.com/rss/articles/CBMijgFBVV95cUxNalU4Sm9pcHBpZWlCSU12UldxU3g5NU1HMm5lbjQxc0pib0V0MjBhSWVNVHhYSG9iWGpJcVJ3bFowUUtkVnQ2Zlp3aF8zSFZZVzVJYnlodW5pRE54ZkdaQThMZjNmbE1ETkVCMzluQmtyc093ZTBBaXBuS2NwTGRRRlp5aUtNa1pTQ2pYUEt3?oc=5
+8. **Hospitals Using AI to put Profits Over Patient Care - New Politics** — science angle
+   https://news.google.com/rss/articles/CBMie0FVX3lxTE9uU3AyejNSc3pJWWQzX3RaTVRwUllkYzFuTVdPbDhISnZtZDlvT1N5SVVRYlRNMzhzclZseGZRQXh5SUdhSE5FNG9iMXUxc3lmMm1VMTNOWW5oQWREbGw4MklEZDhYLXJPNmtQS3BMTzZyUUotU0ZNaU1SZw?oc=5
 
 ## 📊 Top 10 Stories This Week (ranked)
 1. **Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027 - Reuters** — Microsoft AI — Score 83
@@ -54,7 +54,7 @@ All coverage: https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwS
 - **AI Got 80% Of ER Diagnoses Right, Doctors 47%: Microsoft AI Chief Says AI Will Beat The Best Doctors - NDTV Profit** — https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYnlrRDZhS2VUZDN6MnZtbktGXy1weTZyYjhyVUx0dGJHUFpwLWZ5ZEp2Y2pRQVV0UVZuRVBfVlloeDE0ZmZWUW1iRkEwQTdRUzNTNkdCODdialhtZTBJLWtsWDNXbks4OXFPOFVwcGg2RFdVbmJOVnF0YjlraUhPMXdTMFBJeUg2Y0tZajNFOVJsMDhSbGVlTjBaX0Y3bElYRWJOdWxsY25qbnY2YjBMODRxdzk5VzNmNmVNb2I2YXJHX1pBVnNQMVE1UXItUjRwNWhpRHdDLUhmUGM?oc=5
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2329
+- Total stories tracked: 2352
 - Most active topic: musk
 - Busiest category: AI General News
 
