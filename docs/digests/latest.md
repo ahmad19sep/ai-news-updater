@@ -1,4 +1,4 @@
-# 🗞️ AI THIS WEEK — 25 Dec 2026 to 01 Jan 2027
+# 🗞️ AI THIS WEEK — 26 Dec 2026 to 02 Jan 2027
 
 ## 🔥 Biggest Story of the Week
 **Microsoft AI chief predicts major rogue AI incident, medical breakthroughs in 2027 - Reuters**
@@ -54,7 +54,7 @@ All coverage: https://news.google.com/rss/articles/CBMiywFBVV95cUxQMzVEX3hHTWwwS
 - **AI Got 80% Of ER Diagnoses Right, Doctors 47%: Microsoft AI Chief Says AI Will Beat The Best Doctors - NDTV Profit** — https://news.google.com/rss/articles/CBMi2wFBVV95cUxQYnlrRDZhS2VUZDN6MnZtbktGXy1weTZyYjhyVUx0dGJHUFpwLWZ5ZEp2Y2pRQVV0UVZuRVBfVlloeDE0ZmZWUW1iRkEwQTdRUzNTNkdCODdialhtZTBJLWtsWDNXbks4OXFPOFVwcGg2RFdVbmJOVnF0YjlraUhPMXdTMFBJeUg2Y0tZajNFOVJsMDhSbGVlTjBaX0Y3bElYRWJOdWxsY25qbnY2YjBMODRxdzk5VzNmNmVNb2I2YXJHX1pBVnNQMVE1UXItUjRwNWhpRHdDLUhmUGM?oc=5
 
 ## 📈 This Week in Numbers
-- Total stories tracked: 2391
+- Total stories tracked: 2378
 - Most active topic: musk
 - Busiest category: AI General News
 
