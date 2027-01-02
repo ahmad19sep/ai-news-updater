@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T19:55:22.930843+00:00",
+  "generated_at": "2027-01-02T06:29:23.744456+00:00",
   "meta": {
     "mode": "raw",
     "sources_used": [
@@ -7,7 +7,7 @@
       "youtube"
     ],
     "signal_counts": {
-      "hackernews": 29,
+      "hackernews": 31,
       "youtube": 106
     },
     "llm_provider": null
@@ -25,7 +25,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "explainer",
+      "pillar": "discovery",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -50,18 +50,46 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=o4hGlJ1MrN8",
-          "signal": "ChatGPT for Seniors: A Complete Beginner’s Guide"
+          "url": "https://www.youtube.com/watch?v=pKyzTYd4boQ",
+          "signal": "I MADE MY OWN GAME FROM ChatGPT"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
-          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
+          "url": "https://www.youtube.com/watch?v=KqLNFkh_s9o",
+          "signal": "chatgpt wasted 32 years 😭💀"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=_f5vAq9ZimA",
-          "signal": "ChatGPT’s New Updates Are INSANE (Here’s How to Use Them)"
+          "url": "https://www.youtube.com/watch?v=kLMsctkJX14",
+          "signal": "Elon Musk&#39;s Grok Said It Wants to Bite a Human&#39;s Throat #elonmusk  #grok #chatgpt #aiagents #claude"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
+      "name": "Ask HN: What career will you switch to when AI replaces developers?",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews",
+        "linkedin_inferred"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=51146328",
+          "signal": "Ask HN: What career will you switch to when AI replaces developers?"
         }
       ],
       "content_ideas": []
@@ -148,6 +176,33 @@
       "content_ideas": []
     },
     {
+      "name": "Ask HN: What tools are you using to avoid AI lock in?",
+      "category": "use_case",
+      "momentum": "rising",
+      "platforms": [
+        "hackernews"
+      ],
+      "what_it_is": "",
+      "audience_angle": "",
+      "linkedin_angle": "",
+      "local_relevance": 0,
+      "pillar": "discovery",
+      "best_format": "short",
+      "video_worthy": 10,
+      "monetization": {
+        "affiliate_likely": false,
+        "note": ""
+      },
+      "sources": [
+        {
+          "platform": "hackernews",
+          "url": "https://news.ycombinator.com/item?id=51147014",
+          "signal": "Ask HN: What tools are you using to avoid AI lock in?"
+        }
+      ],
+      "content_ideas": []
+    },
+    {
       "name": "Silicon Valley's obsession with AI looks a lot like religion (2024)",
       "category": "use_case",
       "momentum": "rising",
@@ -175,35 +230,7 @@
       "content_ideas": []
     },
     {
-      "name": "Ask HN: What career will you switch to when AI replaces developers?",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews",
-        "linkedin_inferred"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 10,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://news.ycombinator.com/item?id=51146328",
-          "signal": "Ask HN: What career will you switch to when AI replaces developers?"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "Nobody asked for this AI future",
+      "name": "The frustrations of Show HN in the AI age",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -213,7 +240,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "discovery",
+      "pillar": "explainer",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -223,8 +250,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://www.natesilver.net/p/nobody-asked-for-this-ai-future",
-          "signal": "Nobody asked for this AI future"
+          "url": "https://timjansen.id/p/feed/post/21",
+          "signal": "The frustrations of Show HN in the AI age"
         }
       ],
       "content_ideas": []
@@ -257,7 +284,7 @@
       "content_ideas": []
     },
     {
-      "name": "The frustrations of Show HN in the AI age",
+      "name": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive exp",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -277,35 +304,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://timjansen.id/p/feed/post/21",
-          "signal": "The frustrations of Show HN in the AI age"
-        }
-      ],
-      "content_ideas": []
-    },
-    {
-      "name": "California outlaws free AI tools that won't tag your pictures",
-      "category": "use_case",
-      "momentum": "rising",
-      "platforms": [
-        "hackernews"
-      ],
-      "what_it_is": "",
-      "audience_angle": "",
-      "linkedin_angle": "",
-      "local_relevance": 0,
-      "pillar": "discovery",
-      "best_format": "short",
-      "video_worthy": 7,
-      "monetization": {
-        "affiliate_likely": false,
-        "note": ""
-      },
-      "sources": [
-        {
-          "platform": "hackernews",
-          "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
-          "signal": "California outlaws free AI tools that won't tag your pictures"
+          "url": "https://ooopsie.dev/",
+          "signal": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer"
         }
       ],
       "content_ideas": []
@@ -338,7 +338,7 @@
       "content_ideas": []
     },
     {
-      "name": "AI isn't out of control. Its CEOs are",
+      "name": "California outlaws free AI tools that won't tag your pictures",
       "category": "use_case",
       "momentum": "rising",
       "platforms": [
@@ -350,7 +350,7 @@
       "local_relevance": 0,
       "pillar": "discovery",
       "best_format": "short",
-      "video_worthy": 6,
+      "video_worthy": 7,
       "monetization": {
         "affiliate_likely": false,
         "note": ""
@@ -358,8 +358,8 @@
       "sources": [
         {
           "platform": "hackernews",
-          "url": "https://broligarchy.substack.com/p/ai-isnt-out-of-control-its-ceos-are",
-          "signal": "AI isn't out of control. Its CEOs are"
+          "url": "https://reclaimthenet.org/california-outlaws-ai-tools-without-image-tagging",
+          "signal": "California outlaws free AI tools that won't tag your pictures"
         }
       ],
       "content_ideas": []
@@ -378,7 +378,7 @@
       "audience_angle": "",
       "linkedin_angle": "",
       "local_relevance": 0,
-      "pillar": "explainer",
+      "pillar": "discovery",
       "best_format": "short",
       "video_worthy": 10,
       "monetization": {
@@ -403,18 +403,18 @@
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=o4hGlJ1MrN8",
-          "signal": "ChatGPT for Seniors: A Complete Beginner’s Guide"
+          "url": "https://www.youtube.com/watch?v=pKyzTYd4boQ",
+          "signal": "I MADE MY OWN GAME FROM ChatGPT"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=suIHOhNhgao",
-          "signal": "Introducing Skydive in ChatGPT: Use your computer at the speed of thought"
+          "url": "https://www.youtube.com/watch?v=KqLNFkh_s9o",
+          "signal": "chatgpt wasted 32 years 😭💀"
         },
         {
           "platform": "youtube",
-          "url": "https://www.youtube.com/watch?v=_f5vAq9ZimA",
-          "signal": "ChatGPT’s New Updates Are INSANE (Here’s How to Use Them)"
+          "url": "https://www.youtube.com/watch?v=kLMsctkJX14",
+          "signal": "Elon Musk&#39;s Grok Said It Wants to Bite a Human&#39;s Throat #elonmusk  #grok #chatgpt #aiagents #claude"
         }
       ],
       "content_ideas": []
